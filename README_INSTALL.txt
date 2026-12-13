@@ -1,11 +1,11 @@
-Sentient Skyrim LE 2.0 - INSTALL (Nexus Mods Edition)
+Sentient Skyrim LE 1.0 - INSTALL (Nexus Mods Edition)
 =====================================================
 
 Talk to anyone in Skyrim Legendary Edition with your microphone. NPCs (and creatures across the world, including wildlife such as skeevers — configurable in Gameplay settings) answer aloud in voices cloned from their own voice types with native 3D sound and lip sync, remember what you said across save timelines, walk over to meet up for natural line-by-line group conversations, and go back to their routines afterward.
 
 REQUIREMENTS (install these first)
 ----------------------------------
-1. Skyrim Legendary Edition (original 32-bit Skyrim, TESV.exe 1.9.32.0). No DLC is required; Dawnguard, Hearthfire, Dragonborn, and modded NPCs are supported.
+1. Skyrim Legendary Edition (original 32-bit Skyrim, TESV.exe 1.9.32.0). No DLC is required; Dawnguard, Hearthfire, Dragonborn, and modded NPCs are supported automatically.
    (Skyrim Special Edition / Anniversary Edition uses Sentient Skyrim SE instead.)
 2. SKSE 1.07.03 for TESV.exe 1.9.32.0: https://skse.silverlock.org/
 3. Python 3.11, 3.12, or 3.13 from https://www.python.org/downloads/ (tick "Add python.exe to PATH").
@@ -17,7 +17,7 @@ REQUIREMENTS (install these first)
 
 INSTALL
 -------
-1. Install Sentient Skyrim LE-2.0-Nexus.zip with Mod Organizer 2 or Vortex (the FOMOD installs Data\Sentient.esp, Data\SEQ\Sentient.seq, and Data\SKSE\Plugins\SkyrimLEAIChat.dll), or extract it into your Skyrim folder (next to TESV.exe). Enable Sentient.esp.
+1. Install Sentient Skyrim LE-1.0-Nexus.zip with Mod Organizer 2 or Vortex (the FOMOD installs Data\Sentient.esp, Data\SEQ\Sentient.seq, and Data\SKSE\Plugins\SkyrimLEAIChat.dll), or extract it into your Skyrim folder (next to TESV.exe). Enable Sentient.esp.
 2. Double-click sentient_skyrimle_setup.pyw (in Mod Organizer 2: right-click the mod -> Open in Explorer).
    Confirm your Skyrim folder and click "Install everything":
    - Copies Sentient's runtime files into your real Skyrim folder (so memories and voice caches persist cleanly);

@@ -1,6 +1,6 @@
 # Sentient Skyrim LE
 
-Living-world voiced AI NPCs, group conversations, save-linked memory, and a Live 3D Map for **The Elder Scrolls V: Skyrim — Legendary Edition** (`TESV.exe 1.9.32.0` + `SKSE 1.07.03`).
+Living-world voiced AI NPCs, group conversations, save-linked memory, and a Live 3D Map for **The Elder Scrolls V: Skyrim — Legendary Edition** (`TESV.exe 1.9.32.0` + `SKSE 1.07.03`). Requires only `Skyrim.esm` (no DLCs required; all DLCs and modded NPCs supported automatically).
 
 ## What Sentient Does
 - **Hands-Free Voiced Dialogue:** Speak into your microphone (`F7` hands-free or `F6` target talk, `F10` speak aloud). NPCs answer in 3D positional audio with native FaceGen lip sync in voices cloned locally from your own Skyrim archives.
@@ -12,13 +12,13 @@ Living-world voiced AI NPCs, group conversations, save-linked memory, and a Live
 ## Installation
 
 ### Option 1: Windows One-Click Bundle (Easiest, Python Included)
-1. Download **`Sentient Skyrim LE-2.0-One-Click.zip`** from [**GitHub Releases**](../../releases).
+1. Download **`Sentient Skyrim LE-1.0-One-Click.zip`** from [**GitHub Releases**](../../releases).
 2. Install with Mod Organizer 2 or Vortex (or extract next to `TESV.exe`) and enable **`Sentient.esp`**.
 3. Double-click **`Install Sentient.cmd`** (in MO2: right-click the mod -> *Open in Explorer*) and press **Install everything** to unpack Python 3.12.10, copy Sentient into your Skyrim folder, install `whisper.cpp`, and run the required NPC voice setup (uses `Tools\Audio\xwmaencode.exe` from the free Skyrim SE or Fallout 4 Creation Kit).
 4. Double-click **Play Sentient Skyrim LE** on your desktop (or launch SKSE from MO2).
 
 ### Option 2: Nexus Mods Edition (No `.cmd`, No Bundled Runtime)
-1. Download **`Sentient Skyrim LE-2.0-Nexus.zip`** from Nexus Mods (or GitHub Releases).
+1. Download **`Sentient Skyrim LE-1.0-Nexus.zip`** from Nexus Mods (or GitHub Releases).
 2. Install **Python 3.12** from [python.org](https://www.python.org/downloads/) (tick **"Add python.exe to PATH"**).
 3. Double-click **`sentient_skyrimle_setup.pyw`** and follow the guided setup, including required voice setup.
 
