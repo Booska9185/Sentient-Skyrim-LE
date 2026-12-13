@@ -1,0 +1,1049 @@
+source_esm,book_id,title,weight,value,is_scroll,skill_id,script_id,text_length
+Skyrim.esm,SpellTomeConjureDremoraLord,Spell Tome: Conjure Dremora Lord,,,0,,,208
+Skyrim.esm,SpellTomeThunderbolt,Spell Tome: Thunderbolt,,,0,,,297
+Skyrim.esm,SpellTomeIncinerate,Spell Tome: Incinerate,,,0,,,296
+Skyrim.esm,SpellTomeIcySpear,Spell Tome: Icy Spear,,,0,,,294
+Skyrim.esm,AtrFrgDaedricRecipe16,Atronach Forge Recipe,,,0,,,211
+Skyrim.esm,AtrFrgDaedricRecipe15,Atronach Forge Recipe,,,0,,,211
+Skyrim.esm,AtrFrgDaedricRecipe14,Atronach Forge Recipe,,,0,,,211
+Skyrim.esm,AtrFrgDaedricRecipe13,Atronach Forge Recipe,,,0,,,211
+Skyrim.esm,AtrFrgDaedricRecipe12,Atronach Forge Recipe,,,0,,,211
+Skyrim.esm,AtrFrgDaedricRecipe11,Atronach Forge Recipe,,,0,,,211
+Skyrim.esm,AtrFrgDaedricRecipe10,Atronach Forge Recipe,,,0,,,211
+Skyrim.esm,AtrFrgDaedricRecipe09,Atronach Forge Recipe,,,0,,,211
+Skyrim.esm,AtrFrgDaedricRecipe08,Atronach Forge Recipe,,,0,,,211
+Skyrim.esm,AtrFrgDaedricRecipe07,Atronach Forge Recipe,,,0,,,211
+Skyrim.esm,AtrFrgDaedricRecipe06,Atronach Forge Recipe,,,0,,,211
+Skyrim.esm,AtrFrgDaedricRecipe05,Atronach Forge Recipe,,,0,,,211
+Skyrim.esm,AtrFrgDaedricRecipe04,Atronach Forge Recipe,,,0,,,211
+Skyrim.esm,AtrFrgDaedricRecipe03,Atronach Forge Recipe,,,0,,,211
+Skyrim.esm,AtrFrgDaedricRecipe02,Atronach Forge Recipe,,,0,,,211
+Skyrim.esm,AtrFrgDaedricRecipe01,Atronach Forge Recipe,,,0,,,211
+Skyrim.esm,AtrFrgDaedricRecipe00,Atronach Forge Recipe,,,0,,,211
+Skyrim.esm,AtrFrgRecipe16,Atronach Forge Recipe,,,0,,,204
+Skyrim.esm,AtrFrgRecipe15,Atronach Forge Recipe,,,0,,,204
+Skyrim.esm,AtrFrgRecipe14,Atronach Forge Recipe,,,0,,,204
+Skyrim.esm,AtrFrgRecipe13,Atronach Forge Recipe,,,0,,,204
+Skyrim.esm,AtrFrgRecipe12,Atronach Forge Recipe,,,0,,,204
+Skyrim.esm,AtrFrgRecipe08,Atronach Forge Recipe,,,0,,,204
+Skyrim.esm,AtrFrgRecipe07,Atronach Forge Recipe,,,0,,,204
+Skyrim.esm,AtrFrgRecipe06,Atronach Forge Recipe,,,0,,,204
+Skyrim.esm,AtrFrgRecipe05,Atronach Forge Recipe,,,0,,,204
+Skyrim.esm,AtrFrgRecipe04,Atronach Forge Recipe,,,0,,,204
+Skyrim.esm,AtrFrgRecipe03,Atronach Forge Recipe,,,0,,,204
+Skyrim.esm,AtrFrgRecipe02,Atronach Forge Recipe,,,0,,,204
+Skyrim.esm,AtrFrgRecipe01,Atronach Forge Recipe,,,0,,,204
+Skyrim.esm,AtrFrgRecipe00,Atronach Forge Recipe,,,0,,,204
+Skyrim.esm,SpellTomeCloseWounds,Spell Tome: Close Wounds,,,0,,,297
+Skyrim.esm,NN01SinderionsTome,The Nirnoot Missive,,,0,,,227
+Skyrim.esm,TG03HamelynsJournal,Hamelyn's Journal,,,0,,,281
+Skyrim.esm,SpellTomeTransmuteOreMineral,Spell Tome: Transmute Mineral Ore,,,0,,,304
+Skyrim.esm,dunLabyrinthianMazeClue,Tattered Note,,,0,,,213
+Skyrim.esm,WERoad08CourierLetter,Courier's Letter,,,0,,,268
+Skyrim.esm,WindhelmFreeformBookOfFate,The Book of Fate,,,0,,,235
+Skyrim.esm,WIDBAssassinLetter,Dark Brotherhood Assassin's Note,,,0,,,208
+Skyrim.esm,SpellTomeClairvoyance,Spell Tome: Clairvoyance,,,0,,,295
+Skyrim.esm,MQPaarthurnaxBook,Atlas of Dragons,,,0,,,226
+Skyrim.esm,TG09AndersMessage,Anders's Message,,,0,,,207
+Skyrim.esm,TG09NystromsJournal,Nystrom's Journal,,,0,,,281
+Skyrim.esm,SpellTomeGuardianCircle,Spell Tome: Guardian Circle,,,0,,,300
+Skyrim.esm,MQ103FarengarBook,Holdings of Jarl Gjalund,,,0,,,226
+Skyrim.esm,dunLabyrinthianMaskClue,Hired Thug's Missive,,,0,,,232
+Skyrim.esm,Book3ValuableDragonborn,The Book of the Dragonborn,,,0,,,255
+Skyrim.esm,Book0Shadowmarks,Shadowmarks,,,0,,,226
+Skyrim.esm,DA14SamNote,Repair Supplies,,,0,,,225
+Skyrim.esm,Book3ValuableLustyArgonianMaidVol02,"The Lusty Argonian Maid, v2",,,0,,,244
+Skyrim.esm,LetterHonningbrewMeadery01,Have Need of Cynric,,,0,,,216
+Skyrim.esm,LetterThievesGuildHeadquarters07,East Empire Connection,,,0,,,222
+Skyrim.esm,LetterThievesGuildHeadquarters06,Have Need of Cynric,,,0,,,222
+Skyrim.esm,LetterThievesGuildHeadquarters05,Training Chests,,,0,,,222
+Skyrim.esm,LetterThievesGuildHeadquarters04,Eyes Open,,,0,,,222
+Skyrim.esm,LetterThievesGuildHeadquarters03,Goldenglow,,,0,,,246
+Skyrim.esm,LetterThievesGuildHeadquarters02,Possible Rivals,,,0,,,222
+Skyrim.esm,LetterThievesGuildHeadquarters01,No Word Yet,,,0,,,222
+Skyrim.esm,LetterRiftenRaggedFlagon04,Shipment's Arrived,,,0,,,216
+Skyrim.esm,LetterRiftenRaggedFlagon03,Give Me A Chance,,,0,,,216
+Skyrim.esm,LetterRiftenRaggedFlagon02,Timely Offer,,,0,,,216
+Skyrim.esm,LetterRiftenRaggedFlagon01,A Warning,,,0,,,216
+Skyrim.esm,TGBook0NightingalesVolume02,The Nightingales Vol. 2,,,0,,,237
+Skyrim.esm,TGBook0NightingalesVolume01,The Nightingales Vol. 1,,,0,,,237
+Skyrim.esm,LetterRiftenKeep02,Sibbi Black-Briar,,,0,,,208
+Skyrim.esm,LetterRiftenKeep01,Per Your Requests,,,0,,,208
+Skyrim.esm,LetterRiftenTempleOfMara02,Reports of a Disturbance,,,0,,,216
+Skyrim.esm,LetterRiftenTempleOfMara01,Argonian Ceremony,,,0,,,240
+Skyrim.esm,LetterRiftenBeeandBarb02,Mara Smiles Upon You!,,,0,,,214
+Skyrim.esm,LetterRiftenBeeandBarb01,Notice of Cost Increase,,,0,,,214
+Skyrim.esm,LetterRiftenSMFRInitialLetter,To A Concerned Citizen,,,0,,,219
+Skyrim.esm,LetterRiftenPawnedPrawn01,An Apology,,,0,,,215
+Skyrim.esm,LetterRiftenBlackBriarMeadery04,Note From Maven,,,0,,,245
+Skyrim.esm,LetterRiftenBlackBriarMeadery03,All Employees Must Read!,,,0,,,221
+Skyrim.esm,LetterRiftenBlackBriarMeadery02,To Be Read Immedately!,,,0,,,221
+Skyrim.esm,LetterRiftenBlackBriarMeadery01,Attention Employees!,,,0,,,221
+Skyrim.esm,LetterRiftenFishery01,Things to Do,,,0,,,235
+Skyrim.esm,LetterRiftenScorchedHammer01,Quite Pleased,,,0,,,242
+Skyrim.esm,LetterRiftenHaelgasBunkhouse01,Until Next Time,,,0,,,244
+Skyrim.esm,LetterRiftenMjollsHouse01,Request for Help!,,,0,,,239
+Skyrim.esm,LetterRiftenMercerFreyHouse03,Many Thanks,,,0,,,219
+Skyrim.esm,LetterRiftenMercerFreyHouse02,Shopping List,,,0,,,219
+Skyrim.esm,LetterRiftenMercerFreyHouse01,To The Owner,,,0,,,219
+Skyrim.esm,LetterRiftenBolliHouse01,Requested Report,,,0,,,214
+Skyrim.esm,LetterRiftenBlackBriarHouse04,Regarding Your Loss,,,0,,,219
+Skyrim.esm,LetterRiftenBlackBriarHouse03,To the Brotherhood,,,0,,,243
+Skyrim.esm,LetterRiftenBlackBriarHouse02,Letter from Sabjorn,,,0,,,243
+Skyrim.esm,LetterRiftenBlackBriarBannedMare01,Letter from Maven,,,0,,,248
+Skyrim.esm,LetterRiftenBlackBriarHouse01,Letter from Christophe,,,0,,,243
+Skyrim.esm,MQ201UlfricDossier,Thalmor Dossier: Ulfric Stormcloak,,,0,,,290
+Skyrim.esm,MQ201DelphineDossier,Thalmor Dossier: Delphine,,,0,,,292
+Skyrim.esm,MS10JaphetsJournal,Japhet's Journal,,,0,,,231
+Skyrim.esm,DA08EbonyBladeHistory,Admonition Against Ebony,,,0,,,283
+Skyrim.esm,DA04SeptimusLetter,Letter from Septimus Signus,,,0,,,271
+Skyrim.esm,C06KodlaksJournal,Kodlak's Journal,,,0,,,279
+Skyrim.esm,CR12TotemsOfHircineAbbr,The Totems of Hircine,,,0,,,236
+Skyrim.esm,CR12TotemsOfHircine,The Totems of Hircine,,,0,,,232
+Skyrim.esm,MGR21Book07,Shalidor's Insights,,,0,,,226
+Skyrim.esm,MGR21Book08,Shalidor's Insights,,,0,,,226
+Skyrim.esm,MGR21Book05,Shalidor's Insights,,,0,,,226
+Skyrim.esm,MGR21Book06,Shalidor's Insights,,,0,,,226
+Skyrim.esm,RecipeFortifyCarryWeight2,Fortify Carry Weight Potion Recipe,,,0,,,239
+Skyrim.esm,RecipeFortifyCarryWeight1,Fortify Carry Weight Potion Recipe,,,0,,,239
+Skyrim.esm,RecipeResistPoison,Resist Poison Potion Recipe,,,0,,,208
+Skyrim.esm,RecipeResistShock2,Resist Shock Potion Recipe,,,0,,,208
+Skyrim.esm,RecipeResistShock1,Resist Shock Potion Recipe,,,0,,,208
+Skyrim.esm,RecipeFear2,Fear Poison Recipe,,,0,,,201
+Skyrim.esm,RecipeFear1,Fear Poison Recipe,,,0,,,201
+Skyrim.esm,RecipeResistFire2,Resist Fire Potion Recipe,,,0,,,207
+Skyrim.esm,RecipeResistFrost2,Resist Frost Potion Recipe,,,0,,,208
+Skyrim.esm,RecipeResistFrost1,Resist Frost Potion Recipe,,,0,,,208
+Skyrim.esm,RecipeResistFire1,Resist Fire Potion Recipe,,,0,,,207
+Skyrim.esm,RecipeRestoreMagicka3,Restore Magicka Potion Recipe,,,0,,,211
+Skyrim.esm,RecipeRestoreMagicka2,Restore Magicka Potion Recipe,,,0,,,211
+Skyrim.esm,RecipeRestoreMagicka1,Restore Magicka Potion Recipe,,,0,,,211
+Skyrim.esm,RecipeCureDisease2,Cure Disease Potion Recipe,,,0,,,232
+Skyrim.esm,RecipeCureDisease1,Cure Disease Potion Recipe,,,0,,,232
+Skyrim.esm,RecipeDamageHealth3,Damage Health Poison Recipe,,,0,,,209
+Skyrim.esm,RecipeDamageHealth2,Damage Health Poison Recipe,,,0,,,233
+Skyrim.esm,RecipeDamageHealth1,Damage Health Poison Recipe,,,0,,,233
+Skyrim.esm,RecipeInvisibility2,Invisibility Potion Recipe,,,0,,,209
+Skyrim.esm,RecipeInvisibility1,Invisibility Potion Recipe,,,0,,,233
+Skyrim.esm,RecipeParalysis2,Paralysis Poison Recipe,,,0,,,206
+Skyrim.esm,RecipeParalysis1,Paralysis Poison Recipe,,,0,,,206
+Skyrim.esm,RecipeRestoreHealth4,Restore Health Potion Recipe,,,0,,,210
+Skyrim.esm,RecipeRestoreHealth3,Restore Health Potion Recipe,,,0,,,210
+Skyrim.esm,RecipeRestoreHealth2,Restore Health Potion Recipe,,,0,,,210
+Skyrim.esm,RecipeRestoreHealth1,Restore Health Potion Recipe,,,0,,,234
+Skyrim.esm,WERJ13CragslaneNote,Small Note,,,0,,,209
+Skyrim.esm,dunTolvaldsCaveNote04,Hunter's Journal,,,0,,,293
+Skyrim.esm,DunLabyrinthianSpellTomeEquilibrium,Spell Tome: Equilibrium,,,0,,,311
+Skyrim.esm,Book2CommonGreatWar,The Great War,,,0,,,232
+Skyrim.esm,Book3ValuableBlades,The Rise and Fall of the Blades,,,0,,,228
+Skyrim.esm,MGRDestructionFinal,Power of the Elements,,,0,,,234
+Skyrim.esm,dunTreasMapIlinaltasDeep,Treasure Map X,,,0,,,293
+Skyrim.esm,dunTreasMapGallowsRock,Treasure Map VII,,,0,,,291
+Skyrim.esm,dunTreasMapLostValleyRedoubt,Treasure Map V,,,0,,,297
+Skyrim.esm,dunTreasMapDragonBridge,Treasure Map VIII,,,0,,,292
+Skyrim.esm,dunTreasMapFortNeugrad,Fort Neugrad Treasure Map,,,0,,,291
+Skyrim.esm,dunTreasMapWhiterun,Treasure Map IV,,,0,,,288
+Skyrim.esm,dunTreasMapKorvanjund,Treasure Map VI,,,0,,,290
+Skyrim.esm,dunTreasMapSolLightHouse,Treasure Map III,,,0,,,293
+Skyrim.esm,dunTreasMapValtheim,Treasure Map II,,,0,,,288
+Skyrim.esm,dunTreasMapBrokenHelm,Treasure Map IX,,,0,,,290
+Skyrim.esm,MS07JareeRaNote,Note From Jaree-Ra,,,0,,,205
+Skyrim.esm,DBGastonLetter,Hastily Scribbled Note,,,0,,,204
+Skyrim.esm,Book1CheapOlafAndTheDragon,Olaf and the Dragon,,,0,,,235
+Skyrim.esm,dunGauldurSealSigdis,Writ of Sealing,,,0,,,210
+Skyrim.esm,dunGauldurSealJyrik,Writ of Sealing,,,0,,,209
+Skyrim.esm,dunGauldurSealMikrul,Writ of Sealing,,,0,,,210
+Skyrim.esm,Book2CommonAMinorMaze,A Minor Maze,,,0,,,230
+Skyrim.esm,HouseDecorateSolitude,Solitude Home Decorating Guide,,,0,,,230
+Skyrim.esm,HouseDecorateWindhelm,Windhelm Home Decorating Guide,,,0,,,230
+Skyrim.esm,HouseDecorateMarkarth,Markarth Home Decorating Guide,,,0,,,230
+Skyrim.esm,Book3ValuableSongsOfSkyrimRevised,Songs of Skyrim: Revised,,,0,,,244
+Skyrim.esm,HouseDecorateRiften,Riften Home Decorating Guide,,,0,,,228
+Skyrim.esm,HouseDecorateWhiterun,Whiterun Home Decorating Guide,,,0,,,230
+Skyrim.esm,dunIrkngthandNote01,Thief's Last Words,,,0,,,209
+Skyrim.esm,dunTolvaldsCaveNote02,Ruined Trailbook,,,0,,,293
+Skyrim.esm,dunTolvaldsCaveNote03,Tattered Journal,,,0,,,293
+Skyrim.esm,dunTolvaldsCaveNote01,Faded Diary,,,0,,,293
+Skyrim.esm,dunAlftandJournalUmana01,Umana's Journal,,,0,,,286
+Skyrim.esm,dunAlftandJzharJournal01,J'zhar's Journal,,,0,,,286
+Skyrim.esm,Book3ValuableTaleOfDroZira,The Tale of Dro'Zira,,,0,,,236
+Skyrim.esm,Book2CommonCabinInTheWoods,The Cabin in the Woods,,,0,,,235
+Skyrim.esm,TG04GulumEiKillNote,Gulum-Ei's Confession,,,0,,,209
+Skyrim.esm,Book1CheapKolbAndTheDragon,Kolb & the Dragon,,,0,,,235
+Skyrim.esm,Book3ValuableDragonLanguage,Dragon Language: Myth no More,,,0,,,236
+Skyrim.esm,dunTreasMapRiverwood,Treasure Map I,,,0,,,289
+Skyrim.esm,Book3ValuableTheDragonWar,The Dragon War,,,0,,,234
+Skyrim.esm,Book1CheapCombatTips,Killing - Before You're Killed,,,0,,,233
+Skyrim.esm,Book3ValuableSaarthalNotes,Imperial Report on Saarthal,,,0,,,235
+Skyrim.esm,Book3ValuableTheApprentice,The Apprentice's Assistant,,,0,,,235
+Skyrim.esm,Book3ValuableGreatCollapse,On the Great Collapse,,,0,,,236
+Skyrim.esm,Book2CommonWatcherofStones,Watcher of Stones,,,0,,,235
+Skyrim.esm,Book3ValuableDwarvenAutomatons,Herbane's Bestiary: Automatons,,,0,,,239
+Skyrim.esm,Book2CommonHagravens,Herbane's Bestiary: Hagravens,,,0,,,229
+Skyrim.esm,Book3ValuableLostLegends,Lost Legends,,,0,,,318
+Skyrim.esm,Book2CommonGiantsAndMammoths,Ode To The Tundrastriders,,,0,,,237
+Skyrim.esm,Book2CommonTrollSlaying,Troll Slaying,,,0,,,232
+Skyrim.esm,Book2CommonCatsOfSkyrim,Cats of Skyrim,,,0,,,232
+Skyrim.esm,Book1CheapHorkers,Horker Attacks,,,0,,,226
+Skyrim.esm,Book2CommonFrostbiteSpiderVenom,Harvesting Frostbite Spider Venom,,,0,,,240
+Skyrim.esm,Book2CommonWoodcuttersWife,The Woodcutter's Wife,,,0,,,235
+Skyrim.esm,Book3ValuableThereBeDragons,There Be Dragons,,,0,,,236
+Skyrim.esm,Book2CommonRisingThreatV4,"Rising Threat, Vol. IV",,,0,,,238
+Skyrim.esm,Book2CommonRisingThreatV3,"Rising Threat, Vol. III",,,0,,,238
+Skyrim.esm,Book2CommonRisingThreatV2,"Rising Threat, Vol. II",,,0,,,238
+Skyrim.esm,Book2CommonRisingThreatV1,"Rising Threat, Vol. I",,,0,,,238
+Skyrim.esm,dunReachwaterRockEdict,Ancient Edict,,,0,,,236
+Skyrim.esm,Book1CheapNordsArise,Nords Arise!,,,0,,,229
+Skyrim.esm,QABookSpanish,á é í ó ú ñ ü ç ¿ ¡ ª º Á É Í Ó Ú Ñ Ü Ç,,,0,,,202
+Skyrim.esm,QAbookgerman,ä ö ü ß Ä Ö Ü,,,0,,,201
+Skyrim.esm,QABookItalian,à é è è ì ó ò ù É È Ì Ó Ò Á Ù,,,0,,,202
+Skyrim.esm,QAbookFrench,à â é è ê ë ù û ü î ï ô ç,,,0,,,201
+Skyrim.esm,Book3ValuableSongsOfSkyrim,Songs of Skyrim,,,0,,,237
+Skyrim.esm,Book2CommonSolitude,"Walking the World, Vol XI",,,0,,,232
+Skyrim.esm,Book2CommonThirdEra,The Third Era Timeline,,,0,,,230
+Skyrim.esm,Book3ValuableThalmor,Flight from the Thalmor,,,0,,,229
+Skyrim.esm,Book2ReligiousTalosWorship,The Talos Mistake,,,0,,,237
+Skyrim.esm,Book3ValuableSkyrimRuleOutsiderView,Skyrim's Rule,,,0,,,248
+Skyrim.esm,Book2ReligiousAlduinAkatoshDichotomy,The Alduin/Akatosh Dichotomy,,,0,,,247
+Skyrim.esm,Book4RareSongOfReturnV24,"Songs of the Return, vol 24",,,0,,,237
+Skyrim.esm,Book3ValuableGreatHarbingers,Great Harbingers,,,0,,,241
+Skyrim.esm,Book2CommonSongOfReturnV2,"Songs of the Return, Vol 2",,,0,,,238
+Skyrim.esm,Book2CommonSongOfReturnV7,"Songs of the Return, Vol 7",,,0,,,238
+Skyrim.esm,Book2CommonSongOfReturnV56,"Songs of the Return, Vol 56",,,0,,,239
+Skyrim.esm,Book4RareLycanthropicLegendsOfSkyrim,Lycanthropic Legends of Skyrim,,,0,,,249
+Skyrim.esm,Book3ValuablePhysicalitiesOfWerewolves,Physicalities of Werewolves,,,0,,,251
+Skyrim.esm,Book3ValuableDeathOfAWanderer,Death of a Wanderer,,,0,,,242
+Skyrim.esm,Book3ValuableAmongstTheDraugr,Amongst the Draugr,,,0,,,242
+Skyrim.esm,Book2CommonSongOfReturnV19,"Songs of the Return, Vol 19",,,0,,,239
+Skyrim.esm,Book2CommonWindhelmLetters,The Windhelm Letters,,,0,,,239
+Skyrim.esm,Book2CommonScourgeoftheGrayQuarter,Scourge of the Gray Quarter,,,0,,,247
+Skyrim.esm,Book4RareAccountingOfTheElderScrolls,An Accounting of the Scrolls,,,0,,,249
+Skyrim.esm,Book0NightingalesFactOrFiction,Nightingales: Fact or Fiction?,,,0,,,240
+Skyrim.esm,Book3ValuableSteppingLightly,On Stepping Lightly,,,0,,,237
+Skyrim.esm,Book2CommonRiftenOfCrossedDaggers,Of Crossed Daggers,,,0,,,242
+Skyrim.esm,Book2CommonFallFromGlory,Fall from Glory,,,0,,,233
+Skyrim.esm,Book3ValuableChaurusPie,Chaurus Pie: A Recipe,,,0,,,232
+Skyrim.esm,Book3ValuableGhostsInTheStorm,Ghosts in the Storm,,,0,,,238
+Skyrim.esm,Book1CheapNineHolds,The Holds of Skyrim,,,0,,,228
+Skyrim.esm,Book2CommonDreamOfSovngarde,A Dream of Sovngarde,,,0,,,236
+Skyrim.esm,Book1CheapWhiterun,A Gentleman's Guide to Whiterun,,,0,,,227
+Skyrim.esm,Book2CommonAlduinEntAkatosh,Alduin is Real,,,0,,,240
+Skyrim.esm,dunAbandonedPrisonNote02,Prisoner's Plan,,,0,,,214
+Skyrim.esm,dunAbandonedPrisonNote01,Guard's Orders,,,0,,,214
+Skyrim.esm,NN01SinderionsJournal,Sinderion's Field Journal,,,0,,,293
+Skyrim.esm,CWMission07EvidenceRiften,Incriminating Letter,,,0,,,215
+Skyrim.esm,SpellTomeBaneOfTheUndead,Spell Tome: Bane of the Undead,,,0,,,301
+Skyrim.esm,SpellTomeMassParalysis,Spell Tome: Mass Paralysis,,,0,,,298
+Skyrim.esm,SpellTomeGrandHealing,Spell Tome: Grand Healing,,,0,,,298
+Skyrim.esm,dunPOIVolcanicVampireJournal,Smuggler's Journal,,,0,,,290
+Skyrim.esm,dunRagnvaldBook01,The Secrets of Ragnvald,,,0,,,226
+Skyrim.esm,FFI01WyndeliusJournal,Wyndelius's Journal,,,0,,,293
+Skyrim.esm,FavorLodLetter,Private Letter,,,0,,,228
+Skyrim.esm,MS06FalkFirebeardNote,Letter from Falk Firebeard,,,0,,,211
+Skyrim.esm,TGTQ04Note01,First Letter from Linwe,,,0,,,226
+Skyrim.esm,Book2CommonOnIceWraiths,Herbane's Bestiary: Ice Wraiths,,,0,,,232
+Skyrim.esm,dunPOIforReviewDrew03Journal,Decree of Monument,,,0,,,290
+Skyrim.esm,SpellTomeDragonhide,Spell Tome: Dragonhide,,,0,,,295
+Skyrim.esm,DB003TovaLetter,Tova's Farewell,,,0,,,205
+Skyrim.esm,MGR21Book01,Shalidor's Insights,,,0,,,226
+Skyrim.esm,MGR21Book03,Shalidor's Insights,,,0,,,226
+Skyrim.esm,MGR21Book02,Shalidor's Insights,,,0,,,226
+Skyrim.esm,MGR21Book04,Shalidor's Insights,,,0,,,226
+Skyrim.esm,WE36PlayerBountyLetter,Bounty,,,0,,,212
+Skyrim.esm,WEJS01Note,Corpse Note,,,0,,,200
+Skyrim.esm,WE34Note,Justiciar Execution Order,,,0,,,198
+Skyrim.esm,WEJS12DA01WarlockNote,A Scrawled Note,,,0,,,211
+Skyrim.esm,NoteFreeformMorthalB,Gorm's Letter,,,0,,,210
+Skyrim.esm,WIAddItem07Note,Letter from Calcemo,,,0,,,205
+Skyrim.esm,FavorIdgrodNote,Idgrod's Note,,,0,,,229
+Skyrim.esm,dunMzinchaleftMalurilsJournal,Maluril's Journal,,,0,,,291
+Skyrim.esm,FavorSondasNote,Sondas's Note,,,0,,,229
+Skyrim.esm,dunVolskyggePuzzleClue,The Four Totems of Volskygge,,,0,,,231
+Skyrim.esm,MQ201MalbornAssassinNote,J'datharr's Note,,,0,,,214
+Skyrim.esm,MQ201Invitation,Invitation to Elenwen's Reception,,,0,,,229
+Skyrim.esm,MS11ButcherJournal3,Butcher Journal,,,0,,,339
+Skyrim.esm,MS11ButcherJournal1,Butcher Journal #1,,,0,,,339
+Skyrim.esm,WICastMagic04Letter,Letter from a Friend,,,0,,,233
+Skyrim.esm,FavorAeriNote,Aeri's Note,,,0,,,227
+Skyrim.esm,dunMzinchaleftWorkOrder,Mzinchaleft Work Order,,,0,,,213
+Skyrim.esm,dunIlinaltasDeepAdventurerJournal,Fisherman's Journal,,,0,,,295
+Skyrim.esm,FFRiften20SkoomaNote,Purchase Agreement,,,0,,,210
+Skyrim.esm,Book2CommonTheWispmother,The Wispmother,,,0,,,234
+Skyrim.esm,Book2CommonExplorersGuideToSkyrim,An Explorer's Guide to Skyrim,,,0,,,386
+Skyrim.esm,dunDeepwoodNote02,Forsworn Note,,,0,,,207
+Skyrim.esm,dunFortSnowhawkNoteWarlock,Necromancer's Letter,,,0,,,216
+Skyrim.esm,dunFortSnowhawkNoteImp,Commander's Note,,,0,,,212
+Skyrim.esm,dunFortSnowhawkNoteSons,Stormcloak Missive,,,0,,,237
+Skyrim.esm,dunNeugradBanditJournal,Bandit's Journal,,,0,,,285
+Skyrim.esm,dunNeugradNoteSons,Stormcloak Missive,,,0,,,232
+Skyrim.esm,dunNeugradNoteImp,Imperial Missive,,,0,,,231
+Skyrim.esm,dunOrotheimJournal,Bandit's Journal,,,0,,,280
+Skyrim.esm,dunBloatedManWrit,Bolar's Writ,,,0,,,231
+Skyrim.esm,dunPOIShorsWatchTowerNoteSons,Watchtower Guard's Letter,,,0,,,243
+Skyrim.esm,dunPOIShorsWatchTowerNoteImp,Imperial Letter,,,0,,,242
+Skyrim.esm,dunHalldirsCairnJournal,Agrius's Journal,,,0,,,285
+Skyrim.esm,dunSerpentsBluffNote,Forsworn Note,,,0,,,210
+Skyrim.esm,Book3ValuableDwarvesIII,"Dwarves, v3",,,0,,,232
+Skyrim.esm,Book3ValuableDwarvesII,"Dwarves, v2",,,0,,,231
+Skyrim.esm,Book3ValuableDwarvesI,"Dwarves, v1",,,0,,,230
+Skyrim.esm,DunPOISlaughterFishermenJournal,Fisherman's Journal,,,0,,,293
+Skyrim.esm,Book1CheapTheCodeofMalacath,The Code of Malacath,,,0,,,240
+Skyrim.esm,Book1CheapTheCityofStone,The City of Stone,,,0,,,237
+Skyrim.esm,Book2CommonButcherofMarkarth,The Bear of Markarth,,,0,,,241
+Skyrim.esm,Book2CommonMadmenoftheReach,"The ""Madmen"" of the Reach",,,0,,,240
+Skyrim.esm,TG04GoldenglowDeed,Goldenglow Bill of Sale,,,0,,,232
+Skyrim.esm,dunPOIReachSwimmerJournal,Journal,,,0,,,287
+Skyrim.esm,FavorRunilJournal,Runil's Journal,,,0,,,279
+Skyrim.esm,dunSteamcragCampNote,Official warning,,,0,,,229
+Skyrim.esm,MS11ButcherJournal2,Butcher Journal #2,,,0,,,339
+Skyrim.esm,dunMarkarthWizard_LabJournal,Aicantar's Lab Journal,,,0,,,290
+Skyrim.esm,FFRiften20SkoomaSourceNote,Shipment's Ready,,,0,,,216
+Skyrim.esm,FFRiften15Agreement,Purchase Agreement,,,0,,,209
+Skyrim.esm,FavorAdonatoBook,Adonato's Book,,,0,,,225
+Skyrim.esm,dunPOIReachLoversJournal,Karan's Journal,,,0,,,286
+Skyrim.esm,Book2CommonOblivionCrisis,The Oblivion Crisis,,,0,,,234
+Skyrim.esm,DA04PuzzleJournal,Journal of Drokt,,,0,,,279
+Skyrim.esm,MS03FrostIdentityPapers,Frost's Identity Papers,,,0,,,213
+Skyrim.esm,FFRiften08BrandSheiBook,Lymdrenn Tenvanni's Journal,,,0,,,232
+Skyrim.esm,dunIronbindLetterToBeemja,Letter to Beem-Ja,,,0,,,215
+Skyrim.esm,dunIronbindLetterToSalma,Letter to Salma,,,0,,,214
+Skyrim.esm,DA13AfflictedLetter,Unsent Afflicted Letter,,,0,,,291
+Skyrim.esm,book2CommonSongAskeldeMen,Song of the Askelde Men,,,0,,,234
+Skyrim.esm,book2CommonDwarvenArchitectureVolIII,Dwemer Inquiries Vol III,,,0,,,247
+Skyrim.esm,book2CommonDwarvenArchitectureVolII,Dwemer Inquiries Vol II,,,0,,,246
+Skyrim.esm,book2CommonDwarvenArchitectureVolI,Dwemer Inquiries Vol I,,,0,,,245
+Skyrim.esm,Book2CommonPirateKing,Pirate King of the Abecean,,,0,,,232
+Skyrim.esm,dunGeirmundsEpitaphNote,Geirmund's Epitaph,,,0,,,213
+Skyrim.esm,Book3ValuableForgeHammerAndAnvil,"Forge, Hammer and Anvil",,,0,,,246
+Skyrim.esm,Book3ValuableSovngardeReexamination,Sovngarde: A Reexamination,,,0,,,245
+Skyrim.esm,Book2CommonDunmerOfSkyrim,Dunmer of Skyrim,,,0,,,234
+Skyrim.esm,MS02MadanachNote,Madanach's Note,,,0,,,206
+Skyrim.esm,dunSleepingTreeCampNote01,Ysolda's Message,,,0,,,215
+Skyrim.esm,dunWhiteRiverWatchHajvarrJournal,Hajvarr's Journal,,,0,,,294
+Skyrim.esm,dunWhiteRiverWatchBlankBook,Ulfr's Book,,,0,,,237
+Skyrim.esm,dunWhiteRiverWatchNote,Note to Rodulf,,,0,,,212
+Skyrim.esm,Book3ValuableFalmer,The Falmer: A Study,,,0,,,228
+Skyrim.esm,Book4RareNightMother,The Night Mother's Truth,,,0,,,233
+Skyrim.esm,Book2CommonNordsOfSkyrim,Nords of Skyrim,,,0,,,233
+Skyrim.esm,dunPOIWitchNote,Anise's Letter,,,0,,,224
+Skyrim.esm,dunMiddenTreasureMap,Velehk Sain's Treasure Map,,,0,,,210
+Skyrim.esm,dunPOITundraThalmorNote,Lorcalin's Orders,,,0,,,213
+Skyrim.esm,dunPOISmugglersDenNote,Smugglers' Note,,,0,,,212
+Skyrim.esm,dunPOIChillwindJournal2,Merchant's Journal,,,0,,,285
+Skyrim.esm,dunPOITundraMarshDogJournal,Journal,,,0,,,289
+Skyrim.esm,TGTQ02SabineNote,Balmora Blue Note,,,0,,,206
+Skyrim.esm,dunMzinchaleftGuardNote,Mzinchaleft Guard's Note,,,0,,,213
+Skyrim.esm,dunPOIChillwindJournal1,Adventurer's Journal,,,0,,,285
+Skyrim.esm,MS01ThonarJournal,Thonar's Journal,,,0,,,289
+Skyrim.esm,MS01NeposJournal,Nepos's Journal,,,0,,,288
+Skyrim.esm,MS01DrystonNote,Dryston's Note,,,0,,,229
+Skyrim.esm,MS01WeylinNote,Weylin's Note,,,0,,,228
+Skyrim.esm,MS01MargretJournal,Margret's Journal,,,0,,,290
+Skyrim.esm,dunFrostflowAbyssNote04,Bloodstained note,,,0,,,218
+Skyrim.esm,dunFrostflowAbyssNote03,Scrawled page,,,0,,,213
+Skyrim.esm,dunFrostflowAbyssJournal03,Ramati's Journal,,,0,,,288
+Skyrim.esm,dunMiddenInvestigationBook,Midden Incident Report,,,0,,,288
+Skyrim.esm,MS01EltrysNote,Eltrys' Note,,,0,,,271
+Skyrim.esm,POIFallForestRyanTreasureNote,Note,,,0,,,243
+Skyrim.esm,POIFallForestRyanTrollNote,Note,,,0,,,216
+Skyrim.esm,dunFrostmereCryptKyrJournal,Kyr's Log,,,0,,,289
+Skyrim.esm,dunFrostmereCryptEisaJournal,Eisa's Journal,,,0,,,378
+Skyrim.esm,dunFrostflowAbyssJournal02,Sudi's Journal,,,0,,,288
+Skyrim.esm,dunFrostflowAbyssNote02,Mani's Letter,,,0,,,237
+Skyrim.esm,dunFrostmereCryptBountyNote1,Kyr's Bounty,,,0,,,218
+Skyrim.esm,dunFrostmereCryptEisaNote1,Ra'jirr's Note,,,0,,,235
+Skyrim.esm,TG05GallusJournalPre,Gallus's Encoded Journal,,,0,,,286
+Skyrim.esm,dunPOIFallForestRyan01Journal,Alchemist's Journal,,,0,,,291
+Skyrim.esm,DB06MaroDadLetter,Letter from Father,,,0,,,207
+Skyrim.esm,BQ04BountyLetter,Bounty,,,0,,,206
+Skyrim.esm,DB01AventusLetter,Letter from the Steward,,,0,,,207
+Skyrim.esm,MS10BloodHorkerOrders,Blood Horker Orders,,,0,,,211
+Skyrim.esm,dunBleakFallsBarrowNote01,Note to Thomas,,,0,,,239
+Skyrim.esm,dunNchuandAlethiusNote,Alethius's Notes,,,0,,,236
+Skyrim.esm,dunNchuandZelKragBook,Krag's Journal,,,0,,,231
+Skyrim.esm,DBHandPrintNote,Note,,,0,,,205
+Skyrim.esm,dunRedEagleRite,Red Eagle's Rite,,,0,,,277
+Skyrim.esm,Book2CommonLegendofRedEagle,The Legend of Red Eagle,,,0,,,321
+Skyrim.esm,dunNchuandZelErjBook,Erj's Notes,,,0,,,230
+Skyrim.esm,dunMistwatchNote01,Note,,,0,,,232
+Skyrim.esm,BQ03BountyLetter,Bounty,,,0,,,206
+Skyrim.esm,BQ02BountyLetter,Bounty,,,0,,,206
+Skyrim.esm,dunDeepwoodNote01,Forsworn Missive,,,0,,,207
+Skyrim.esm,dunChillwindDepthsNote,Torn Note,,,0,,,231
+Skyrim.esm,DunPoiAlchemistsJournal,Alchemist's Journal,,,0,,,285
+Skyrim.esm,MGRDestruction02,Power of the Elements,,,0,,,231
+Skyrim.esm,MGRDestruction04,Power of the Elements,,,0,,,231
+Skyrim.esm,MGRDestruction03,Power of the Elements,,,0,,,231
+Skyrim.esm,MGRDestruction01,Power of the Elements,,,0,,,231
+Skyrim.esm,DunPoiHuntersJournal,Hunter's Journal,,,0,,,282
+Skyrim.esm,DUNPOIDragonAttackNote,Note to the Authorities,,,0,,,212
+Skyrim.esm,dunPOIPineForest21Note,Thalmor Orders,,,0,,,212
+Skyrim.esm,BQ01BountyLetter,Bounty,,,0,,,206
+Skyrim.esm,FreeformSalviusFarmALetter,Rogatus's Letter,,,0,,,216
+Skyrim.esm,dunAnsilvundLetter04,Lu-ah's Journal,,,0,,,292
+Skyrim.esm,dunAnsilvundLetter01,Imperial Condolences,,,0,,,210
+Skyrim.esm,dunVolunruudGenealogistJournal,Heddic's Volunruud Notes,,,0,,,292
+Skyrim.esm,dunFolgunthurJournal2,Daynas Valen's Notes,,,0,,,283
+Skyrim.esm,dunFolgunthurJournal1,Daynas Valen's Journal,,,0,,,283
+Skyrim.esm,TG07ValdDebt,Vald's Debt,,,0,,,202
+Skyrim.esm,dunForelhostDeathNote01,Note,,,0,,,237
+Skyrim.esm,dunForelhostPoisonNote01,Note,,,0,,,214
+Skyrim.esm,dunForelhostGardenNote01,Orders,,,0,,,214
+Skyrim.esm,dunForelhostAlchemistNote02,Rahgot's Reply,,,0,,,217
+Skyrim.esm,dunForelhostAlchemistNote01,Alchemist's Note,,,0,,,217
+Skyrim.esm,FreeformRiverwood01LetterSven,Sven's Fake Letter from Faendal,,,0,,,219
+Skyrim.esm,FreeformRiverwood01LetterFaendal,Faendal's Fake Letter from Sven,,,0,,,212
+Skyrim.esm,dunLostProspectMineJournal,Miner's Journal,,,0,,,288
+Skyrim.esm,WIKill06BountyLetter,Contract,,,0,,,210
+Skyrim.esm,DA04ElderScrollFurled,Elder Scroll,,,0,,,242
+Skyrim.esm,dunPinewatchNote05,Roras's Letter,,,0,,,208
+Skyrim.esm,dunPinewatchNote04,Father's Missive,,,0,,,208
+Skyrim.esm,dunPinewatchNote03,Rigel's Letter,,,0,,,208
+Skyrim.esm,Book2CommonYngolLore,Yngol and the Sea-Ghosts,,,0,,,229
+Skyrim.esm,DunHillgrundsTombGolldirsLetter02,Note from Agna,,,0,,,223
+Skyrim.esm,dunShipwreck04TriusNote,For Shelly,,,0,,,237
+Skyrim.esm,dunBrokenOarHargarJournal,Hargar's Journal,,,0,,,287
+Skyrim.esm,QABook,123 Abc Def Ghijklmnop Qrstu VWXYZ 123456789,,,0,,,234
+Skyrim.esm,dunAngarvundeJournal01,Medresi's Notes,,,0,,,284
+Skyrim.esm,dunEmbershardTatteredJournal,Tattered Journal,,,0,,,290
+Skyrim.esm,Book2CommonFjoriAndHolgeir,Of Fjori and Holgeir,,,0,,,235
+Skyrim.esm,dunYngolBookPuzzleClue,Notes on Yngol Barrow,,,0,,,231
+Skyrim.esm,dunHighGateSpellTomeFlamingFamiliar,Spell Tome: Conjure Flaming Familiar,,,0,,,248
+Skyrim.esm,MGRitual02Book4,Master Illusion Text,,,0,,,230
+Skyrim.esm,MGRitual02Book3,Master Illusion Text,,,0,,,230
+Skyrim.esm,MGRitual02Book2,Master Illusion Text,,,0,,,230
+Skyrim.esm,MGRitual02Book1,Master Illusion Text,,,0,,,230
+Skyrim.esm,dunTrevasSpellTomeSpectralArrow,Spell Tome: Spectral Arrow,,,0,,,244
+Skyrim.esm,MS05KingOlafBook01,King Olaf's Verse,,,0,,,228
+Skyrim.esm,dunRannveigSildsJournal,Sild's Journal,,,0,,,285
+Skyrim.esm,SpellTomeTurnGreaterUndead,Spell Tome: Turn Greater Undead,,,0,,,303
+Skyrim.esm,SpellTomeCircleOfProtection,Spell Tome: Circle Of Protection,,,0,,,304
+Skyrim.esm,SpellTomeHealOther,Spell Tome: Heal Other,,,0,,,295
+Skyrim.esm,SpellTomeRepelUndead,Spell Tome: Repel Undead,,,0,,,297
+Skyrim.esm,SpellTomeRepelLesserUndead,Spell Tome: Repel Lesser Undead,,,0,,,303
+Skyrim.esm,SpellTomeGreaterWard,Spell Tome: Greater Ward,,,0,,,297
+Skyrim.esm,SpellTomeTurnUndead,Spell Tome: Turn Undead,,,0,,,296
+Skyrim.esm,SpellTomeSteadfastWard,Spell Tome: Steadfast Ward,,,0,,,299
+Skyrim.esm,SpellTomeTurnLesserUndead,Spell Tome: Turn Lesser Undead,,,0,,,302
+Skyrim.esm,SpellTomeHealingHands,Spell Tome: Healing Hands,,,0,,,298
+Skyrim.esm,SpellTomeFastHealing,Spell Tome: Fast Healing,,,0,,,297
+Skyrim.esm,SpellTomeHysteria,Spell Tome: Hysteria,,,0,,,291
+Skyrim.esm,SpellTomeCallToArms,Spell Tome: Call To Arms,,,0,,,293
+Skyrim.esm,SpellTomeHarmony,Spell Tome: Harmony,,,0,,,290
+Skyrim.esm,SpellTomeMayhem,Spell Tome: Mayhem,,,0,,,289
+Skyrim.esm,SpellTomeRout,Spell Tome: Rout,,,0,,,287
+Skyrim.esm,SpellTomePacify,Spell Tome: Pacify,,,0,,,289
+Skyrim.esm,SpellTomeInvisibility,Spell Tome: Invisibility,,,0,,,295
+Skyrim.esm,SpellTomeFrenzy,Spell Tome: Frenzy,,,0,,,289
+Skyrim.esm,SpellTomeRally,Spell Tome: Rally,,,0,,,288
+Skyrim.esm,SpellTomeFear,Spell Tome: Fear,,,0,,,287
+Skyrim.esm,SpellTomeCalm,Spell Tome: Calm,,,0,,,287
+Skyrim.esm,SpellTomeMuffle,Spell Tome: Muffle,,,0,,,289
+Skyrim.esm,SpellTomeLightningStorm,Spell Tome: Lightning Storm,,,0,,,300
+Skyrim.esm,SpellTomeBlizzard,Spell Tome: Blizzard,,,0,,,294
+Skyrim.esm,SpellTomeFireStorm,Spell Tome: Fire Storm,,,0,,,295
+Skyrim.esm,SpellTomeWallOfStorms,Spell Tome: Wall of Storms,,,0,,,298
+Skyrim.esm,SpellTomeWallOfFrost,Spell Tome: Wall of Frost,,,0,,,297
+Skyrim.esm,SpellTomeWallOfFlames,Spell Tome: Wall of Flames,,,0,,,298
+Skyrim.esm,SpellTomeChainLightning,Spell Tome: Chain Lightning,,,0,,,300
+Skyrim.esm,SpellTomeIceStorm,Spell Tome: Ice Storm,,,0,,,294
+Skyrim.esm,SpellTomeFireball,Spell Tome: Fireball,,,0,,,294
+Skyrim.esm,SpellTomeLightningCloak,Spell Tome: Lightning Cloak,,,0,,,300
+Skyrim.esm,SpellTomeFrostCloak,Spell Tome: Frost Cloak,,,0,,,296
+Skyrim.esm,SpellTomeFlameCloak,Spell Tome: Flame Cloak,,,0,,,296
+Skyrim.esm,SpellTomeShockRune,Spell Tome: Lightning Rune,,,0,,,295
+Skyrim.esm,SpellTomeFrostRune,Spell Tome: Frost Rune,,,0,,,295
+Skyrim.esm,SpellTomeFireRune,Spell Tome: Fire Rune,,,0,,,294
+Skyrim.esm,SpellTomeLightningBolt,Spell Tome: Lightning Bolt,,,0,,,299
+Skyrim.esm,SpellTomeIceSpike,Spell Tome: Ice Spike,,,0,,,294
+Skyrim.esm,SpellTomeFirebolt,Spell Tome: Firebolt,,,0,,,294
+Skyrim.esm,SpellTomeStormThrall,Spell Tome: Storm Thrall,,,0,,,297
+Skyrim.esm,SpellTomeFrostThrall,Spell Tome: Frost Thrall,,,0,,,297
+Skyrim.esm,SpellTomeFlameThrall,Spell Tome: Flame Thrall,,,0,,,297
+Skyrim.esm,SpellTomeDeadThrall,Spell Tome: Dead Thrall,,,0,,,296
+Skyrim.esm,SpellTomeExpelDaedra,Spell Tome: Expel Daedra,,,0,,,297
+Skyrim.esm,SpellTomeDreadZombie,Spell Tome: Dread Zombie,,,0,,,297
+Skyrim.esm,SpellTomeCommandDaedra,Spell Tome: Command Daedra,,,0,,,299
+Skyrim.esm,SpellTomeRevenant,Spell Tome: Revenant,,,0,,,294
+Skyrim.esm,SpellTomeBoundBow,Spell Tome: Bound Bow,,,0,,,294
+Skyrim.esm,SpellTomeConjureStormAtronach,Spell Tome: Conjure Storm Atronach,,,0,,,306
+Skyrim.esm,SpellTomeConjureFrostAtronach,Spell Tome: Conjure Frost Atronach,,,0,,,306
+Skyrim.esm,SpellTomeBanishDaedra,Spell Tome: Banish Daedra,,,0,,,298
+Skyrim.esm,SpellTomeBoundBattleaxe,Spell Tome: Bound Battleaxe,,,0,,,300
+Skyrim.esm,SpellTomeConjureFlameAtronach,Spell Tome: Conjure Flame Atronach,,,0,,,306
+Skyrim.esm,SpellTomeReanimateCorpse,Spell Tome: Reanimate Corpse,,,0,,,301
+Skyrim.esm,SpellTomeDetectUndead,Spell Tome: Detect Undead,,,0,,,297
+Skyrim.esm,SpellTomeEbonyflesh,Spell Tome: Ebonyflesh,,,0,,,295
+Skyrim.esm,SpellTomeParalyze,Spell Tome: Paralyze,,,0,,,293
+Skyrim.esm,SpellTomeDetectLife,Spell Tome: Detect Life,,,0,,,295
+Skyrim.esm,SpellTomeWaterbreathing,Spell Tome: Waterbreathing,,,0,,,299
+Skyrim.esm,SpellTomeTelekinesis,Spell Tome: Telekinesis,,,0,,,296
+Skyrim.esm,SpellTomeIronflesh,Spell Tome: Ironflesh,,,0,,,294
+Skyrim.esm,SpellTomeStoneflesh,Spell Tome: Stoneflesh,,,0,,,295
+Skyrim.esm,SpellTomeMagelight,Spell Tome: Magelight,,,0,,,294
+Skyrim.esm,WE100Letter,Treasure Hunter's Note,,,0,,,266
+Skyrim.esm,Book2ReligiousAKissSweetMother,"A Kiss, Sweet Mother",,,0,,,241
+Skyrim.esm,Book1CheapUncommonTaste,Uncommon Taste,,,0,,,233
+Skyrim.esm,SpellTomeHealing,Spell Tome: Healing,,,0,,,293
+Skyrim.esm,SpellTomeLesserWard,Spell Tome: Lesser Ward,,,0,,,296
+Skyrim.esm,SpellTomeCourage,Spell Tome: Courage,,,0,,,290
+Skyrim.esm,SpellTomeFury,Spell Tome: Fury,,,0,,,287
+Skyrim.esm,SpellTomeConjureFamiliar,Spell Tome: Conjure Familiar,,,0,,,301
+Skyrim.esm,SpellTomeRaiseZombie,Spell Tome: Raise Zombie,,,0,,,297
+Skyrim.esm,SpellTomeBoundSword,Spell Tome: Bound Sword,,,0,,,296
+Skyrim.esm,SpellTomeOakflesh,Spell Tome: Oakflesh,,,0,,,293
+Skyrim.esm,SpellTomeCandlelight,Spell Tome: Candlelight,,,0,,,296
+Skyrim.esm,DA16TorporBook,The Dreamstride,,,0,,,227
+Skyrim.esm,DBCiceroJournal04,Cicero's Journal - Volume 4,,,0,,,279
+Skyrim.esm,DBCiceroJournal03,Cicero's Journal - Volume 3,,,0,,,279
+Skyrim.esm,DBCiceroJournal02,Cicero's Journal - Volume 2,,,0,,,279
+Skyrim.esm,DBCiceroJournal01,Cicero's Journal - Volume 1,,,0,,,279
+Skyrim.esm,SpellTomeSoulTrap,Spell Tome: Soul Trap,,,0,,,294
+Skyrim.esm,SpellTomeSparks,Spell Tome: Sparks,,,0,,,292
+Skyrim.esm,SpellTomeFrostbite,Spell Tome: Frostbite,,,0,,,295
+Skyrim.esm,SpellTomeFlames,Spell Tome: Flames,,,0,,,292
+Skyrim.esm,DA07KeepersoftheRazorNotes,The Keepers of the Razor,,,0,,,298
+Skyrim.esm,dunFaldarsToothCookJournal,Cook's Journal,,,0,,,288
+Skyrim.esm,DA07MythicDawnMuseumPamphlet,Museum Pamphlet,,,0,,,218
+Skyrim.esm,dunForelhostGrifterNote,Valmir's Orders,,,0,,,213
+Skyrim.esm,dunNchuandZelStrommBook,Stromm's Diary,,,0,,,232
+Skyrim.esm,dunLostEchoCaveNote,Old Tome,,,0,,,238
+Skyrim.esm,dunNchuandZelFinalBook,Staubin's Diary,,,0,,,231
+Skyrim.esm,dunHarmugstahlJournal01,Journal,,,0,,,285
+Skyrim.esm,CWFortGreenwallNoteFood01,Note,,,0,,,215
+Skyrim.esm,dunAlftandJournalSulla01,Sulla's Journal,,,0,,,286
+Skyrim.esm,dunAlftandManifestJournal01,Expedition Manifest,,,0,,,289
+Skyrim.esm,dunAlftandEndrastsJournal01,Endrast's Journal,,,0,,,289
+Skyrim.esm,CWFortGreenwallNoteTraitor01,Letter,,,0,,,218
+Skyrim.esm,CWFortGreymoorNoteArchery01,Notice,,,0,,,241
+Skyrim.esm,CWFortGreymoorNoteAgnis02,Complaint Letter,,,0,,,215
+Skyrim.esm,CWFortGreymoorNoteAgnis01,Soldier's Request,,,0,,,239
+Skyrim.esm,dunYngvildJournal04,"Arondil's Journal, Part 4",,,0,,,281
+Skyrim.esm,dunYngvildJournal03,"Arondil's Journal, Part 3",,,0,,,281
+Skyrim.esm,dunYngvildJournal02,"Arondil's Journal, Part 2",,,0,,,281
+Skyrim.esm,dunYngvildJournal01,"Arondil's Journal, Part 1",,,0,,,281
+Skyrim.esm,dunSilentMoonsLunarBook,Notes On The Lunar Forge,,,0,,,233
+Skyrim.esm,DA07BookMythicDawnCommentariesV4,Mythic Dawn Commentaries 4,,,0,,,247
+Skyrim.esm,DA07BookMythicDawnCommentariesV3,Mythic Dawn Commentaries 3,,,0,,,247
+Skyrim.esm,DA07BookMythicDawnCommentariesV2,Mythic Dawn Commentaries 2,,,0,,,247
+Skyrim.esm,DA07BookMythicDawnCommentariesV1,Mythic Dawn Commentaries 1,,,0,,,247
+Skyrim.esm,TG03SabjornLetter,Promissory Note,,,0,,,207
+Skyrim.esm,dunForelhostJournal,Skorm Snow-Strider's Journal,,,0,,,281
+Skyrim.esm,TGTQ04Note,Second Letter from Linwe,,,0,,,224
+Skyrim.esm,TGTQ03SolitudeLetter,Letter from Solitude,,,0,,,210
+Skyrim.esm,dunRobbersGorgeJournal,Bandit Leader's Journal,,,0,,,284
+Skyrim.esm,dunPinewatchNote02,Note to Rhorlak,,,0,,,208
+Skyrim.esm,dunPinewatchNote01,Warning,,,0,,,227
+Skyrim.esm,MG03Book03,Fragment: On Artaeum,,,0,,,220
+Skyrim.esm,MG03Book02,The Last King of the Ayleids,,,0,,,220
+Skyrim.esm,dunMiddenAtronachForgeBook,Atronach Forge Manual,,,0,,,235
+Skyrim.esm,FFRiftenWarmthofMara,The Warmth of Mara,,,0,,,210
+Skyrim.esm,DB06IncriminatingLetter,Incriminating Letter,,,0,,,213
+Skyrim.esm,WIKill04ThanksLetter,Letter from <Alias=Enemy>,,,0,,,210
+Skyrim.esm,WIKill04RewardLetter,Letter from <Alias=Enemy>,,,0,,,210
+Skyrim.esm,MQ202GissurNote,Gissur's Note,,,0,,,205
+Skyrim.esm,MQ202ShavariNote,Shavari's Note,,,0,,,206
+Skyrim.esm,dunAlftandDwemerStudy01,Research Notes,,,0,,,232
+Skyrim.esm,DB08Cookbook,Uncommon Taste - Signed,,,0,,,221
+Skyrim.esm,FreeformWinterholdCLetter,Isabelle's Letter,,,0,,,239
+Skyrim.esm,FreeformWinterholdCollegeANotes,Faralda's Notes,,,0,,,245
+Skyrim.esm,DB04aSealedLetter,Amaund Motierre's Sealed Letter,,,0,,,231
+Skyrim.esm,dunCidhnaMineNote,Scribbled Note,,,0,,,231
+Skyrim.esm,DB04aLetterofCredit,Letter of Credit,,,0,,,233
+Skyrim.esm,DA02BookBoethiahsProving,Boethiah's Proving,,,0,,,331
+Skyrim.esm,MS12QuintusLetter,Letter from Quintus Navale,,,0,,,207
+Skyrim.esm,MS09ImperialOrder,Imperial Order,,,0,,,207
+Skyrim.esm,DBEntranceLetter,Mysterious Note,,,0,,,206
+Skyrim.esm,CWMission07EvidenceLetter,Incriminating Letter,,,0,,,215
+Skyrim.esm,CWMission07InformantLetterImperial,Anonymous Letter,,,0,,,224
+Skyrim.esm,CWMission07InformantLetterSons,Anonymous Letter,,,0,,,220
+Skyrim.esm,MG03Book01,Night of Tears,,,0,,,225
+Skyrim.esm,TG02BillofSale,Goldenglow Bill of Sale,,,0,,,228
+Skyrim.esm,MS09Letter02,Letter from Jon,,,0,,,226
+Skyrim.esm,MS09Letter01,Letter from Olfina,,,0,,,202
+Skyrim.esm,dunFrostflowAbyssJournal,Habd's Journal,,,0,,,286
+Skyrim.esm,dunFrostflowAbyssNote,Habd's Death Letter,,,0,,,211
+Skyrim.esm,DA13AfflictedJournal01,Afflicted's Note,,,0,,,212
+Skyrim.esm,MGR10Note,Sergius's Note,,,0,,,199
+Skyrim.esm,MGR20Note,Urag's Note,,,0,,,223
+Skyrim.esm,DB08IdentityPapers,Gourmet's Writ of Passage,,,0,,,208
+Skyrim.esm,DB07Journal,Cicero's Journal - Final Volume,,,0,,,273
+Skyrim.esm,DB06Schedule,Gaius Maro's Schedule,,,0,,,202
+Skyrim.esm,MQ202SkyHavenBook,Annals of the Dragonguard,,,0,,,227
+Skyrim.esm,MQ201EsbernDossier,Thalmor Dossier: Esbern,,,0,,,290
+Skyrim.esm,WIAssault02Letter,Request from,,,0,,,231
+Skyrim.esm,MQ201ElenwenOfficeNote,Dragon Investigation: Current Status,,,0,,,212
+Skyrim.esm,MS09Missive,Imperial Missive,,,0,,,221
+Skyrim.esm,MS13ArvelsJournal,Arvel's Journal,,,0,,,279
+Skyrim.esm,WIAddItem03Contract,Contract,,,0,,,199
+Skyrim.esm,MG06SynodJournal1,Research Log,,,0,,,279
+Skyrim.esm,DA04RuminationsOnElderScrolls,Ruminations on the Elder Scrolls,,,0,,,239
+Skyrim.esm,MQ105Note,Mysterious Note,,,0,,,199
+Skyrim.esm,Book4RareEffectsOfTheElderScrolls,Effects of the Elder Scrolls,,,0,,,242
+Skyrim.esm,Book2CommonPensionOfAncestorMoth,Pension of the Ancestor Moth,,,0,,,241
+Skyrim.esm,SkillBlock5,Battle of Red Mountain,,,0,,,224
+Skyrim.esm,SkillEnchanting5,Catalogue of Armor Enchantments,,,0,,,231
+Skyrim.esm,SkillEnchanting4,Catalogue of Weapon Enchantments,,,0,,,230
+Skyrim.esm,SkillEnchanting3,Twin Secrets,,,0,,,230
+Skyrim.esm,SkillEnchanting2,A Tragedy in Black,,,0,,,230
+Skyrim.esm,SkillEnchanting1,Enchanter's Primer,,,0,,,229
+Skyrim.esm,SkillPickpocket5,Guide to Better Thieving,,,0,,,229
+Skyrim.esm,T02LoveLetter,Faleen's Letter to Calcelmo,,,0,,,203
+Skyrim.esm,T02LovePoem,Love Poem,,,0,,,273
+Skyrim.esm,WIKill03InheritanceLetter,Letter of Inheritance,,,0,,,215
+Skyrim.esm,TG05GallusJournal,Gallus's Journal,,,0,,,283
+Skyrim.esm,DA04OghmaInfinium,Oghma Infinium,,,0,,,371
+Skyrim.esm,DunHillgrundsTombValsVeransLetter,Letter to Vals Veran,,,0,,,223
+Skyrim.esm,DunHillgrundsTombGolldirsLetter,Letter to Golldir,,,0,,,245
+Skyrim.esm,DA04ElderScroll,Elder Scroll,,,0,,,1047
+Skyrim.esm,MS14AlvasJournal,Alva's Journal,,,0,,,278
+Skyrim.esm,DA01GrislyGrimoire,Malyn Varen's Grimoire,,,0,,,233
+Skyrim.esm,MGR01Book1,Tolfdir's Book,,,0,,,219
+Skyrim.esm,MS11ButcherFlyer,Beware the Butcher!,,,0,,,253
+Skyrim.esm,MS10SuvarisJournal,Suvaris Atheron's Logbook,,,0,,,280
+Skyrim.esm,Book3ValuableWordsofClanMotherAhnissi,Words of Clan Mother Ahnissi,,,0,,,247
+Skyrim.esm,Book2CommonVernaccusandBourlor,Vernaccus and Bourlor,,,0,,,243
+Skyrim.esm,SkillSneak1,Three Thieves,,,0,,,226
+Skyrim.esm,Book1CheapTheYellowBookofRiddles,Yellow Book of Riddles,,,0,,,241
+Skyrim.esm,Book3ValuableTheWraithsWeddingDowry,Wraith's Wedding Dowry,,,0,,,244
+Skyrim.esm,Book4RareWaroftheFirstCouncil,War of the First Council,,,0,,,239
+Skyrim.esm,Book2ReligiousTheMonomyth,The Monomyth,,,0,,,234
+Skyrim.esm,SkillMarksman2,The Marksmanship Lesson,,,0,,,232
+Skyrim.esm,Book2CommonTheHopeoftheRedoran,The Hope of the Redoran,,,0,,,240
+Skyrim.esm,Book3ValuableFinalLesson,Final Lesson,,,0,,,234
+Skyrim.esm,Book2CommonCakeandTheDiamond,The Cake and The Diamond,,,0,,,237
+Skyrim.esm,Book2CommonTheArcturianHeresy,The Arcturian Heresy,,,0,,,242
+Skyrim.esm,Book2ReligiousSpiritofNirn,Spirit of Nirn,,,0,,,235
+Skyrim.esm,Book4RareInvocationofAzura,Invocation of Azura,,,0,,,235
+Skyrim.esm,Book4RareChroniclesofNchuleft,Chronicles of Nchuleft,,,0,,,238
+Skyrim.esm,Book4RareCharwichKoniingeLettersBookIV,"Charwich-Koniinge Letters, v4",,,0,,,247
+Skyrim.esm,Book3ValuableCharwichKoniingeLettersBookIII,"Charwich-Koniinge Letters, v3",,,0,,,252
+Skyrim.esm,Book3ValuableCharwichKoniingeLettersBookII,"Charwich-Koniinge, v2",,,0,,,251
+Skyrim.esm,Book3ValuableCharwichKoniingeLettersBookI,"Charwich-Koniinge Letters, v1",,,0,,,250
+Skyrim.esm,Book2CommonChancesFolly,Chance's Folly,,,0,,,232
+Skyrim.esm,SkillAlteration2,Breathing Water,,,0,,,292
+Skyrim.esm,Book4RareBoethiahsGlory,Boethiah's Glory,,,0,,,232
+Skyrim.esm,Book2CommonAntecedentsofDwemerLaw,Antecedants of Dwemer Law,,,0,,,246
+Skyrim.esm,Book4RareAncientTalesoftheDwemerPartVI,Chimarvamidium,,,0,,,247
+Skyrim.esm,Book2ReligiousAncestorsandtheDunmer,Ancestors and the Dunmer,,,0,,,244
+Skyrim.esm,Book2ReligiousAedraandDaedra,Aedra and Daedra,,,0,,,239
+Skyrim.esm,Book3ValuableAShortHistoryofMorrowind,Short History of Morrowind,,,0,,,246
+Skyrim.esm,Book0WolfQueenV7,"The Wolf Queen, v7",,,0,,,229
+Skyrim.esm,SkillSpeechcraft3,"2920, Second Seed, v5",,,0,,,230
+Skyrim.esm,Book0WolfQueenV5,"The Wolf Queen, v5",,,0,,,229
+Skyrim.esm,SkillSpeechcraft5,Biography of the Wolf Queen,,,0,,,230
+Skyrim.esm,SkillPickpocket1,Purloined Shadows,,,0,,,231
+Skyrim.esm,SkillSneak4,Legend of Krately House,,,0,,,224
+Skyrim.esm,SkillSneak3,Sacred Witness,,,0,,,588
+Skyrim.esm,SkillSneak2,"2920, Last Seed, v8",,,0,,,225
+Skyrim.esm,Book4RareTheWolfQueenV6,"The Wolf Queen, v6",,,0,,,234
+Skyrim.esm,SkillLockpicking5,Surfeit of Thieves,,,0,,,231
+Skyrim.esm,SkillLockpicking4,Advances in Lockpicking,,,0,,,231
+Skyrim.esm,SkillLockpicking3,Proper Lock Design,,,0,,,232
+Skyrim.esm,SkillLockpicking2,"The Wolf Queen, v1",,,0,,,230
+Skyrim.esm,SkillLockpicking1,The Locked Room,,,0,,,230
+Skyrim.esm,SkillRestoration5,"Mystery of Talara, v 2",,,0,,,298
+Skyrim.esm,SkillRestoration4,"2920, Rain's Hand, v4",,,0,,,298
+Skyrim.esm,SkillRestoration3,The Exodus,,,0,,,298
+Skyrim.esm,SkillRestoration2,Racial Phylogeny,,,0,,,298
+Skyrim.esm,SkillRestoration1,Withershins,,,0,,,298
+Skyrim.esm,SkillIllusion5,"Mystery of Talara, Part 4",,,0,,,288
+Skyrim.esm,SkillIllusion4,Before the Ages of Man,,,0,,,288
+Skyrim.esm,SkillIllusion3,The Black Arts On Trial,,,0,,,288
+Skyrim.esm,SkillIllusion2,"2920, Sun's Dawn, v2",,,0,,,288
+Skyrim.esm,SkillIllusion1,Incident at Necrom,,,0,,,288
+Skyrim.esm,SkillSpeechcraft2,"A Dance in Fire, v7",,,0,,,232
+Skyrim.esm,SkillSpeechcraft1,"A Dance in Fire, v6",,,0,,,230
+Skyrim.esm,Book02920v7,"2920, Sun's Height, v7",,,0,,,220
+Skyrim.esm,Book0WolfQueenV4,"The Wolf Queen, v4",,,0,,,229
+Skyrim.esm,SkillSpeechcraft4,The Buying Game,,,0,,,231
+Skyrim.esm,SkillMarksman5,"The Black Arrow, v2",,,0,,,231
+Skyrim.esm,SkillMarksman4,Father Of The Niben,,,0,,,231
+Skyrim.esm,SkillMarksman3,Vernaccus and Bourlor,,,0,,,231
+Skyrim.esm,Book4RareADanceInFireV5,"A Dance in Fire, v5",,,0,,,233
+Skyrim.esm,SkillMarksman1,The Gold Ribbon of Merit,,,0,,,233
+Skyrim.esm,SkillLightArmor5,Rislav The Righteous,,,0,,,234
+Skyrim.esm,SkillLightArmor4,The Refugees,,,0,,,233
+Skyrim.esm,SkillLightArmor3,Jornibret's Last Dance,,,0,,,235
+Skyrim.esm,SkillLightArmor2,Ice and Chitin,,,0,,,234
+Skyrim.esm,SkillLightArmor1,The Rear Guard,,,0,,,234
+Skyrim.esm,Book0PallaV1,"Palla, volume 1",,,0,,,221
+Skyrim.esm,Book0ArgonianAccountBook3,"Argonian Account, Book 3",,,0,,,234
+Skyrim.esm,Book0WolfQueenV3,"The Wolf Queen, v3",,,0,,,229
+Skyrim.esm,SkillHeavyArmor5,The Knights of the Nine,,,0,,,229
+Skyrim.esm,SkillHeavyArmor4,Orsinium and the Orcs,,,0,,,231
+Skyrim.esm,SkillHeavyArmor3,Chimarvamidium,,,0,,,229
+Skyrim.esm,SkillHeavyArmor2,"2920, MidYear, v6",,,0,,,229
+Skyrim.esm,SkillHeavyArmor1,Hallgerd's Tale,,,0,,,230
+Skyrim.esm,Book0AhzirrTraajijazeri,Ahzirr Traajijazeri,,,0,,,232
+Skyrim.esm,Book0WolfQueenV2,"The Wolf Queen, v2",,,0,,,229
+Skyrim.esm,Book0ImmortalBlood,Immortal Blood,,,0,,,228
+Skyrim.esm,SkillDestruction5,"Mystery of Talara, v3",,,0,,,294
+Skyrim.esm,SkillDestruction4,The Art of War Magic,,,0,,,294
+Skyrim.esm,SkillDestruction3,A Hypothetical Treachery,,,0,,,294
+Skyrim.esm,SkillDestruction2,Response to Bero's Speech,,,0,,,294
+Skyrim.esm,SkillDestruction1,Horror of Castle Xyr,,,0,,,294
+Skyrim.esm,SkillConjuration5,The Warrior's Charge,,,0,,,294
+Skyrim.esm,SkillConjuration4,"2920, Frostfall, v10",,,0,,,294
+Skyrim.esm,SkillConjuration3,"2920, Hearth Fire, v9",,,0,,,294
+Skyrim.esm,SkillConjuration2,Liminal Bridges,,,0,,,294
+Skyrim.esm,SkillConjuration1,The Doors of Oblivion,,,0,,,294
+Skyrim.esm,SkillOneHanded5,Mace Etiquette,,,0,,,229
+Skyrim.esm,SkillTwoHanded3,King,,,0,,,229
+Skyrim.esm,SkillOneHanded4,Night Falls on Sentinel,,,0,,,228
+Skyrim.esm,SkillOneHanded1,The Importance of Where,,,0,,,229
+Skyrim.esm,SkillTwoHanded2,The Legendary Sancre Tor,,,0,,,228
+Skyrim.esm,SkillBlock4,Warrior,,,0,,,225
+Skyrim.esm,SkillBlock3,"A Dance in Fire, v2",,,0,,,225
+Skyrim.esm,SkillBlock2,The Mirror,,,0,,,224
+Skyrim.esm,SkillBlock1,Death Blow of Abernanit,,,0,,,226
+Skyrim.esm,SkillTwoHanded5,Battle of Sancre Tor,,,0,,,230
+Skyrim.esm,SkillTwoHanded4,Song Of Hrormir,,,0,,,228
+Skyrim.esm,SkillOneHanded3,Fire and Darkness,,,0,,,229
+Skyrim.esm,SkillOneHanded2,"2920, Morning Star, v1",,,0,,,228
+Skyrim.esm,SkillTwoHanded1,Words and Philosophy,,,0,,,230
+Skyrim.esm,Book0ArgonianAccountBook1,"Argonian Account, Book 1",,,0,,,234
+Skyrim.esm,SkillPickpocket4,Beggar,,,0,,,229
+Skyrim.esm,SkillSneak5,The Red Kitchen Reader,,,0,,,225
+Skyrim.esm,Book0DanceInFireV3,"A Dance in Fire, v3",,,0,,,227
+Skyrim.esm,Book0RansomOfZarek,The Ransom of Zarek,,,0,,,228
+Skyrim.esm,SkillSmithing5,Heavy Armor Forging,,,0,,,227
+Skyrim.esm,SkillSmithing4,Cherim's Heart,,,0,,,228
+Skyrim.esm,SkillSmithing3,Light Armor Forging,,,0,,,227
+Skyrim.esm,SkillSmithing2,Last Scabbard of Akrash,,,0,,,227
+Skyrim.esm,SkillSmithing1,The Armorer's Challenge,,,0,,,227
+Skyrim.esm,SkillAlteration5,The Lunar Lorkhan,,,0,,,292
+Skyrim.esm,SkillAlteration4,Reality & Other Falsehoods,,,0,,,292
+Skyrim.esm,SkillAlteration3,Sithis,,,0,,,656
+Skyrim.esm,Book3ValuableTheDragonBreak,The Dragon Break,,,0,,,237
+Skyrim.esm,SkillAlteration1,Daughter of the Niben,,,0,,,292
+Skyrim.esm,SkillAlchemy5,Herbalist's Guide to Skyrim,,,0,,,226
+Skyrim.esm,SkillAlchemy4,De Rerum Dirennis,,,0,,,226
+Skyrim.esm,SkillAlchemy3,Song of the Alchemists,,,0,,,227
+Skyrim.esm,SkillAlchemy2,"Mannimarco, King of Worms",,,0,,,227
+Skyrim.esm,SkillAlchemy1,A Game at Dinner,,,0,,,226
+Skyrim.esm,Book0MysteryOfTalaraV1,"Mystery of Talara, v 1",,,0,,,232
+Skyrim.esm,Book0BlackArrowV1,"The Black Arrow, v1",,,0,,,227
+Skyrim.esm,Book0DanceInFireV4,"A Dance in Fire, v4",,,0,,,227
+Skyrim.esm,Book0DanceInFireV1,"A Dance in Fire, v1",,,0,,,227
+Skyrim.esm,SkillPickpocket2,Thief,,,0,,,230
+Skyrim.esm,Book2CommonWabbajack,Wabbajack,,,0,,,230
+Skyrim.esm,Book4RareSixteenAccordsofMadnessV9,"16 Accords of Madness, v. IX",,,0,,,243
+Skyrim.esm,Book4RareSixteenAccordsofMadnessV6,"16 Accords of Madness, v. VI",,,0,,,243
+Skyrim.esm,Book4RareSixteenAccordsofMadnessV12,"16 Accords of Madness, v. XII",,,0,,,244
+Skyrim.esm,Book4RareAdabala,The Adabal-a,,,0,,,225
+Skyrim.esm,Book3ValuableShezarr,Shezarr and the Divines,,,0,,,229
+Skyrim.esm,Book2ReligiousSongofPelinalV8,"The Song of Pelinal, v8",,,0,,,239
+Skyrim.esm,Book2ReligiousSongofPelinalV7,"The Song of Pelinal, v7",,,0,,,239
+Skyrim.esm,Book2ReligiousSongofPelinalV6,"The Song of Pelinal, v6",,,0,,,239
+Skyrim.esm,Book2ReligiousSongofPelinalV5,"The Song of Pelinal, v5",,,0,,,239
+Skyrim.esm,Book2ReligiousSongofPelinalV4,"The Song of Pelinal, v4",,,0,,,239
+Skyrim.esm,Book2ReligiousSongofPelinalV3,"The Song of Pelinal, v3",,,0,,,239
+Skyrim.esm,Book2ReligiousSongofPelinalV2,"The Song of Pelinal, v2",,,0,,,239
+Skyrim.esm,Book2ReligiousSongofPelinalV1,"The Song of Pelinal, v1",,,0,,,239
+Skyrim.esm,Book3ValuableOpusculusLamae,Opusculus Lamae Bal,,,0,,,236
+Skyrim.esm,Book4RareNefarivigumLore,Treatise on Ayleidic Cities,,,0,,,233
+Skyrim.esm,Book4RareWildElves,The Wild Elves,,,0,,,228
+Skyrim.esm,Book4RareWatersofOblivion,The Waters of Oblivion,,,0,,,235
+Skyrim.esm,Book4RareTrueNatureofOrcs,The True Nature of Orcs,,,0,,,234
+Skyrim.esm,Book4RareSpiritoftheDaedra,Spirit of the Daedra,,,0,,,236
+Skyrim.esm,Book4RareSancreTor,Remanada,,,0,,,227
+Skyrim.esm,Book4RareRedBookofRiddles,The Red Book of Riddles,,,0,,,235
+Skyrim.esm,Book4RarePostingoftheHunt,The Posting of the Hunt,,,0,,,234
+Skyrim.esm,Book4RarePigChildren,The Pig Children,,,0,,,229
+Skyrim.esm,Book4RareOldWays,The Old Ways,,,0,,,226
+Skyrim.esm,Book4RareNGastaKvataKvakis,N'Gasta! Kvata! Kvakis!,,,0,,,236
+Skyrim.esm,Book4RareNerevarMoonandStar,Nerevar Moon and Star,,,0,,,236
+Skyrim.esm,Book4RareSoulsBlackAndWhite,"Souls, Black and White",,,0,,,236
+Skyrim.esm,Book4RareLegendaryScourge,The Legendary Scourge,,,0,,,235
+Skyrim.esm,Book4RareLastKingOfAyleids,Last King of the Ayleids,,,0,,,236
+Skyrim.esm,Book4RareHangingGardens,Hanging Gardens,,,0,,,234
+Skyrim.esm,Book4RareGloriesAndLaments,Glories and Laments,,,0,,,235
+Skyrim.esm,Book4RareFragmentOnArtaeum,Fragment: On Artaeum,,,0,,,236
+Skyrim.esm,Book4RareFiveSongsofKingWulfharth,Five Songs of King Wulfharth,,,0,,,242
+Skyrim.esm,Book4RareCleansingoftheFane,Cleansing of the Fane,,,0,,,236
+Skyrim.esm,Book4RareChildrenoftheSky,Children of the Sky,,,0,,,235
+Skyrim.esm,Book4RareBrothersofDarkness,Brothers of Darkness,,,0,,,237
+Skyrim.esm,Book4RareArcanaRestored,Arcana Restored,,,0,,,236
+Skyrim.esm,Book3ValuableWolfQueenV8,"The Wolf Queen, v8",,,0,,,234
+Skyrim.esm,Book3ValuableVarietiesofDaedra,Varieties of Daedra,,,0,,,240
+Skyrim.esm,Book3ValuableTheThirdDoor,The Third Door,,,0,,,234
+Skyrim.esm,Book3ValuableTheSeed,The Seed,,,0,,,231
+Skyrim.esm,Book3ValuableSnowPrince,Fall of the Snow Prince,,,0,,,233
+Skyrim.esm,Book3ValuablePrincessTalaraV5,"Mystery of Talara, v5",,,0,,,239
+Skyrim.esm,Book3ValuablePallav2a,"Palla, volume 2",,,0,,,230
+Skyrim.esm,Book3ValuableOnOblivion,On Oblivion,,,0,,,236
+Skyrim.esm,Book3ValuableTheDowry,The Dowry,,,0,,,230
+Skyrim.esm,Book3ValuableMagicFromTheSky,Magic from the Sky,,,0,,,237
+Skyrim.esm,Book3ValuableMadnessofPelagius,The Madness of Pelagius,,,0,,,239
+Skyrim.esm,Book3ValuableLustyArgonianMaidVol01,"The Lusty Argonian Maid, v1",,,0,,,244
+Skyrim.esm,Book3ValuableFeyfolkenIII,Feyfolken III,,,0,,,234
+Skyrim.esm,Book3ValuableFeyfolkenII,Feyfolken II,,,0,,,234
+Skyrim.esm,Book3ValuableFeyfolkenI,Feyfolken I,,,0,,,232
+Skyrim.esm,Book3ValuableDwemerHistory,Dwemer History and Culture,,,0,,,235
+Skyrim.esm,Book3ValuableAzuraandtheBox,Azura and the Box,,,0,,,238
+Skyrim.esm,Book3ValuableArgonianAccountBook4,"Argonian Account, Book 4",,,0,,,242
+Skyrim.esm,Book3ValuableArgonianAccountBook2,"Argonian Account, Book 2",,,0,,,246
+Skyrim.esm,SkillPickpocket3,Aevar Stone-Singer,,,0,,,230
+Skyrim.esm,Book3Valuable2920v3a,"2920, First Seed, v3",,,0,,,229
+Skyrim.esm,Book3Valuable2920v12a,"2920, Evening Star, v12",,,0,,,231
+Skyrim.esm,Book3Valuable2920v11a,"2920, Sun's Dusk, v11",,,0,,,230
+Skyrim.esm,Book2ReligiousTrialsofStAlessia,Trials of St. Alessia,,,0,,,241
+Skyrim.esm,Book2ReligiousTheAmuletofKings,The Amulet of Kings,,,0,,,241
+Skyrim.esm,Book2ReligiousChildrensAnuad,A Children's Anuad,,,0,,,237
+Skyrim.esm,Book2CommonThiefOfVirtue,Thief of Virtue,,,0,,,233
+Skyrim.esm,Book2CommonShortLifeUrielSeptim,Life of Uriel Septim VII,,,0,,,242
+Skyrim.esm,Book2CommonRuinsofKemelZe,Ruins of Kemel-Ze,,,0,,,234
+Skyrim.esm,Book2CommonRealBarenziahV5,"The Real Barenziah, v5",,,0,,,237
+Skyrim.esm,Book2CommonRealBarenziahV4,"The Real Barenziah, v4",,,0,,,237
+Skyrim.esm,Book2CommonRealBarenziahV3,"The Real Barenziah, v3",,,0,,,237
+Skyrim.esm,Book2CommonRealBarenziahV2,"The Real Barenziah, v2",,,0,,,237
+Skyrim.esm,Book2CommonRealBarenziahV1,"The Real Barenziah, v1",,,0,,,237
+Skyrim.esm,Book2CommonOverviewofGodsandWorship,Gods and Worship,,,0,,,244
+Skyrim.esm,Book2CommonMysteriousAkavir,Mysterious Akavir,,,0,,,236
+Skyrim.esm,Book2CommonFirstHoldRevolt,The Firsthold Revolt,,,0,,,236
+Skyrim.esm,Book2CommonTheFirmament,The Firmament,,,0,,,233
+Skyrim.esm,Book2CommonManualMixedUnitTactics,Mixed Unit Tactics,,,0,,,242
+Skyrim.esm,Book2CommonGalerionTheMystic,Galerion The Mystic,,,0,,,237
+Skyrim.esm,Book2CommonFrontierConquest,"Frontier, Conquest",,,0,,,236
+Skyrim.esm,Book2CommonDarkestDarkness,Darkest Darkness,,,0,,,239
+Skyrim.esm,Book2CommonBookofDaedra,The Book of Daedra,,,0,,,234
+Skyrim.esm,Book2CommonBeggarPrince,Beggar Prince,,,0,,,233
+Skyrim.esm,Book1CheapReportDisasterIonith,Report: Disaster at Ionith,,,0,,,243
+Skyrim.esm,Book1CheapBriefHistoryoftheEmpirev4,"Brief History of the Empire, v4",,,0,,,244
+Skyrim.esm,Book1CheapBriefHistoryoftheEmpirev3,"Brief History of the Empire, v3",,,0,,,244
+Skyrim.esm,Book1CheapBriefHistoryoftheEmpirev2,"Brief History of the Empire, v2",,,0,,,244
+Skyrim.esm,Book1CheapBriefHistoryoftheEmpirev1,"Brief History of the Empire, v1",,,0,,,244
+Skyrim.esm,Book1CheapSheogorathMyths,Myths of Sheogorath,,,0,,,236
+Skyrim.esm,Book1CheapBiographyofBarenziahvIII,"Biography of Barenziah, v3",,,0,,,245
+Skyrim.esm,Book1CheapBiographyofBarenziahvII,"Biography of Barenziah, v2",,,0,,,244
+Skyrim.esm,Book1CheapBiographyofBarenziahvI,"Biography of Barenziah, v1",,,0,,,243
+Update.esm,DA04OghmaInfinium,Oghma Infinium,,,0,,,371
+Dawnguard.esm,DLC1VQ03MalkusNote,Letter from Harkon,,,0,,,184
+Dawnguard.esm,DLC1RecipeFrenzy1,Frenzy Poison Recipe,,,0,,,183
+Dawnguard.esm,DLC1SpellTomeHealUndead,Spell Tome: Heal Undead,,,0,,,204
+Dawnguard.esm,DLC1SpellTomeNecromanticHealing,Spell Tome: Necromantic Healing,,,0,,,212
+Dawnguard.esm,DLC1Book3ValuableSultryArgonianBardVol01,"The Sultry Argonian Bard, v1",,,0,,,201
+Dawnguard.esm,DLC1SpellTomeConjureWrathman,Spell Tome: Conjure Wrathman,,,0,,,209
+Dawnguard.esm,DLC1SpellTomeConjureMistman,Spell Tome: Conjure Mistman,,,0,,,208
+Dawnguard.esm,DLC1SpellTomeConjureBoneman,Spell Tome: Conjure Boneman,,,0,,,208
+Dawnguard.esm,DLC1VQSaintFinalBook,Saint Jiub's Opus,,,0,,,185
+Dawnguard.esm,DLC1SpellTomeSunFire,Spell Tome: Sun Fire,,,0,,,201
+Dawnguard.esm,DLC1SpellTomeStendarrsAura,Spell Tome: Stendarr's Aura,,,0,,,207
+Dawnguard.esm,DLC1SpellTomeVampiresBane,Spell Tome: Vampire's Bane,,,0,,,206
+Dawnguard.esm,DLC1_WESC04Note,Assassin's Writ,,,0,,,266
+Dawnguard.esm,DLC1LD_ArkngthamzPuzzleScrap,Scrap of Paper,,,0,,,201
+Dawnguard.esm,DLC1FVBook04English,Touching the Sky,,,0,,,202
+Dawnguard.esm,DLC1FVBook03English,Diary of Faire Agarwen,,,0,,,202
+Dawnguard.esm,DLC1FVBook02English,Journal of Mirtil Angoth,,,0,,,202
+Dawnguard.esm,DLC1FVBook01English,The Betrayed,,,0,,,202
+Dawnguard.esm,DLC1FVBook04Falmer,"Unknown Book, Vol. IV",,,0,,,201
+Dawnguard.esm,DLC1FVBook03Falmer,"Unknown Book, Vol. III",,,0,,,201
+Dawnguard.esm,DLC1FVBook02Falmer,"Unknown Book, Vol. II",,,0,,,201
+Dawnguard.esm,DLC1FVBook01Falmer,"Unknown Book, Vol. I",,,0,,,201
+Dawnguard.esm,DLC1RuunvaldJournal06,Minorne,,,0,,,187
+Dawnguard.esm,DLC1RuunvaldJournal05,"Discovering Ruunvald, Vol. IV",,,0,,,187
+Dawnguard.esm,DLC1RuunvaldJournal04,"Discovering Ruunvald, Vol. III",,,0,,,187
+Dawnguard.esm,DLC1RuunvaldJournal03,"Discovering Ruunvald, Vol. II",,,0,,,187
+Dawnguard.esm,DLC1RuunvaldJournal02,"Discovering Ruunvald, Vol. I",,,0,,,187
+Dawnguard.esm,DLC1VCNote1,Journal Fragment,,,0,,,177
+Dawnguard.esm,DLC1DarkfallPassageNote02,Darkfall Passage Note II,,,0,,,191
+Dawnguard.esm,DLC1DarkfallPassageNote01,Darkfall Passage Note I,,,0,,,191
+Dawnguard.esm,DLC1Book3ValuableFurTrader,Confessions Of A Khajiit Fur Trader,,,0,,,187
+Dawnguard.esm,DLC1SoulCairnRJPOI2Note,Note,,,0,,,189
+Dawnguard.esm,DLC1dunRedwaterDenJournal2,Venarus Vulpin's Research,,,0,,,192
+Dawnguard.esm,DLC1dunRedwaterDenJournal1,Venarus Vulpin's Journal,,,0,,,192
+Dawnguard.esm,DLC1LD_KatriaJournal,Katria's Journal,,,0,,,186
+Dawnguard.esm,DLC1VQSaintPage10,Jiub's Opus (Page 10),,,0,,,183
+Dawnguard.esm,DLC1VQSaintPage09,Jiub's Opus (Page 9),,,0,,,183
+Dawnguard.esm,DLC1VQSaintPage08,Jiub's Opus (Page 8),,,0,,,183
+Dawnguard.esm,DLC1VQSaintPage07,Jiub's Opus (Page 7),,,0,,,183
+Dawnguard.esm,DLC1VQSaintPage06,Jiub's Opus (Page 6),,,0,,,183
+Dawnguard.esm,DLC1VQSaintPage05,Jiub's Opus (Page 5),,,0,,,183
+Dawnguard.esm,DLC1VQSaintPage04,Jiub's Opus (Page 4),,,0,,,183
+Dawnguard.esm,DLC1VQSaintPage03,Jiub's Opus (Page 3),,,0,,,183
+Dawnguard.esm,DLC1VQSaintPage02,Jiub's Opus (Page 2),,,0,,,183
+Dawnguard.esm,DLC1VQSaintPage01,Jiub's Opus (Page 1),,,0,,,183
+Dawnguard.esm,DLC1RuunvaldJournal01,Volk's Journal,,,0,,,187
+Dawnguard.esm,DLC1ElderScrollDragon,Elder Scroll (Dragon),,,0,,,285
+Dawnguard.esm,DLC1ElderScrollSun,Elder Scroll (Sun),,,0,,,282
+Dawnguard.esm,DLC1ElderScrollBlood,Elder Scroll (Blood),,,0,,,284
+Dawnguard.esm,DA04ElderScrollFurled,Elder Scroll (Dragon),,,0,,,242
+Dawnguard.esm,DA04ElderScroll,Elder Scroll (Dragon),,,0,,,1045
+Dawnguard.esm,DLC1BookofLifeandService,The Book of Life and Service,,,0,,,185
+Dawnguard.esm,DLC1VQ01Book,"Notes on Dimhollow Crypt, Vol. 3",,,0,,,173
+Dawnguard.esm,DLC1VQ03HunterStage55Note,Vampire's Note,,,0,,,191
+Dawnguard.esm,DLC1DarkfallCaveNote01,Darkfall Cave Note,,,0,,,193
+Dawnguard.esm,DLC1RH07Letter,Orders,,,0,,,180
+Dawnguard.esm,DLC1RH05BanditLetter,Dwarven Haul,,,0,,,186
+Dawnguard.esm,DLC1RH04Letter,Letter from the Vampire,,,0,,,180
+Dawnguard.esm,DLC1RV03Letter,Incriminating Letter,,,0,,,180
+Dawnguard.esm,DLC1LD_AetheriumWars,The Aetherium Wars,,,0,,,283
+Dawnguard.esm,DLC1VQ04ValericaBook,Valerica's Journal,,,0,,,186
+Dawnguard.esm,DLC1_WESC08Orders,Dawnguard Orders - Lynoit,,,0,,,268
+Dawnguard.esm,DLC1_WESC06Orders,Dawnguard Orders - Hakar,,,0,,,268
+Dawnguard.esm,DLC1_WESC07Orders,Dawnguard Orders - Saliah,,,0,,,268
+Dawnguard.esm,DLC1_WESC05Note,Writ of Dawn,,,0,,,181
+HearthFires.esm,BYOHHouseBanditAttack2Note,Ransom Note,,,0,,,192
+HearthFires.esm,BYOHHouseJarlIntroLetter,Letter from Jarl <Alias=Jarl> of <Alias=HoldCity>,,,0,,,190
+HearthFires.esm,BYOHHouseGuide,The Beginner's Guide to Homesteading,,,0,,,175
+HearthFires.esm,BYOHHouse3Deed,Heljarchen Hall Charter,,,0,,,180
+HearthFires.esm,BYOHHouse2Deed,Windstad Manor Charter,,,0,,,180
+HearthFires.esm,BYOHHouse1Deed,Lakeview Manor Charter,,,0,,,180
+HearthFires.esm,BYOHHouseJarlFriendLetter2,Letter from Jarl <Alias=Jarl>,,,0,,,192
+HearthFires.esm,HouseDecorateWhiterun,Whiterun Home Decorating Guide,,,0,,,230
+HearthFires.esm,HouseDecorateRiften,Riften Home Decorating Guide,,,0,,,228
+HearthFires.esm,HouseDecorateMarkarth,Markarth Home Decorating Guide,,,0,,,230
+HearthFires.esm,HouseDecorateWindhelm,Windhelm Home Decorating Guide,,,0,,,230
+HearthFires.esm,HouseDecorateSolitude,Solitude Home Decorating Guide,,,0,,,230
+HearthFires.esm,BYOHAdoptionConstanceLetter,Consider Adoption,,,0,,,278
+HearthFires.esm,BYOHAdoptionStewardCourierNote,<Alias=Home> Furnishings,,,0,,,196
+HearthFires.esm,BYOHHouseJarlFriendLetter,Letter from the Steward of <Alias=HoldCity>,,,0,,,191
+Dragonborn.esm,DLC2SpellTomeConjureAshSpawn,Spell Tome: Conjure Ash Spawn,,,0,,,209
+Dragonborn.esm,DA04OghmaInfinium,Oghma Infinium,,,0,,,371
+Dragonborn.esm,DLC2dunFahlbtharzJournal02,Eydis's Journal,,,0,,,192
+Dragonborn.esm,DLC2Book2CommonThirskARevisedHistory,"Thirsk, A Revised History",,,0,,,199
+Dragonborn.esm,DLC2Book2CommonRedYear02,"The Red Year, Vol. II",,,0,,,185
+Dragonborn.esm,DLC2Book2CommonRedYear01,"The Red Year, Vol. I",,,0,,,185
+Dragonborn.esm,DLC2Book2CommonTheReclamations,The Reclamations,,,0,,,191
+Dragonborn.esm,DLC2Book2CommonRavenRock03,"History of Raven Rock, Vol. III",,,0,,,168
+Dragonborn.esm,DLC2Book2CommonRavenRock02,"History of Raven Rock, Vol. II",,,0,,,168
+Dragonborn.esm,DLC2Book2CommonRavenRock01,"History of Raven Rock, Vol. I",,,0,,,168
+Dragonborn.esm,DLC2Book4RareGuardianAndTheTraitor,The Guardian and the Traitor,,,0,,,199
+Dragonborn.esm,DLC2Book3ValuableChildrenOfTheAllMaker,Children of the All-Maker,,,0,,,199
+Dragonborn.esm,DLC2RRLetterMorvayn02,Adril's Survey Results,,,0,,,187
+Dragonborn.esm,DLC2RRLetterMorvayn01,House Redoran's Reply,,,0,,,187
+Dragonborn.esm,DLC2RRLetterIenthHouse01,To Milore from Nilara,,,0,,,190
+Dragonborn.esm,DLC2RRLetterBulwark01,Posted Notice,,,0,,,187
+Dragonborn.esm,DLC2RRLetterDinyaHouse01,Dearest Dinya,,,0,,,190
+Dragonborn.esm,DLC2MQ06PuzzleBook04,On Apocrypha: Prying Orbs,,,0,,,181
+Dragonborn.esm,DLC2MQ06PuzzleBook03,On Apocrypha: Gnashing Blades,,,0,,,181
+Dragonborn.esm,DLC2MQ06PuzzleBook02,On Apocrypha: Delving Pincers,,,0,,,181
+Dragonborn.esm,DLC2MQ06PuzzleBook01,On Apocrypha: Boneless Limbs,,,0,,,181
+Dragonborn.esm,DLC2RRLetterFethisHouse03,Third Letter from EEC,,,0,,,191
+Dragonborn.esm,DLC2RRLetterFethisHouse02,Second Letter from EEC,,,0,,,191
+Dragonborn.esm,DLC2RRLetterFethisHouse01,First Letter from EEC,,,0,,,191
+Dragonborn.esm,DLC2dunGyldenhulNote,Torn Note,,,0,,,193
+Dragonborn.esm,DLC2dunKagrumezRalethJournal01,Raleth Eldri's Notes on Kagrumez,,,0,,,196
+Dragonborn.esm,DLC2WE11Note,Mogrul's Orders,,,0,,,178
+Dragonborn.esm,DLC2Book4RareDeathbrand,Deathbrand,,,0,,,280
+Dragonborn.esm,DLC2dunKolbjornCourierNote04,Letter from Ralis Sedarys 4,,,0,,,194
+Dragonborn.esm,DLC2dunKolbjornCourierNote03,Letter from Ralis Sedarys 3,,,0,,,194
+Dragonborn.esm,DLC2dunKolbjornCourierNote02,Letter from Ralis Sedarys 2,,,0,,,194
+Dragonborn.esm,DLC2dunKolbjornCourierNote01,Letter from Ralis Sedarys,,,0,,,194
+Dragonborn.esm,DLC2POIUshaNote01,Letter to Usha,,,0,,,153
+Dragonborn.esm,dlc2MerchNote,A Note,,,0,,,179
+Dragonborn.esm,DLC2SpellTomeConjureSeeker,Spell Tome: Conjure Seeker,,,0,,,207
+Dragonborn.esm,DLC2Book4RareAhzidalsDescent,Ahzidal's Descent,,,0,,,275
+Dragonborn.esm,DLC2CultistOrders,Cultists' Orders,,,0,,,294
+Dragonborn.esm,DLC2SV02ThalmorNote,Hand-written Note,,,0,,,185
+Dragonborn.esm,DLC2dunFahlbtharzJournal01,Ulyn's Journal,,,0,,,192
+Dragonborn.esm,DLC2BlackBookGeneric,Black Book,,,0,,,253
+Dragonborn.esm,DLC2dunBloodskalNote01,Scrawled Note,,,0,,,188
+Dragonborn.esm,DLC2FrostmothLetter04,A Letter to Selina IV,,,0,,,187
+Dragonborn.esm,DLC2FrostmothLetter03,A Letter to Selina III,,,0,,,187
+Dragonborn.esm,DLC2FrostmothLetter02,A Letter to Selina II,,,0,,,187
+Dragonborn.esm,DLC2FrostmothLetter01,A Letter to Selina I,,,0,,,187
+Dragonborn.esm,DLC2RRF07Book,Lusty Argonian Maid Folio,,,0,,,174
+Dragonborn.esm,DLC2HrodulfsHouseNote01,Letter,,,0,,,179
+Dragonborn.esm,DLC2HrodulfsHouseNote00,Bloodstained Letter,,,0,,,184
+Dragonborn.esm,DLC2TGLetter,Glover's Letter,,,0,,,178
+Dragonborn.esm,DLC2TGFormula,Bonemold Formula,,,0,,,247
+Dragonborn.esm,DLC2Book3ValuableTrap,Trap,,,0,,,183
+Dragonborn.esm,DLC2HrodulfJournal,Hrodulf's Journal,,,0,,,184
+Dragonborn.esm,DLC2Book2CommonWordsoftheWind,Words of the Wind,,,0,,,191
+Dragonborn.esm,DLC2Book3ValuableVarietiesofFaithintheEmpire,Varieties of Faith in the Empire,,,0,,,205
+Dragonborn.esm,DLC2Book2CommonTrueNoblesCode,The True Noble's Code,,,0,,,190
+Dragonborn.esm,DLC2Book1CheapPoisonSong7,"The Poison Song, Book VII",,,0,,,186
+Dragonborn.esm,DLC2Book1CheapPoisonSong6,"The Poison Song, Book VI",,,0,,,186
+Dragonborn.esm,DLC2Book1CheapPoisonSong5,"The Poison Song, Book V",,,0,,,186
+Dragonborn.esm,DLC2Book1CheapPoisonSong4,"The Poison Song, Book IV",,,0,,,186
+Dragonborn.esm,DLC2Book1CheapPoisonSong3,"The Poison Song, Book III",,,0,,,186
+Dragonborn.esm,DLC2Book1CheapPoisonSong2,"The Poison Song, Book II",,,0,,,186
+Dragonborn.esm,DLC2Book1CheapPoisonSong1,"The Poison Song, Book I",,,0,,,186
+Dragonborn.esm,DLC2Book2CommonTheAxeMan,The Axe Man,,,0,,,185
+Dragonborn.esm,DLC2Book3ValuableTheAnticipations,The Anticipations,,,0,,,195
+Dragonborn.esm,DLC2Book4RareNerevaratRedMountain,Nerevar at Red Mountain,,,0,,,195
+Dragonborn.esm,DLC2Book4RareNchunaksFireandFaith,Nchunak's Fire and Faith,,,0,,,194
+Dragonborn.esm,DLC2Book2ReligiousLivesoftheSaints,Lives of the Saints,,,0,,,195
+Dragonborn.esm,DLC2Book2CommonHouseofTroubles,The House of Troubles,,,0,,,192
+Dragonborn.esm,DLC2Book2CommonFiveFarStars,The Five Far Stars,,,0,,,188
+Dragonborn.esm,DLC2Book3ValuableWherewereyouDragonBroke,Where were you when the Dragon Broke,,,0,,,202
+Dragonborn.esm,DLC2Book2ReligiousDoorsoftheSpirit,The Doors of the Spirit,,,0,,,196
+Dragonborn.esm,DLC2Book1CheapConfessionsofaDunmerSkoomaEater,Confessions of a Dunmer Skooma Eater,,,0,,,206
+Dragonborn.esm,DLC2Book3ValuableChangedOnes,Changed Ones,,,0,,,190
+Dragonborn.esm,DLC2Book2CommonBonePartII,"Bone, Part II",,,0,,,187
+Dragonborn.esm,DLC2Book2CommonBonePartI,"Bone, Part I",,,0,,,186
+Dragonborn.esm,DLC2WhiteRidgeBarrowMerilarsJournal,Merilar's Journal,,,0,,,201
+Dragonborn.esm,DLC2WhiteRidgeBarrowServosJournal,Servos' Journal,,,0,,,199
+Dragonborn.esm,DLC2WE08Note,Writ of Execution: <alias=player>,,,0,,,178
+Dragonborn.esm,DLC2IldariJournalV3,"Ildari's Journal, vol. III",,,0,,,185
+Dragonborn.esm,DLC2IldariJournalV2,"Ildari's Journal, vol. II",,,0,,,185
+Dragonborn.esm,DLC2IldariJournalV1,"Ildari's Journal, vol. I",,,0,,,185
+Dragonborn.esm,DLC2WE06Note,Scribbles of a Madman,,,0,,,178
+Dragonborn.esm,DLC2WE05Note,Journal of a Madman,,,0,,,178
+Dragonborn.esm,DLC2dunKolbjornMinersNote,Mireli's Letter to Mother,,,0,,,198
+Dragonborn.esm,DLC2ExpSpiderCrftBookPackmule,Recipe - Pack Spider,,,0,,,195
+Dragonborn.esm,DLC2ExpSpiderCrftBookOil,Recipe - Oil Spider,,,0,,,190
+Dragonborn.esm,DLC2ExpSpiderCrftBookGlowing,Recipe - Glowing Spider,,,0,,,194
+Dragonborn.esm,DLC2ExpSpiderCrftBookShockJumping2x,Recipe - Jumping Shock Spider 2x,,,0,,,201
+Dragonborn.esm,DLC2ExpSpiderCrftBookShockJumping,Recipe - Jumping Shock Spider,,,0,,,199
+Dragonborn.esm,DLC2ExpSpiderCrftBookShockCloak2x,Recipe - Shock Cloaked Spider 2x,,,0,,,199
+Dragonborn.esm,DLC2ExpSpiderCrftBookShockCloak,Recipe - Shock Cloaked Spider,,,0,,,197
+Dragonborn.esm,DLC2ExpSpiderCrftBookShockBomb2x,Recipe - Exploding Shock Spider 2x,,,0,,,198
+Dragonborn.esm,DLC2ExpSpiderCrftBookShockBomb,Recipe - Exploding Shock Spider,,,0,,,196
+Dragonborn.esm,DLC2ExpSpiderCrftBookFrostJumping2x,Recipe - Jumping Frost Spider 2x,,,0,,,201
+Dragonborn.esm,DLC2ExpSpiderCrftBookFrostJumping,Recipe - Jumping Frost Spider,,,0,,,199
+Dragonborn.esm,DLC2ExpSpiderCrftBookFrostCloak2x,Recipe - Frost Cloaked Spider 2x,,,0,,,199
+Dragonborn.esm,DLC2ExpSpiderCrftBookFrostCloak,Recipe - Frost Cloaked Spider,,,0,,,197
+Dragonborn.esm,DLC2ExpSpiderCrftBookFrostBomb2x,Recipe - Exploding Frost Spider 2x,,,0,,,198
+Dragonborn.esm,DLC2ExpSpiderCrftBookFrostBomb,Recipe - Exploding Frost Spider,,,0,,,196
+Dragonborn.esm,DLC2RR01AlternateMessage,Letter to Imperial City,,,0,,,190
+Dragonborn.esm,DLC2RR01ExperimentJournal,Ildari's Journal,,,0,,,191
+Dragonborn.esm,DLC2WB01Journal,Torkild's Letter to Wulf,,,0,,,171
+Dragonborn.esm,DLC2HorkerIslandJournal,Saden's Journal,,,0,,,189
+Dragonborn.esm,DLC2RR03GratiansLetter,Gratian's Letter,,,0,,,188
+Dragonborn.esm,DLC2RR03GratiansJournal,Gratian's Journal,,,0,,,189
+Dragonborn.esm,DLC2SpellTomePoisonRune,Spell Tome: Poison Rune,,,0,,,204
+Dragonborn.esm,DLC2MogrulNote,Note from Mogrul,,,0,,,180
+Dragonborn.esm,DLC2RR02EvidenceNote,The Ulen Matter,,,0,,,186
+Dragonborn.esm,DLC2BlackBook07,Black Book: The Hidden Twilight,,,0,,,480
+Dragonborn.esm,DLC2BlackBook06,Black Book: Filament and Filigree,,,0,,,480
+Dragonborn.esm,DLC2BlackBook05,Black Book: The Sallow Regent,,,0,,,480
+Dragonborn.esm,DLC2BlackBook04,Black Book: The Winds of Change,,,0,,,480
+Dragonborn.esm,DLC2ExpSpiderCrftBookMindControl,Recipe - Mind Control Spider,,,0,,,198
+Dragonborn.esm,DLC2ExpSpiderCrftBookPoisonCloak2x,Recipe - Poison Cloaked Spider 2x,,,0,,,200
+Dragonborn.esm,DLC2ExpSpiderCrftBookPoisonCloak,Recipe - Poison Cloaked Spider,,,0,,,198
+Dragonborn.esm,DLC2ExpSpiderCrftBookPoisonJumping2x,Recipe - Jumping Poison Spider 2x,,,0,,,202
+Dragonborn.esm,DLC2ExpSpiderCrftBookPoisonJumping,Recipe - Jumping Poison Spider,,,0,,,200
+Dragonborn.esm,DLC2ExpSpiderCrftBookPoisonBomb2x,Recipe - Exploding Poison Spider 2x,,,0,,,199
+Dragonborn.esm,DLC2ExpSpiderCrftBookPoisonBomb,Recipe - Exploding Poison Spider,,,0,,,197
+Dragonborn.esm,DLC2ExpSpiderCrftBookFireJumping2x,Recipe - Jumping Flame Spider 2x,,,0,,,200
+Dragonborn.esm,DLC2ExpSpiderCrftBookFireJumping,Recipe - Jumping Flame Spider,,,0,,,198
+Dragonborn.esm,DLC2ExpSpiderCrftBookFireCloak2x,Recipe - Flame Cloaked Spider 2x,,,0,,,198
+Dragonborn.esm,DLC2ExpSpiderCrftBookFireCloak,Recipe - Flame Cloaked Spider,,,0,,,196
+Dragonborn.esm,DLC2ExpSpiderCrftBookFireBomb2x,Recipe - Exploding Flame Spider 2x,,,0,,,197
+Dragonborn.esm,DLC2ExpSpiderCrftBookFireBomb,Recipe - Exploding Flame Spider,,,0,,,195
+Dragonborn.esm,DLC2TTR3bWindAndSand,Wind and Sand,,,0,,,181
+Dragonborn.esm,DLC2SpellTomeBoundDagger,Spell Tome: Bound Dagger,,,0,,,205
+Dragonborn.esm,DLC2SV02Map,Stalhrim Source Map,,,0,,,177
+Dragonborn.esm,DLC2RR01WarMessage,Declaration of War,,,0,,,184
+Dragonborn.esm,dunNchuandZelKragBookDUPLICATE001,Krag's Journal,,,0,,,195
+Dragonborn.esm,DLC2DunDBRiddle04,A Mysterious Note,,,0,,,183
+Dragonborn.esm,DLC2SpellTomeConjureAshGuardian,Spell Tome: Conjure Ash Guardian,,,0,,,212
+Dragonborn.esm,DLC2dunKolbjornRalisJournal05,The Journal of Ralis Sedarys - Volume 23,,,0,,,195
+Dragonborn.esm,DLC2dunKolbjornRalisJournal04,The Journal of Ralis Sedarys - Volume 22,,,0,,,195
+Dragonborn.esm,DLC2dunKolbjornRalisJournal03,The Journal of Ralis Sedarys - Volume 21,,,0,,,195
+Dragonborn.esm,DLC2dunKolbjornRalisJournal02,The Journal of Ralis Sedarys - Volume 20,,,0,,,195
+Dragonborn.esm,DLC2dunKolbjornRalisJournal01,The Journal of Ralis Sedarys - Volume 19,,,0,,,195
+Dragonborn.esm,DLC2SpellTomeFrenzyRune,Spell Tome: Frenzy Rune,,,0,,,201
+Dragonborn.esm,DLC2SpellTomeAshRune,Spell Tome: Ash Rune,,,0,,,200
+Dragonborn.esm,DLC2SpellTomeWhirlwindCloak,Spell Tome: Whirlwind Cloak,,,0,,,208
+Dragonborn.esm,DLC2SpellTomeAshShell,Spell Tome: Ash Shell,,,0,,,201
+Dragonborn.esm,DLC2DunDBRiddle03,A Mysterious Note,,,0,,,183
+Dragonborn.esm,DLC2DunDBRiddle02,A Mysterious Note,,,0,,,183
+Dragonborn.esm,DLC2DunDBRiddle01,A Mysterious Note,,,0,,,183
+Dragonborn.esm,DLC2ExpSpiderExperimentJournal,Spider Experiment Notes,,,0,,,196
+Dragonborn.esm,DLC2BlackBook03,Black Book: Untold Legends,,,0,,,480
+Dragonborn.esm,DLC2BlackBook02,Black Book: Epistolary Acumen,,,0,,,480
+Dragonborn.esm,DLC2BlackBook01,Black Book: Waking Dreams,,,0,,,481

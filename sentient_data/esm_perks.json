@@ -1,0 +1,2679 @@
+{
+  "count": 382,
+  "perks": [
+    {
+      "form_id": "0001711E",
+      "editor_id": "TGWellFitted",
+      "name": "Well Fitted",
+      "skill": "Heavy Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0001711C",
+      "editor_id": "DBWellFitted",
+      "name": "Well Fitted",
+      "skill": "Heavy Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0010FCFA",
+      "editor_id": "AugmentedShock60",
+      "name": "Augmented Shock",
+      "skill": "Destruction",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0010FCF9",
+      "editor_id": "AugmentedFrost60",
+      "name": "Augmented Frost",
+      "skill": "Destruction",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0010FCF8",
+      "editor_id": "AugmentedFlames60",
+      "name": "Augmented Flames",
+      "skill": "Destruction",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0010F21E",
+      "editor_id": "TG00Pickpockethelper",
+      "name": "TG00 Pickpocket Boost",
+      "skill": "Pickpocket",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0010F13F",
+      "editor_id": "TGSkeletonKeyPerk",
+      "name": "Skeleton Key Perk",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0010E001",
+      "editor_id": "MQ101SpiderReduceDamage",
+      "name": "Reduce Damage",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0010D96A",
+      "editor_id": "RestedMarriagePerk",
+      "name": "Loved",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0010D969",
+      "editor_id": "RestedWellPerk",
+      "name": "Well Rested",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0010BF7D",
+      "editor_id": "CWGuardExtraDamageToPlayer",
+      "name": "Extra Damage",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0010B1D9",
+      "editor_id": "CWSoldierExtraDamageToPlayer",
+      "name": "Extra Damage",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00109C1B",
+      "editor_id": "MQ101BearReduceDamage",
+      "name": "Reduce Attack Damage",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00109639",
+      "editor_id": "DragonhideSpellPerk",
+      "name": "Dragonhide",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "001090A5",
+      "editor_id": "MasterTrader",
+      "name": "Master Trader",
+      "skill": "Speech",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "001090A2",
+      "editor_id": "Persuasion",
+      "name": "Persuasion",
+      "skill": "Speech",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00108A44",
+      "editor_id": "SoulSiphon",
+      "name": "Soul Siphon",
+      "skill": "Enchanting",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00107832",
+      "editor_id": "MatchingSetHeavy",
+      "name": "Matching Set",
+      "skill": "Heavy Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00107831",
+      "editor_id": "DeftMovement",
+      "name": "Deft Movement",
+      "skill": "Light Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00107830",
+      "editor_id": "WaxKey",
+      "name": "Wax Key",
+      "skill": "Lockpicking",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "001069BB",
+      "editor_id": "MS02ReduceDamage",
+      "name": "Reduce Damage",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00106259",
+      "editor_id": "QuickHands",
+      "name": "Quick Hands",
+      "skill": "Lockpicking",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00106258",
+      "editor_id": "DualSavagery",
+      "name": "Dual Savagery",
+      "skill": "One-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00106257",
+      "editor_id": "DualFlurry50",
+      "name": "Dual Flurry",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00106256",
+      "editor_id": "DualFlurry30",
+      "name": "Dual Flurry",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00106253",
+      "editor_id": "BlockRunner",
+      "name": "Block Runner",
+      "skill": "Block",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00106092",
+      "editor_id": "doomRitualPerk",
+      "name": "MultipleSummons",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00105F33",
+      "editor_id": "ReflectBlows",
+      "name": "Reflect Blows",
+      "skill": "Heavy Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00105F32",
+      "editor_id": "RuneMaster",
+      "name": "Rune Master",
+      "skill": "Destruction",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00105F31",
+      "editor_id": "Summoner70",
+      "name": "Summoner",
+      "skill": "Conjuration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00105F30",
+      "editor_id": "Summoner30",
+      "name": "Summoner",
+      "skill": "Conjuration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00105F2F",
+      "editor_id": "ConcentratedPoison",
+      "name": "Concentrated Poison",
+      "skill": "Alchemy",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00105F2E",
+      "editor_id": "GreenThumb",
+      "name": "Green Thumb",
+      "skill": "Alchemy",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00105F2C",
+      "editor_id": "Snakeblood",
+      "name": "Snakeblood",
+      "skill": "Alchemy",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00105F2B",
+      "editor_id": "Experimenter90",
+      "name": "Experimenter",
+      "skill": "Alchemy",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00105F2A",
+      "editor_id": "Experimenter70",
+      "name": "Experimenter",
+      "skill": "Alchemy",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00105F29",
+      "editor_id": "Intimidation",
+      "name": "Intimidation",
+      "skill": "Speech",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00105F28",
+      "editor_id": "Poisoned",
+      "name": "Poisoned",
+      "skill": "Pickpocket",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00105F26",
+      "editor_id": "TreasureHunter",
+      "name": "Treasure Hunter",
+      "skill": "Archery",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00105F23",
+      "editor_id": "SilentRoll",
+      "name": "Silent Roll",
+      "skill": "Sneak",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00105F22",
+      "editor_id": "WindWalker",
+      "name": "Wind Walker",
+      "skill": "Light Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00105F1A",
+      "editor_id": "TrickShot",
+      "name": "TrickShot",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00105F19",
+      "editor_id": "QuickShot",
+      "name": "Quick Shot",
+      "skill": "Archery",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00105874",
+      "editor_id": "TGNightingaleShadowPerk",
+      "name": "Nightingale Shadow Perk",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00103ADB",
+      "editor_id": "SteadyHand60",
+      "name": "Steady Hand",
+      "skill": "Archery",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00103ADA",
+      "editor_id": "SteadyHand40",
+      "name": "Steady Hand",
+      "skill": "Archery",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "001036F0",
+      "editor_id": "DeadlyAim",
+      "name": "Deadly Aim",
+      "skill": "Sneak",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000FF15B",
+      "editor_id": "DBBackstab",
+      "name": "Backstab",
+      "skill": "Sneak",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000FB980",
+      "editor_id": "RestedPerk",
+      "name": "Rested",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F8307",
+      "editor_id": "T03KynarethReward",
+      "name": "Agent of Kynareth",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F5FF9",
+      "editor_id": "MQBladesDragonInfusion",
+      "name": "Dragon Infusion",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F5FF7",
+      "editor_id": "MarriageMealPerk",
+      "name": "Homecooked Meal",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F3F0E",
+      "editor_id": "Disintegrate",
+      "name": "Disintegrate",
+      "skill": "Destruction",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F3933",
+      "editor_id": "DeepFreeze",
+      "name": "Deep Freeze",
+      "skill": "Destruction",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F392E",
+      "editor_id": "IntenseFlames",
+      "name": "Intense Flames",
+      "skill": "Destruction",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F392A",
+      "editor_id": "NoviceLocks00",
+      "name": "Novice Locks",
+      "skill": "Lockpicking",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F2CAA",
+      "editor_id": "RestorationNovice00",
+      "name": "Novice Restoration",
+      "skill": "Restoration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F2CA9",
+      "editor_id": "IllusionNovice00",
+      "name": "Novice Illusion",
+      "skill": "Illusion",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F2CA8",
+      "editor_id": "DestructionNovice00",
+      "name": "Novice Destruction",
+      "skill": "Destruction",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F2CA7",
+      "editor_id": "ConjurationNovice00",
+      "name": "Novice Conjuration",
+      "skill": "Conjuration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F2CA6",
+      "editor_id": "AlterationNovice00",
+      "name": "Novice Alteration",
+      "skill": "Alteration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F11A9",
+      "editor_id": "AllowShoutingPerk",
+      "name": "Allow Shouting",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000EE5C3",
+      "editor_id": "DA11Cannibalism",
+      "name": "Cannibalism",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000EB24A",
+      "editor_id": "InvulnerableActorZeroIncomingDamage",
+      "name": "Immunity to damage",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CC799",
+      "editor_id": "T02MaraReward",
+      "name": "Agent of Mara",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00079AF5",
+      "editor_id": "DA04BloodHarvestPerk",
+      "name": "Blood Harvest",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000727FB",
+      "editor_id": "T01DibellaReward",
+      "name": "Agent of Dibella",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00068BCC",
+      "editor_id": "wardAbsorb",
+      "name": "Ward Absorb",
+      "skill": "Restoration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0005CEC0",
+      "editor_id": "MQ101ReduceAttackDamage",
+      "name": "Reduce Attack Damage",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0005CEBE",
+      "editor_id": "MQ101ReduceDamage",
+      "name": "Reduce Damage",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0002BA1D",
+      "editor_id": "PlayerWerewolfFeed",
+      "name": "Feed",
+      "skill": "Werewolf",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000153D2",
+      "editor_id": "Impact",
+      "name": "Impact",
+      "skill": "Destruction",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000153D1",
+      "editor_id": "RestorationDualCasting",
+      "name": "Restoration Dual Casting",
+      "skill": "Restoration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000153D0",
+      "editor_id": "IllusionDualCasting",
+      "name": "Illusion Dual Casting",
+      "skill": "Illusion",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000153CF",
+      "editor_id": "DestructionDualCasting",
+      "name": "Destruction Dual Casting",
+      "skill": "Destruction",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000153CE",
+      "editor_id": "ConjurationDualCasting",
+      "name": "Conjuration Dual Casting",
+      "skill": "Conjuration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000153CD",
+      "editor_id": "AlterationDualCasting",
+      "name": "Alteration Dual Casting",
+      "skill": "Alteration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E827B",
+      "editor_id": "MQGreybeardsYol",
+      "name": "The Fire Within",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E827A",
+      "editor_id": "MQGreybeardsFeim",
+      "name": "Eternal Spirit",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E8279",
+      "editor_id": "MQGreybeardsFus",
+      "name": "Force Without Effort",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E7509",
+      "editor_id": "Headsman",
+      "name": "Headsman",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E7326",
+      "editor_id": "doomTowerPerk",
+      "name": "Tower",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E6DF0",
+      "editor_id": "MQBladesDragonResearch",
+      "name": "Dragon Research",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E6805",
+      "editor_id": "MQBladesBlessing",
+      "name": "Dragonslayer's Blessing",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E5F60",
+      "editor_id": "doomSteedPerk",
+      "name": "The Steed",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E5F57",
+      "editor_id": "doomLoverPerk",
+      "name": "Lover",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E5F4F",
+      "editor_id": "doomAtronachPerk",
+      "name": "Atronach",
+      "skill": "Alteration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E5F4A",
+      "editor_id": "doomWarriorPerk",
+      "name": "Warrior",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E5F49",
+      "editor_id": "doomMagePerk",
+      "name": "Mage",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E5F46",
+      "editor_id": "doomThiefPerk",
+      "name": "Thief",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E40C0",
+      "editor_id": "PowerOrcBerserk",
+      "name": "Berserk",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000D8C33",
+      "editor_id": "QuickReflexes",
+      "name": "Quick Reflexes",
+      "skill": "Block",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000D79A0",
+      "editor_id": "KeyMaster",
+      "name": "Keymaster",
+      "skill": "Pickpocket",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000D799E",
+      "editor_id": "SoulStealer",
+      "name": "Soul Stealer",
+      "skill": "Conjuration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000D799C",
+      "editor_id": "OblivionBinding",
+      "name": "Oblivion Binding",
+      "skill": "Conjuration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000D799B",
+      "editor_id": "MageArmor70",
+      "name": "Mage Armor",
+      "skill": "Alteration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000D799A",
+      "editor_id": "MageArmor50",
+      "name": "Mage Armor",
+      "skill": "Alteration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000D7999",
+      "editor_id": "MageArmor30",
+      "name": "Mage Armor",
+      "skill": "Alteration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000D5F1C",
+      "editor_id": "TwinSouls",
+      "name": "Twin Souls",
+      "skill": "Conjuration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000D205B",
+      "editor_id": "ghostHalfDamagePerk",
+      "name": "Ghost Half Damage Perk",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000D2059",
+      "editor_id": "ghostExtraDamagePerk",
+      "name": "Ghost Extra Damage Perk",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CF788",
+      "editor_id": "PerkSkillBoosts",
+      "name": "Skill Boosts",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CF02C",
+      "editor_id": "VampireFeed",
+      "name": "Thirst for Blood",
+      "skill": "Vampire Lord",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CB419",
+      "editor_id": "Atromancy",
+      "name": "Atromancy",
+      "skill": "Conjuration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CB414",
+      "editor_id": "AdvancedArmors",
+      "name": "Advanced Armors",
+      "skill": "Smithing",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CB413",
+      "editor_id": "DaedricSmithing",
+      "name": "Daedric Smithing",
+      "skill": "Smithing",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CB412",
+      "editor_id": "EbonySmithing",
+      "name": "Ebony Smithing",
+      "skill": "Smithing",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CB411",
+      "editor_id": "GlassSmithing",
+      "name": "Glass Smithing",
+      "skill": "Smithing",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CB410",
+      "editor_id": "OrcishSmithing",
+      "name": "Orcish Smithing",
+      "skill": "Smithing",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CB40F",
+      "editor_id": "ElvenSmithing",
+      "name": "Elven Smithing",
+      "skill": "Smithing",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CB40E",
+      "editor_id": "DwarvenSmithing",
+      "name": "Dwarven Smithing",
+      "skill": "Smithing",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CB40D",
+      "editor_id": "SteelSmithing",
+      "name": "Steel Smithing",
+      "skill": "Smithing",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CB405",
+      "editor_id": "SavageBlows",
+      "name": "Savage Blows",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C5C07",
+      "editor_id": "Limbsplitter90",
+      "name": "Limbsplitter",
+      "skill": "Two-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C5C06",
+      "editor_id": "Limbsplitter60",
+      "name": "Limbsplitter",
+      "skill": "Two-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C5C05",
+      "editor_id": "Limbsplitter30",
+      "name": "Limbsplitter",
+      "skill": "Two-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C5BFF",
+      "editor_id": "LightTouch80",
+      "name": "Light Touch",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C5BFE",
+      "editor_id": "LightTouch60",
+      "name": "Light Touch",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C5BFD",
+      "editor_id": "LightTouch40",
+      "name": "Light Touch",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C5BFC",
+      "editor_id": "LightTouch20",
+      "name": "Light Touch",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C5BFB",
+      "editor_id": "LightTouch00",
+      "name": "Light Touch",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C44CA",
+      "editor_id": "RestorationMaster100",
+      "name": "Master Restoration",
+      "skill": "Restoration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C44C9",
+      "editor_id": "RestorationExpert75",
+      "name": "Expert Restoration",
+      "skill": "Restoration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C44C8",
+      "editor_id": "RestorationAdept50",
+      "name": "Adept Restoration",
+      "skill": "Restoration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C44C7",
+      "editor_id": "RestorationApprentice25",
+      "name": "Apprentice Restoration",
+      "skill": "Restoration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C44C6",
+      "editor_id": "IllusionMaster100",
+      "name": "Master Illusion",
+      "skill": "Illusion",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C44C5",
+      "editor_id": "IllusionExpert75",
+      "name": "Expert Illusion",
+      "skill": "Illusion",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C44C4",
+      "editor_id": "IllusionAdept50",
+      "name": "Adept Illusion",
+      "skill": "Illusion",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C44C3",
+      "editor_id": "IllusionApprentice25",
+      "name": "Apprentice Illusion",
+      "skill": "Illusion",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C44C2",
+      "editor_id": "DestructionMaster100",
+      "name": "Master Destruction",
+      "skill": "Destruction",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C44C1",
+      "editor_id": "DestructionExpert75",
+      "name": "Expert Destruction",
+      "skill": "Destruction",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C44C0",
+      "editor_id": "DestructionAdept50",
+      "name": "Adept Destruction",
+      "skill": "Destruction",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C44BF",
+      "editor_id": "DestructionApprentice25",
+      "name": "Apprentice Destruction",
+      "skill": "Destruction",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C44BE",
+      "editor_id": "ConjurationMaster100",
+      "name": "Master Conjuration",
+      "skill": "Conjuration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C44BD",
+      "editor_id": "ConjurationExpert75",
+      "name": "Expert Conjuration",
+      "skill": "Conjuration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C44BC",
+      "editor_id": "ConjurationAdept50",
+      "name": "Adept Conjuration",
+      "skill": "Conjuration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C44BB",
+      "editor_id": "ConjurationApprentice25",
+      "name": "Apprentice Conjuration",
+      "skill": "Conjuration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C44BA",
+      "editor_id": "AlterationMaster100",
+      "name": "Master Alteration",
+      "skill": "Alteration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C44B9",
+      "editor_id": "AlterationExpert75",
+      "name": "Expert Alteration",
+      "skill": "Alteration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C44B8",
+      "editor_id": "AlterationAdept50",
+      "name": "Adept Alteration",
+      "skill": "Alteration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C44B7",
+      "editor_id": "AlterationApprentice25",
+      "name": "Apprentice Alteration",
+      "skill": "Alteration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C44B5",
+      "editor_id": "Rage",
+      "name": "Rage",
+      "skill": "Illusion",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C3682",
+      "editor_id": "MasterLocks100",
+      "name": "Master Locks",
+      "skill": "Lockpicking",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C3681",
+      "editor_id": "ExpertLocks75",
+      "name": "Expert Locks",
+      "skill": "Lockpicking",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C3680",
+      "editor_id": "AdeptLocks50",
+      "name": "Adept Locks",
+      "skill": "Lockpicking",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C3679",
+      "editor_id": "HackAndSlash90",
+      "name": "Hack and Slash",
+      "skill": "One-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C3678",
+      "editor_id": "HackAndSlash60",
+      "name": "Hack and Slash",
+      "skill": "One-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C1E95",
+      "editor_id": "DeepWounds90",
+      "name": "Deep Wounds",
+      "skill": "Two-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C1E94",
+      "editor_id": "DeepWounds60",
+      "name": "Deep Wounds",
+      "skill": "Two-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C1E93",
+      "editor_id": "BoneBreaker90",
+      "name": "Bone Breaker",
+      "skill": "One-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C1E92",
+      "editor_id": "BoneBreaker60",
+      "name": "Bone Breaker",
+      "skill": "One-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C1E91",
+      "editor_id": "Bladesman90",
+      "name": "Bladesman",
+      "skill": "One-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C1E90",
+      "editor_id": "Bladesman60",
+      "name": "Bladesman",
+      "skill": "One-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C07D1",
+      "editor_id": "Haggling80",
+      "name": "Haggling",
+      "skill": "Speech",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C07D0",
+      "editor_id": "Haggling60",
+      "name": "Haggling",
+      "skill": "Speech",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C07CF",
+      "editor_id": "Haggling40",
+      "name": "Haggling",
+      "skill": "Speech",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C07CE",
+      "editor_id": "Haggling20",
+      "name": "Haggling",
+      "skill": "Speech",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C07CD",
+      "editor_id": "Alchemist80",
+      "name": "Alchemist",
+      "skill": "Alchemy",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C07CC",
+      "editor_id": "Alchemist60",
+      "name": "Alchemist",
+      "skill": "Alchemy",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C07CB",
+      "editor_id": "Alchemist40",
+      "name": "Alchemist",
+      "skill": "Alchemy",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C07CA",
+      "editor_id": "Alchemist20",
+      "name": "Alchemist",
+      "skill": "Alchemy",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C07C9",
+      "editor_id": "Stealth80",
+      "name": "Stealth",
+      "skill": "Sneak",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C07C8",
+      "editor_id": "Stealth60",
+      "name": "Stealth",
+      "skill": "Sneak",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C07C7",
+      "editor_id": "Stealth40",
+      "name": "Stealth",
+      "skill": "Sneak",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000C07C6",
+      "editor_id": "Stealth20",
+      "name": "Stealth",
+      "skill": "Sneak",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00018E6D",
+      "editor_id": "LightFingers80",
+      "name": "Light Fingers",
+      "skill": "Pickpocket",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00018E6C",
+      "editor_id": "LightFingers60",
+      "name": "Light Fingers",
+      "skill": "Pickpocket",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00018E6B",
+      "editor_id": "LightFingers40",
+      "name": "Light Fingers",
+      "skill": "Pickpocket",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00018E6A",
+      "editor_id": "LightFingers20",
+      "name": "Light Fingers",
+      "skill": "Pickpocket",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00079392",
+      "editor_id": "AgileDefender80",
+      "name": "Agile Defender",
+      "skill": "Light Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00079391",
+      "editor_id": "AgileDefender60",
+      "name": "Agile Defender",
+      "skill": "Light Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00079389",
+      "editor_id": "AgileDefender40",
+      "name": "Agile Defender",
+      "skill": "Light Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00079376",
+      "editor_id": "AgileDefender20",
+      "name": "Agile Defender",
+      "skill": "Light Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00079374",
+      "editor_id": "Juggernaut80",
+      "name": "Juggernaut",
+      "skill": "Heavy Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00079362",
+      "editor_id": "Juggernaut60",
+      "name": "Juggernaut",
+      "skill": "Heavy Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00079361",
+      "editor_id": "Juggernaut40",
+      "name": "Juggernaut",
+      "skill": "Heavy Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0007935E",
+      "editor_id": "Juggernaut20",
+      "name": "Juggernaut",
+      "skill": "Heavy Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00079358",
+      "editor_id": "ShieldWall80",
+      "name": "Shield Wall",
+      "skill": "Block",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00079357",
+      "editor_id": "ShieldWall60",
+      "name": "Shield Wall",
+      "skill": "Block",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00079356",
+      "editor_id": "ShieldWall40",
+      "name": "Shield Wall",
+      "skill": "Block",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00079355",
+      "editor_id": "ShieldWall20",
+      "name": "Shield Wall",
+      "skill": "Block",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00079354",
+      "editor_id": "Overdraw80",
+      "name": "Overdraw",
+      "skill": "Archery",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0007934D",
+      "editor_id": "Overdraw60",
+      "name": "Overdraw",
+      "skill": "Archery",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0007934B",
+      "editor_id": "Overdraw40",
+      "name": "Overdraw",
+      "skill": "Archery",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0007934A",
+      "editor_id": "Overdraw20",
+      "name": "Overdraw",
+      "skill": "Archery",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00079349",
+      "editor_id": "Barbarian80",
+      "name": "Barbarian",
+      "skill": "Two-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00079348",
+      "editor_id": "Barbarian60",
+      "name": "Barbarian",
+      "skill": "Two-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00079347",
+      "editor_id": "Barbarian40",
+      "name": "Barbarian",
+      "skill": "Two-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00079346",
+      "editor_id": "Barbarian20",
+      "name": "Barbarian",
+      "skill": "Two-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00079345",
+      "editor_id": "Armsman80",
+      "name": "Armsman",
+      "skill": "One-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00079344",
+      "editor_id": "Armsman60",
+      "name": "Armsman",
+      "skill": "One-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00079343",
+      "editor_id": "Armsman20",
+      "name": "Armsman",
+      "skill": "One-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00079342",
+      "editor_id": "Armsman40",
+      "name": "Armsman",
+      "skill": "One-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000BE128",
+      "editor_id": "Haggling00",
+      "name": "Haggling",
+      "skill": "Speech",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000BE127",
+      "editor_id": "Alchemist00",
+      "name": "Alchemist",
+      "skill": "Alchemy",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000BE126",
+      "editor_id": "Stealth00",
+      "name": "Stealth",
+      "skill": "Sneak",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000BE125",
+      "editor_id": "ApprenticeLocks25",
+      "name": "Apprentice Locks",
+      "skill": "Lockpicking",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000BE124",
+      "editor_id": "LightFingers00",
+      "name": "Light Fingers",
+      "skill": "Pickpocket",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000BE123",
+      "editor_id": "AgileDefender00",
+      "name": "Agile Defender",
+      "skill": "Light Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000BCD2B",
+      "editor_id": "Cushioned",
+      "name": "Cushioned",
+      "skill": "Heavy Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000BCD2A",
+      "editor_id": "Juggernaut00",
+      "name": "Juggernaut",
+      "skill": "Heavy Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000BCCAE",
+      "editor_id": "ShieldWall00",
+      "name": "Shield Wall",
+      "skill": "Block",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000BABED",
+      "editor_id": "Overdraw00",
+      "name": "Overdraw",
+      "skill": "Archery",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000BABE8",
+      "editor_id": "Barbarian00",
+      "name": "Barbarian",
+      "skill": "Two-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000BABE4",
+      "editor_id": "Armsman00",
+      "name": "Armsman",
+      "skill": "One-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000A3F64",
+      "editor_id": "AvoidDeath",
+      "name": "Avoid Death",
+      "skill": "Restoration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0003FFFA",
+      "editor_id": "HackAndSlash30",
+      "name": "Hack and Slash",
+      "skill": "One-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000640B3",
+      "editor_id": "MysticBinding",
+      "name": "Mystic Binding",
+      "skill": "Conjuration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0005F594",
+      "editor_id": "DeadlyBash",
+      "name": "Deadly Bash",
+      "skill": "Block",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0005F592",
+      "editor_id": "BoneBreaker30",
+      "name": "Bone Breaker",
+      "skill": "One-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0005F56F",
+      "editor_id": "Bladesman30",
+      "name": "Bladesman",
+      "skill": "One-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00052D52",
+      "editor_id": "DevastatingBlow",
+      "name": "Devastating Blow",
+      "skill": "Two-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00052D51",
+      "editor_id": "ChampionsStance",
+      "name": "Champion's Stance",
+      "skill": "Two-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00052D50",
+      "editor_id": "FightingStance",
+      "name": "Fighting Stance",
+      "skill": "One-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00059B78",
+      "editor_id": "AspectOfTerror",
+      "name": "Aspect of Terror",
+      "skill": "Illusion",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00059B77",
+      "editor_id": "HypnoticGaze",
+      "name": "Hypnotic Gaze",
+      "skill": "Illusion",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00059B76",
+      "editor_id": "MasterOfTheMind",
+      "name": "Master of the Mind",
+      "skill": "Illusion",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058F7F",
+      "editor_id": "ExtraEffect",
+      "name": "Extra Effect",
+      "skill": "Enchanting",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058F7C",
+      "editor_id": "SoulSqueezer",
+      "name": "Soul Squeezer",
+      "skill": "Enchanting",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058F7B",
+      "editor_id": "Investor",
+      "name": "Investor",
+      "skill": "Speech",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058F7A",
+      "editor_id": "Merchant",
+      "name": "Merchant",
+      "skill": "Speech",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058F78",
+      "editor_id": "SilverTongue",
+      "name": "Silver Tongue",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058F75",
+      "editor_id": "Allure",
+      "name": "Allure",
+      "skill": "Speech",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058F72",
+      "editor_id": "Bribery",
+      "name": "Bribery",
+      "skill": "Speech",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058F6F",
+      "editor_id": "WellFitted",
+      "name": "Well Fitted",
+      "skill": "Heavy Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058F6E",
+      "editor_id": "FistsOfSteel",
+      "name": "Fists of Steel",
+      "skill": "Smithing",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058F6D",
+      "editor_id": "Conditioning",
+      "name": "Conditioning",
+      "skill": "Heavy Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058F6C",
+      "editor_id": "TowerOfStrength",
+      "name": "Tower of Strength",
+      "skill": "Heavy Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058F6A",
+      "editor_id": "ShieldCharge",
+      "name": "Shield Charge",
+      "skill": "Block",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058F69",
+      "editor_id": "ElementalProtection",
+      "name": "Elemental Protection",
+      "skill": "Block",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058F68",
+      "editor_id": "DeflectArrows",
+      "name": "Deflect Arrows",
+      "skill": "Block",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058F67",
+      "editor_id": "PowerBashPerk",
+      "name": "Power Bash",
+      "skill": "Block",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058F66",
+      "editor_id": "DisarmingBash",
+      "name": "Disarming Bash",
+      "skill": "Block",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058F64",
+      "editor_id": "Bullseye",
+      "name": "Bullseye",
+      "skill": "Archery",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058F63",
+      "editor_id": "Ranger",
+      "name": "Ranger",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058F62",
+      "editor_id": "PowerShot",
+      "name": "Power Shot",
+      "skill": "Archery",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058F61",
+      "editor_id": "EagleEye30",
+      "name": "Eagle Eye",
+      "skill": "Archery",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0005821D",
+      "editor_id": "Purity",
+      "name": "Purity",
+      "skill": "Alchemy",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0005821B",
+      "editor_id": "Catalyst",
+      "name": "Catalyst",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0005821A",
+      "editor_id": "ImprovedVirulity",
+      "name": "Improved Virulity",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058219",
+      "editor_id": "ImprovedRemedy",
+      "name": "Improved Remedy",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058218",
+      "editor_id": "Experimenter50",
+      "name": "Experimenter",
+      "skill": "Alchemy",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058217",
+      "editor_id": "Poisoner",
+      "name": "Poisoner",
+      "skill": "Alchemy",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058216",
+      "editor_id": "Benefactor",
+      "name": "Benefactor",
+      "skill": "Alchemy",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058215",
+      "editor_id": "Physician",
+      "name": "Physician",
+      "skill": "Alchemy",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058214",
+      "editor_id": "ShadowWarrior",
+      "name": "Shadow Warrior",
+      "skill": "Sneak",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058213",
+      "editor_id": "MuffledMovement",
+      "name": "Muffled Movement",
+      "skill": "Sneak",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058211",
+      "editor_id": "AssassinsBlade",
+      "name": "Assassin's Blade",
+      "skill": "Sneak",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058210",
+      "editor_id": "Backstab",
+      "name": "Backstab",
+      "skill": "Sneak",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0005820C",
+      "editor_id": "LightFoot",
+      "name": "Light Foot",
+      "skill": "Sneak",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0005820A",
+      "editor_id": "GoldenTouch",
+      "name": "Golden Touch",
+      "skill": "Lockpicking",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058209",
+      "editor_id": "Unbreakable",
+      "name": "Unbreakable",
+      "skill": "Lockpicking",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058208",
+      "editor_id": "Locksmith",
+      "name": "Locksmith",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058205",
+      "editor_id": "PerfectTouch",
+      "name": "Perfect Touch",
+      "skill": "Pickpocket",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058204",
+      "editor_id": "Cutpurse",
+      "name": "Cutpurse",
+      "skill": "Pickpocket",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058202",
+      "editor_id": "NightThief",
+      "name": "Night Thief",
+      "skill": "Pickpocket",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058201",
+      "editor_id": "Misdirection",
+      "name": "Misdirection",
+      "skill": "Pickpocket",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00058200",
+      "editor_id": "AugmentedShock",
+      "name": "Augmented Shock",
+      "skill": "Destruction",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000581FD",
+      "editor_id": "QuietCasting",
+      "name": "Quiet Casting",
+      "skill": "Illusion",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000581FC",
+      "editor_id": "Stability",
+      "name": "Stability",
+      "skill": "Alteration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000581F9",
+      "editor_id": "Respite",
+      "name": "Respite",
+      "skill": "Restoration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000581F8",
+      "editor_id": "Regeneration",
+      "name": "Regeneration",
+      "skill": "Restoration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000581F7",
+      "editor_id": "atronach",
+      "name": "Atronach",
+      "skill": "Alteration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000581F5",
+      "editor_id": "Recovery50",
+      "name": "Recovery",
+      "skill": "Restoration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000581F4",
+      "editor_id": "Recovery30",
+      "name": "Recovery",
+      "skill": "Restoration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000581EE",
+      "editor_id": "StormMastery",
+      "name": "Storm Mastery",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000581EC",
+      "editor_id": "FrostMastery",
+      "name": "Frost Mastery",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000581EA",
+      "editor_id": "AugmentedFrost",
+      "name": "Augmented Frost",
+      "skill": "Destruction",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000581E9",
+      "editor_id": "FireMastery",
+      "name": "Fire Mastery",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000581E7",
+      "editor_id": "AugmentedFlames",
+      "name": "Augmented Flames",
+      "skill": "Destruction",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000581E2",
+      "editor_id": "KindredMage",
+      "name": "Kindred Mage",
+      "skill": "Illusion",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000581E1",
+      "editor_id": "Animage",
+      "name": "Animage",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000581DE",
+      "editor_id": "DarkSouls",
+      "name": "Dark Souls",
+      "skill": "Conjuration",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00052190",
+      "editor_id": "DragonArmor",
+      "name": "Dragon Armor",
+      "skill": "Smithing",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0005218E",
+      "editor_id": "ArcaneBlacksmith",
+      "name": "Arcane Blacksmith",
+      "skill": "Smithing",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00051B1C",
+      "editor_id": "Unhindered",
+      "name": "Unhindered",
+      "skill": "Light Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00051B1B",
+      "editor_id": "CustomFit",
+      "name": "Custom Fit",
+      "skill": "Light Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00051B1A",
+      "editor_id": "RangeOfMovement",
+      "name": "Range of Movement",
+      "skill": "Special",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00051B17",
+      "editor_id": "MatchingSet",
+      "name": "Matching Set",
+      "skill": "Heavy Armor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00051B12",
+      "editor_id": "HuntersDiscipline",
+      "name": "Hunter's Discipline",
+      "skill": "Archery",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0003AFA7",
+      "editor_id": "Warmaster",
+      "name": "Warmaster",
+      "skill": "Two-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0003AFA6",
+      "editor_id": "ParalyzingStrike",
+      "name": "Paralyzing Strike",
+      "skill": "One-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0003AF9E",
+      "editor_id": "Sweep",
+      "name": "Sweep",
+      "skill": "Two-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0003AF83",
+      "editor_id": "DeepWounds30",
+      "name": "Deep Wounds",
+      "skill": "Two-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0003AF81",
+      "editor_id": "SavageStrike",
+      "name": "Savage Strike",
+      "skill": "One-Handed",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000EE5C3",
+      "editor_id": "DA11Cannibalism",
+      "name": "Cannibalism",
+      "skill": "Special",
+      "plugin": "Update.esm"
+    },
+    {
+      "form_id": "010009D4",
+      "editor_id": "MS04AncientKnowledge",
+      "name": "Ancient Knowledge",
+      "skill": "Special",
+      "plugin": "Update.esm"
+    },
+    {
+      "form_id": "00107832",
+      "editor_id": "MatchingSetHeavy",
+      "name": "Matching Set",
+      "skill": "Heavy Armor",
+      "plugin": "Update.esm"
+    },
+    {
+      "form_id": "00105F2C",
+      "editor_id": "Snakeblood",
+      "name": "Snakeblood",
+      "skill": "Alchemy",
+      "plugin": "Update.esm"
+    },
+    {
+      "form_id": "0005821D",
+      "editor_id": "Purity",
+      "name": "Purity",
+      "skill": "Alchemy",
+      "plugin": "Update.esm"
+    },
+    {
+      "form_id": "00051B17",
+      "editor_id": "MatchingSet",
+      "name": "Matching Set",
+      "skill": "Heavy Armor",
+      "plugin": "Update.esm"
+    },
+    {
+      "form_id": "000E6DF0",
+      "editor_id": "MQBladesDragonResearch",
+      "name": "Dragon Research",
+      "skill": "Special",
+      "plugin": "Update.esm"
+    },
+    {
+      "form_id": "000C5C07",
+      "editor_id": "Limbsplitter90",
+      "name": "Limbsplitter",
+      "skill": "Two-Handed",
+      "plugin": "Update.esm"
+    },
+    {
+      "form_id": "000C5C05",
+      "editor_id": "Limbsplitter30",
+      "name": "Limbsplitter",
+      "skill": "Two-Handed",
+      "plugin": "Update.esm"
+    },
+    {
+      "form_id": "00058F68",
+      "editor_id": "DeflectArrows",
+      "name": "Deflect Arrows",
+      "skill": "Block",
+      "plugin": "Update.esm"
+    },
+    {
+      "form_id": "000C5C06",
+      "editor_id": "Limbsplitter60",
+      "name": "Limbsplitter",
+      "skill": "Two-Handed",
+      "plugin": "Update.esm"
+    },
+    {
+      "form_id": "00018E6D",
+      "editor_id": "LightFingers80",
+      "name": "Light Fingers",
+      "skill": "Pickpocket",
+      "plugin": "Update.esm"
+    },
+    {
+      "form_id": "000CF788",
+      "editor_id": "PerkSkillBoosts",
+      "name": "Skill Boosts",
+      "skill": "Special",
+      "plugin": "Update.esm"
+    },
+    {
+      "form_id": "02014CCE",
+      "editor_id": "DLC1HarkonTurningImmunity",
+      "name": "Harkon Turning Immunity",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "020138C3",
+      "editor_id": "DLC1VyrthurArmorBoost",
+      "name": "Armor Boost",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02011CFB",
+      "editor_id": "DLC1BestialStrength100Perk",
+      "name": "Bestial Strength",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02011CFA",
+      "editor_id": "DLC1BestialStrength75Perk",
+      "name": "Bestial Strength",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "000C5C07",
+      "editor_id": "Limbsplitter90",
+      "name": "Limbsplitter",
+      "skill": "Two-Handed",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "000C5C06",
+      "editor_id": "Limbsplitter60",
+      "name": "Limbsplitter",
+      "skill": "Two-Handed",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "000C5C05",
+      "editor_id": "Limbsplitter30",
+      "name": "Limbsplitter",
+      "skill": "Two-Handed",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "000C3679",
+      "editor_id": "HackAndSlash90",
+      "name": "Hack and Slash",
+      "skill": "One-Handed",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "000C3678",
+      "editor_id": "HackAndSlash60",
+      "name": "Hack and Slash",
+      "skill": "One-Handed",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "0003FFFA",
+      "editor_id": "HackAndSlash30",
+      "name": "Hack and Slash",
+      "skill": "One-Handed",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "0201A33C",
+      "editor_id": "DLC1DurnehviirMultipleSummon",
+      "name": "Multiple Summon",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "0201A189",
+      "editor_id": "DLC1AurielsArrowsBlocker",
+      "name": "Auriel's Arrows Blocker",
+      "skill": "Block",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "00052190",
+      "editor_id": "DragonArmor",
+      "name": "Dragon Armor",
+      "skill": "Smithing",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02016908",
+      "editor_id": "DLC1GargoylePerk",
+      "name": "Summon Gargoyle",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "000D5F1C",
+      "editor_id": "TwinSouls",
+      "name": "Twin Souls",
+      "skill": "Conjuration",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "000581DE",
+      "editor_id": "DarkSouls",
+      "name": "Dark Souls",
+      "skill": "Conjuration",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "020142AC",
+      "editor_id": "DLC1LD_AetherialShieldPerk",
+      "name": "Aetherial Shield Perk",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "020110CF",
+      "editor_id": "DLC1VampireActivationBlocker",
+      "name": "Activation Blocker",
+      "skill": "Vampire Lord",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "0003AFA7",
+      "editor_id": "Warmaster",
+      "name": "Warmaster",
+      "skill": "Two-Handed",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "0200D00B",
+      "editor_id": "DLC1LDPerk",
+      "name": "Avoid Death",
+      "skill": "Restoration",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "000CF02C",
+      "editor_id": "VampireFeed",
+      "name": "Thirst for Blood",
+      "skill": "Vampire Lord",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "0002BA1D",
+      "editor_id": "PlayerWerewolfFeed",
+      "name": "Feed",
+      "skill": "Werewolf",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02008E3F",
+      "editor_id": "DLC1VampireSleepPerk",
+      "name": "Vampire Sleep Perk",
+      "skill": "Vampire Lord",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02008A70",
+      "editor_id": "DLC1CorpseCursePerk",
+      "name": "Corpse Curse",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02008A6E",
+      "editor_id": "DLC1PlayerWerewolfSavageFeeding",
+      "name": "Savage Feeding",
+      "skill": "Werewolf",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02007A3F",
+      "editor_id": "DLC1BestialStrength50Perk",
+      "name": "Bestial Strength",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "020059AB",
+      "editor_id": "DLC1TotemOfTheMoonPerk",
+      "name": "Totem of the Moon",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "020059AA",
+      "editor_id": "DLC1TotemOfIceBrothersPerk",
+      "name": "Totem of Ice Brothers",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "020059A8",
+      "editor_id": "DLC1TotemOfTerrorPerk",
+      "name": "Totem of Terror",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "020059A7",
+      "editor_id": "DLC1GorgingPerk",
+      "name": "Gorging",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "020059A6",
+      "editor_id": "DLC1SavageFeedingPerk",
+      "name": "Savage Feeding",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "020059A5",
+      "editor_id": "DLC1AnimalVigorPerk",
+      "name": "Animal Vigor",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "020059A4",
+      "editor_id": "DLC1BestialStrength25Perk",
+      "name": "Bestial Strength",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "0200599E",
+      "editor_id": "DLC1SupernaturalReflexesPerk",
+      "name": "Supernatural Reflexes",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "0200599C",
+      "editor_id": "DLC1MistFormPerk",
+      "name": "Mist Form",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "0200599B",
+      "editor_id": "DLC1DetectLifePerk",
+      "name": "Detect All Creatures",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "0200599A",
+      "editor_id": "DLC1VampiricGrip",
+      "name": "Vampiric Grip",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02005998",
+      "editor_id": "DLC1PowerOfTheGrave",
+      "name": "Power of the Grave",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02005997",
+      "editor_id": "DLC1NightCloakPerk",
+      "name": "Night Cloak",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02005996",
+      "editor_id": "DLC1PoisonTalons",
+      "name": "Poison Talons",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02005995",
+      "editor_id": "DLC1UnearthlyWill",
+      "name": "Unearthly Will",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02005994",
+      "editor_id": "DLC1VampiricBite",
+      "name": "Blood Healing",
+      "skill": "Special",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "0200588B",
+      "editor_id": "DLC1VampireTurnPerk",
+      "name": "Turn",
+      "skill": "Vampire Lord",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "03004295",
+      "editor_id": "BYOHRestedAdoptionPerk",
+      "name": "Parent's Touch",
+      "skill": "Special",
+      "plugin": "HearthFires.esm"
+    },
+    {
+      "form_id": "000C5C07",
+      "editor_id": "Limbsplitter90",
+      "name": "Limbsplitter",
+      "skill": "Two-Handed",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "000C5C06",
+      "editor_id": "Limbsplitter60",
+      "name": "Limbsplitter",
+      "skill": "Two-Handed",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "000C5C05",
+      "editor_id": "Limbsplitter30",
+      "name": "Limbsplitter",
+      "skill": "Two-Handed",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "000C3679",
+      "editor_id": "HackAndSlash90",
+      "name": "Hack and Slash",
+      "skill": "One-Handed",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "000C3678",
+      "editor_id": "HackAndSlash60",
+      "name": "Hack and Slash",
+      "skill": "One-Handed",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "000C1E95",
+      "editor_id": "DeepWounds90",
+      "name": "Deep Wounds",
+      "skill": "Two-Handed",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "000C1E94",
+      "editor_id": "DeepWounds60",
+      "name": "Deep Wounds",
+      "skill": "Two-Handed",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "000C1E93",
+      "editor_id": "BoneBreaker90",
+      "name": "Bone Breaker",
+      "skill": "One-Handed",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "000C1E92",
+      "editor_id": "BoneBreaker60",
+      "name": "Bone Breaker",
+      "skill": "One-Handed",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "000C1E91",
+      "editor_id": "Bladesman90",
+      "name": "Bladesman",
+      "skill": "One-Handed",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "000C1E90",
+      "editor_id": "Bladesman60",
+      "name": "Bladesman",
+      "skill": "One-Handed",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0005F592",
+      "editor_id": "BoneBreaker30",
+      "name": "Bone Breaker",
+      "skill": "One-Handed",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0005F56F",
+      "editor_id": "Bladesman30",
+      "name": "Bladesman",
+      "skill": "One-Handed",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "00058F64",
+      "editor_id": "Bullseye",
+      "name": "Bullseye",
+      "skill": "Archery",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0003FFFA",
+      "editor_id": "HackAndSlash30",
+      "name": "Hack and Slash",
+      "skill": "One-Handed",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0003AFA7",
+      "editor_id": "Warmaster",
+      "name": "Warmaster",
+      "skill": "Two-Handed",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0003AF83",
+      "editor_id": "DeepWounds30",
+      "name": "Deep Wounds",
+      "skill": "Two-Handed",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0403D5CD",
+      "editor_id": "DLC2MQ06MiraakExtraDamageDragonsPerk",
+      "name": "Reduce Damage",
+      "skill": "Special",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0403D5B4",
+      "editor_id": "DLC2MQ06DragonNerfDamageMiraakPerk",
+      "name": "Reduce Damage",
+      "skill": "Special",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0403CA73",
+      "editor_id": "DLC2ArrowDefense",
+      "name": "Arrow Defense",
+      "skill": "Special",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "040250E9",
+      "editor_id": "DLC2AcolyteMaskAugmentShock",
+      "name": "Dukaan's Fury",
+      "skill": "Special",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "040250E8",
+      "editor_id": "DLC2AcolyteMaskAugmentFrost",
+      "name": "Zahkriisos' Ire",
+      "skill": "Special",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "040250E7",
+      "editor_id": "DLC2AcolyteMaskAugmentFire",
+      "name": "Ahzidal's Rage",
+      "skill": "Illusion",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0402410A",
+      "editor_id": "DLC2MatchingSetHeavy",
+      "name": "Matching Set",
+      "skill": "Heavy Armor",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "04024109",
+      "editor_id": "DLC2MatchingSet",
+      "name": "Matching Set",
+      "skill": "Heavy Armor",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "04024108",
+      "editor_id": "DLC2Smithing",
+      "name": "Smithing",
+      "skill": "Smithing",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0401EEC7",
+      "editor_id": "DLC2DremoraPrices",
+      "name": "Dremora Prices",
+      "skill": "Special",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0401ED99",
+      "editor_id": "dlc2BBDrunkenMaster",
+      "name": "Drunken Master",
+      "skill": "Special",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0401E7FE",
+      "editor_id": "DLC2BlackBookHalfDamagePerk",
+      "name": "No damage",
+      "skill": "Special",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0401E7FB",
+      "editor_id": "DLC2BlackBookNoMagickaPerk",
+      "name": "Spells, no magicka",
+      "skill": "Special",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0401E7F8",
+      "editor_id": "DLC2BlackBookNoStaminaPerk",
+      "name": "Power attacks, no stamina",
+      "skill": "Special",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0401E7F6",
+      "editor_id": "DLC2BlackBookFoodPerk",
+      "name": "Food bonus",
+      "skill": "Special",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0401E7F1",
+      "editor_id": "DLC2BlackBookHagglingPerk",
+      "name": "Lover's Insight",
+      "skill": "Speech",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0401E7ED",
+      "editor_id": "DLC2BlackBookSkillBookPerk",
+      "name": "Skill book points",
+      "skill": "Special",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0401DFA9",
+      "editor_id": "DLC2StandingStoneTreePerk",
+      "name": "Standing Stones - Tree",
+      "skill": "Special",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0401DF9E",
+      "editor_id": "DLC2StandingStoneEarthPerk",
+      "name": "Standing Stone - Earth",
+      "skill": "Special",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0401DF9B",
+      "editor_id": "DLC2DragonAspectHeadPerk",
+      "name": "Dragon Aspect - Head",
+      "skill": "Special",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0401DF8F",
+      "editor_id": "DLC2DragonAspectArmsPerk",
+      "name": "Dragon Aspect - Arms",
+      "skill": "Special",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0401CDF0",
+      "editor_id": "DLC2TTR3aAshExtractionPerk",
+      "name": "Extraction Perk",
+      "skill": "Special",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0401C05B",
+      "editor_id": "DLC2TTR5BriarheartHarvestPerk",
+      "name": "Briarheart Harvest",
+      "skill": "Special",
+      "plugin": "Dragonborn.esm"
+    }
+  ]
+}

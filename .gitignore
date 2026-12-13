@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.bak
+*.log
+*.tmp
+.env
+.sentient_launcher.json
+.sentient_mo2.json
+daemon_ready.json
+npc_mind_data/
+release/
+src/SkyrimLEAIChat/build/
+src/SkyrimLEAIChat/build-release/
+src/SkyrimLEAIChat/*.log

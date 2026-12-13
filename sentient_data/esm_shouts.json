@@ -1,0 +1,1177 @@
+{
+  "count": 90,
+  "shouts": [
+    {
+      "form_id": "0010FE24",
+      "editor_id": "L_DragonFrostIceStormShout",
+      "name": "Ice Storm",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0010FE23",
+      "editor_id": "L_DragonFrostBreathShout",
+      "name": "Frost Breath",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0010FE22",
+      "editor_id": "L_DragonFireBallShout",
+      "name": "Fire Ball",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0010FE21",
+      "editor_id": "L_DragonFireBreathShout",
+      "name": "Fire Breath",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0010FE1B",
+      "editor_id": "LShoutDragonFrostBreath",
+      "name": "Frost Breath",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0010C4E2",
+      "editor_id": "DragonFrostIceStormShout05",
+      "name": "Ice Storm",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0010C4E1",
+      "editor_id": "DragonFrostBreathShout05",
+      "name": "Frost Breath",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0010C4E0",
+      "editor_id": "DragonFireBreathShout05",
+      "name": "Fire Breath",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0010C4DF",
+      "editor_id": "DragonFireBallShout05",
+      "name": "Fire Ball",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00107580",
+      "editor_id": "MQ101DragonUnrelentingForceShout",
+      "name": "Dragon Unrelenting Force",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000FEAA0",
+      "editor_id": "DragonFireBallShout03",
+      "name": "Fire Ball",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000FEA9D",
+      "editor_id": "DragonFireBreathShout03",
+      "name": "Fire Breath",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F810B",
+      "editor_id": "DragonFrostIceStormShout04",
+      "name": "Ice Storm",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F810A",
+      "editor_id": "DragonFrostBreathShout04",
+      "name": "Frost Breath",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F8109",
+      "editor_id": "DragonFireBreathShout04",
+      "name": "Fire Breath",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F8108",
+      "editor_id": "DragonFireBallShout04",
+      "name": "Fire Ball",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F8101",
+      "editor_id": "DragonFrostIceStormShout03",
+      "name": "Ice Storm",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F8100",
+      "editor_id": "DragonFrostBreathShout03",
+      "name": "Frost Breath",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F80FB",
+      "editor_id": "DragonFrostBreathShout01",
+      "name": "Frost Breath",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F80F9",
+      "editor_id": "DragonFrostIceStormShout01",
+      "name": "Ice Storm",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F80F8",
+      "editor_id": "DragonFireBreathShout02",
+      "name": "Fire Breath",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000F80F7",
+      "editor_id": "DragonFireBallShout02",
+      "name": "Fire Ball",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000DD607",
+      "editor_id": "DragonFrostIceStormShout02",
+      "name": "Ice Storm",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00016CF0",
+      "editor_id": "DragonUnrelentingForceShout",
+      "name": "Dragon Unrelenting Force",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00016C40",
+      "editor_id": "DragonDisarmShout",
+      "name": "Dragon Disarm",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0007A4C8",
+      "editor_id": "MQ105WhirlwindSprintShout",
+      "name": "Whirlwind Sprint",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E5F68",
+      "editor_id": "HowlWerewolfCallOfTheWild",
+      "name": "Call of the Wild",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E40D1",
+      "editor_id": "WoodElfBeastTongue",
+      "name": "Beast Tongue",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E40CB",
+      "editor_id": "ImperialVoiceOfTheEmperor",
+      "name": "Voice of the Emperor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CF79B",
+      "editor_id": "HowlWerewolfSummonWolves",
+      "name": "Howl of the Pack",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CF790",
+      "editor_id": "HowlWerewolfFear",
+      "name": "Howl of Terror",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CE218",
+      "editor_id": "HowlWerewolfDetectLife",
+      "name": "Scent of Blood",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00070981",
+      "editor_id": "DisarmShout",
+      "name": "Disarm",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00070980",
+      "editor_id": "IceFormShout",
+      "name": "Ice Form",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0007097F",
+      "editor_id": "ThrowVoiceShout",
+      "name": "Throw Voice",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0007097E",
+      "editor_id": "KynesPeaceShout",
+      "name": "Kyne's Peace",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0007097D",
+      "editor_id": "StormCallShout",
+      "name": "Storm Call",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0007097C",
+      "editor_id": "MarkedforDeathShout",
+      "name": "Marked for Death",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0007097B",
+      "editor_id": "AuraWhisperShout",
+      "name": "Aura Whisper",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0002395A",
+      "editor_id": "Dismay",
+      "name": "Dismay",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0005FC77",
+      "editor_id": "animalAllegianceShout",
+      "name": "Animal Allegiance",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0005D16B",
+      "editor_id": "FrostBreathShout",
+      "name": "Frost Breath",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00059327",
+      "editor_id": "DA13AfflictedBreathShout",
+      "name": "Vile Vapor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000549B2",
+      "editor_id": "DragonFrostBreathShout02",
+      "name": "Frost Breath",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000549B1",
+      "editor_id": "MQDragonIceSpikeVolleyShout",
+      "name": "Ice Spike (for DRAGONS only)",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0004DBA5",
+      "editor_id": "DragonFireBallShout01",
+      "name": "Fire Ball",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0005196A",
+      "editor_id": "CallofValorShout",
+      "name": "Call of Valor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00048AC9",
+      "editor_id": "SlowTimeShout",
+      "name": "Slow Time",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00046B8C",
+      "editor_id": "CallDragonShout",
+      "name": "Call Dragon",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00044250",
+      "editor_id": "DragonrendShout",
+      "name": "Dragonrend",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0003F9EA",
+      "editor_id": "FireBreathShout",
+      "name": "Fire Breath",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0003CD34",
+      "editor_id": "ClearSkiesShout",
+      "name": "Clear Skies",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00032921",
+      "editor_id": "ElementalFuryShout",
+      "name": "Elemental Fury",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00032920",
+      "editor_id": "BecomeEtherealShout",
+      "name": "Become Ethereal",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0002F7BA",
+      "editor_id": "WhirlwindSprintShout",
+      "name": "Whirlwind Sprint",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0002F2DF",
+      "editor_id": "MQ105PhantomFormShout",
+      "name": "Phantom Form",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000252C0",
+      "editor_id": "DragonFireBreathShout01",
+      "name": "Fire Breath",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00013E07",
+      "editor_id": "UnrelentingForceShout",
+      "name": "Unrelenting Force",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0201A165",
+      "editor_id": "DLC1DragonUndeadSummonShout",
+      "name": "Soul Cairn Summon",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02018244",
+      "editor_id": "DLC1DragonDrainVitalityShout02",
+      "name": "Drain Vitality",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "020181B8",
+      "editor_id": "DLC1DragonDrainVitalityShout03",
+      "name": "Drain Vitality",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "020181B7",
+      "editor_id": "DLC1DragonDrainVitalityShout04",
+      "name": "Drain Vitality",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "020181B6",
+      "editor_id": "DLC1DragonDrainVitalityShout05",
+      "name": "Drain Vitality",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02015C4D",
+      "editor_id": "DLC1LD_ForgemasterFireballShout03",
+      "name": "Forgemaster Fireball",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02015C4C",
+      "editor_id": "DLC1LD_ForgemasterFireBreathShout03",
+      "name": "Forgemaster Fire Breath",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02015C4B",
+      "editor_id": "DLC1LD_ForgemasterFireballShout02",
+      "name": "Forgemaster Fireball",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02015C4A",
+      "editor_id": "DLC1LD_ForgemasterFireBreathShout02",
+      "name": "Forgemaster Fire Breath",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02015C43",
+      "editor_id": "DLC1LD_ForgemasterFlameCloakShout",
+      "name": "Forgemaster Flame Cloak",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02015C3E",
+      "editor_id": "DLC1LD_ForgemasterFireBreathShout01",
+      "name": "Forgemaster Fire Breath",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02015C39",
+      "editor_id": "DLC1LD_ForgemasterFireballShout01",
+      "name": "Forgemaster Fireball",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "0200C5FB",
+      "editor_id": "DLC1DragonFrostBreathShout07",
+      "name": "Frost Breath",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "0200C5FA",
+      "editor_id": "DLC1DragonFireBreathShout07",
+      "name": "Fire Breath",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "0200C5F9",
+      "editor_id": "DLC1DragonDrainVitalityShout07",
+      "name": "Drain Vitality",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "0200BFED",
+      "editor_id": "DLC1VQ05DurnehviirShout",
+      "name": "Raise Dead",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02008A62",
+      "editor_id": "DLC1DrainVitalityShout",
+      "name": "Drain Vitality",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02008442",
+      "editor_id": "DLC1DragonDrainVitalityShout06",
+      "name": "Drain Vitality",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "0200843D",
+      "editor_id": "DLC1DragonFrostIceStormShout06",
+      "name": "Ice Storm",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "0200843C",
+      "editor_id": "DLC1DragonFrostBreathShout06",
+      "name": "Frost Breath",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "0200843B",
+      "editor_id": "DLC1DragonFireBreathShout06",
+      "name": "Fire Breath",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "0200843A",
+      "editor_id": "DLC1DragonFireBallShout06",
+      "name": "Fire Ball",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02007CB6",
+      "editor_id": "DLC1SoulTearShout",
+      "name": "Soul Tear",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "020030D2",
+      "editor_id": "DLC1SummonDragonShout",
+      "name": "Summon Durnehviir",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "04036132",
+      "editor_id": "DLC2DragonFireBallShout06",
+      "name": "Fire Ball",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "04036131",
+      "editor_id": "DLC2DragonFireBreathShout06",
+      "name": "Fire Breath",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0403612C",
+      "editor_id": "DLC2DragonFrostIceStormShout06",
+      "name": "Ice Storm",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0403612B",
+      "editor_id": "DLC2DragonFrostBreathShout06",
+      "name": "Frost Breath",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0402AD09",
+      "editor_id": "DLC2BattleFuryShout",
+      "name": "Battle Fury",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "040200C0",
+      "editor_id": "DLC2CycloneShout",
+      "name": "Cyclone",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0401DF92",
+      "editor_id": "DLC2DragonAspectShout",
+      "name": "Dragon Aspect",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "040179D8",
+      "editor_id": "DLC2BendWillShout",
+      "name": "Bend Will",
+      "plugin": "Dragonborn.esm"
+    }
+  ],
+  "words": [
+    {
+      "form_id": "000E5F67",
+      "editor_id": "HowlCallOfTheWild3",
+      "name": "Call Of The Wild",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E5F66",
+      "editor_id": "HowlCallOfTheWild2",
+      "name": "Call Of The Wild",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E5F65",
+      "editor_id": "HowlCallOfTheWild1",
+      "name": "Call Of The Wild",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E40D2",
+      "editor_id": "WordWoodElfBeastTongue",
+      "name": "Beast Tongue",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E40CC",
+      "editor_id": "WordImperialVoiceOfTheEmperor",
+      "name": "Voice of the Emperor",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000E40C5",
+      "editor_id": "WordNordBattleCry",
+      "name": "Battle Cry",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CF79A",
+      "editor_id": "HowlSummonWolves3",
+      "name": "Howl Of The Pack",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CF799",
+      "editor_id": "HowlSummonWolves2",
+      "name": "Howl Of The Pack",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CF795",
+      "editor_id": "HowlFear3",
+      "name": "Howl Of Terror",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CF794",
+      "editor_id": "HowlFear2",
+      "name": "Howl Of Terror",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CF78F",
+      "editor_id": "HowlSummonWolves1",
+      "name": "Howl Of The Pack",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CF78E",
+      "editor_id": "HowlFear1",
+      "name": "Howl Of Terror",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000CE219",
+      "editor_id": "HowlDetectLife",
+      "name": "Scent Of Blood",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000602A5",
+      "editor_id": "WordNus",
+      "name": "Nus",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000602A4",
+      "editor_id": "WordSlen",
+      "name": "Slen",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000602A3",
+      "editor_id": "WordIiz",
+      "name": "3z",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000602A2",
+      "editor_id": "WordGut",
+      "name": "Gut",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000602A1",
+      "editor_id": "WordMey",
+      "name": "M9",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000602A0",
+      "editor_id": "WordZul",
+      "name": "Zul",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0006029F",
+      "editor_id": "WordOv",
+      "name": "Ov",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0006029E",
+      "editor_id": "WordDrem",
+      "name": "Drem",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0006029D",
+      "editor_id": "WordKaan",
+      "name": "K1n",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0006029C",
+      "editor_id": "WordQo",
+      "name": "Qo",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0006029B",
+      "editor_id": "WordBah",
+      "name": "B4",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0006029A",
+      "editor_id": "WordStrun",
+      "name": "Strun",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00060299",
+      "editor_id": "WordAus",
+      "name": "Aus",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00060298",
+      "editor_id": "WordLun",
+      "name": "Lun",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00060297",
+      "editor_id": "WordKrii",
+      "name": "Kr3",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00060296",
+      "editor_id": "WordNir",
+      "name": "N7",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00060295",
+      "editor_id": "WordYah",
+      "name": "Y4",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00060294",
+      "editor_id": "WordLaas",
+      "name": "L1s",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00060293",
+      "editor_id": "WordTah",
+      "name": "T4",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00060292",
+      "editor_id": "WordMir",
+      "name": "M7",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00060291",
+      "editor_id": "WordRaan",
+      "name": "R1n",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0005FB97",
+      "editor_id": "WordViik",
+      "name": "V3k",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0005FB96",
+      "editor_id": "WordHaal",
+      "name": "H1l",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0005FB95",
+      "editor_id": "WordZun",
+      "name": "Zun",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0005D16E",
+      "editor_id": "WordDiin",
+      "name": "D3n",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0005D16D",
+      "editor_id": "WordKrah",
+      "name": "Kr4",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0005D16C",
+      "editor_id": "WordFo",
+      "name": "Fo",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00051962",
+      "editor_id": "WordZoor",
+      "name": "Z8r",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00051961",
+      "editor_id": "WordKaal",
+      "name": "K1l",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00051960",
+      "editor_id": "WordHun",
+      "name": "Hun",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00048ACC",
+      "editor_id": "WordUl",
+      "name": "Ul",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00048ACB",
+      "editor_id": "WordKlo",
+      "name": "Klo",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00048ACA",
+      "editor_id": "WordTiid",
+      "name": "T3d",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00046B8B",
+      "editor_id": "WordViing",
+      "name": "V3ng",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00046B8A",
+      "editor_id": "WordAh",
+      "name": "4",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00046B89",
+      "editor_id": "WordOd",
+      "name": "Od",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00044253",
+      "editor_id": "WordFrul",
+      "name": "Frul",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00044252",
+      "editor_id": "WordZah",
+      "name": "Z4",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00044251",
+      "editor_id": "WordJoor",
+      "name": "J8r",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0003CD33",
+      "editor_id": "WordKoor",
+      "name": "K8r",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0003CD32",
+      "editor_id": "WordVah",
+      "name": "V4",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0003CD31",
+      "editor_id": "WordLok",
+      "name": "Lok",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0003291F",
+      "editor_id": "WordDun",
+      "name": "Dun",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0003291E",
+      "editor_id": "WordGrah",
+      "name": "Gr4",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0003291D",
+      "editor_id": "WordSu",
+      "name": "Su",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0003291C",
+      "editor_id": "WordMaar",
+      "name": "M1r",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0003291B",
+      "editor_id": "WordRu",
+      "name": "Ru",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0003291A",
+      "editor_id": "WordFaas",
+      "name": "F1s",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00032919",
+      "editor_id": "WordGron",
+      "name": "Gron",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00032918",
+      "editor_id": "WordZii",
+      "name": "Z3",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00032917",
+      "editor_id": "WordFeim",
+      "name": "F2m",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0002F7BD",
+      "editor_id": "WordKest",
+      "name": "Kest",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0002F7BC",
+      "editor_id": "WordNah",
+      "name": "N4",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0002F7BB",
+      "editor_id": "WordWuld",
+      "name": "Wuld",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0002F2CE",
+      "editor_id": "TestWordSah",
+      "name": "Sah",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0002F2CD",
+      "editor_id": "TestWordLo",
+      "name": "Lo",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0002F2CC",
+      "editor_id": "TestWordFiik",
+      "name": "Fiik",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000252C5",
+      "editor_id": "WordDragonFire03",
+      "name": "DragonFire03",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000252C4",
+      "editor_id": "WordDragonFire02",
+      "name": "DragonFire02",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "000252C3",
+      "editor_id": "WordDragonFire01",
+      "name": "DragonFire01",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00020E19",
+      "editor_id": "WordShul",
+      "name": "Shul",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00020E18",
+      "editor_id": "WordToor",
+      "name": "T8r",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00020E17",
+      "editor_id": "WordYol",
+      "name": "Yol",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00013E24",
+      "editor_id": "WordDah",
+      "name": "D4",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00013E23",
+      "editor_id": "WordRo",
+      "name": "Ro",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "00013E22",
+      "editor_id": "WordFus",
+      "name": "Fus",
+      "plugin": "Skyrim.esm"
+    },
+    {
+      "form_id": "0201A164",
+      "editor_id": "DLC1UndeadSummon3",
+      "name": "Z1m",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "0201A163",
+      "editor_id": "DLC1UndeadSummon2",
+      "name": "Qoth",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "0201A162",
+      "editor_id": "DLC1UndeadSummon1",
+      "name": "D3l",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02008A65",
+      "editor_id": "DLC1DrainVitality1Gaan",
+      "name": "G1n",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02008A64",
+      "editor_id": "DLC1DrainVitality2Lah",
+      "name": "L4",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02008A63",
+      "editor_id": "DLC1DrainVitality3Haas",
+      "name": "H1s",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02007CB9",
+      "editor_id": "DLC1SoulTearing3Zol",
+      "name": "Zol",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02007CB8",
+      "editor_id": "DLC1SoulTearing2Vaaz",
+      "name": "V1z",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "02007CB7",
+      "editor_id": "DLC1SoulTearing1Rii",
+      "name": "R3",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "020030D7",
+      "editor_id": "DLC1DragonSummon3Viir",
+      "name": "V3r",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "020030D6",
+      "editor_id": "DLC1DragonSummon2Neh",
+      "name": "Neh",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "020030D4",
+      "editor_id": "DLC1DragonSummon1Dur",
+      "name": "D6",
+      "plugin": "Dawnguard.esm"
+    },
+    {
+      "form_id": "04039D29",
+      "editor_id": "DLC2MKMiraakMaskShoutWord",
+      "name": "Fus",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "040200E6",
+      "editor_id": "DLC2BattleFuryWord3",
+      "name": "Sh1n",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "040200E5",
+      "editor_id": "DLC2BattleFuryWord2",
+      "name": "V6",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "040200E4",
+      "editor_id": "DLC2BattleFuryWord1",
+      "name": "Mid",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "040200C4",
+      "editor_id": "DLC2CycloneWord3",
+      "name": "Nos",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "040200C3",
+      "editor_id": "DLC2CycloneWord2",
+      "name": "G1r",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "040200C2",
+      "editor_id": "DLC2CycloneWord1",
+      "name": "Ven",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0401DF95",
+      "editor_id": "DLC2DragonAspectWord3",
+      "name": "D3v",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0401DF94",
+      "editor_id": "DLC2DragonAspectWord2",
+      "name": "Q4",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0401DF93",
+      "editor_id": "DLC2DragonAspectWord1",
+      "name": "Mul",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "0401BFF2",
+      "editor_id": "dlc2DBWordRageOfAncients",
+      "name": "Rage Of The Ancients",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "040179DB",
+      "editor_id": "DLC2BendToWillWord3",
+      "name": "Dov",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "040179DA",
+      "editor_id": "DLC2BendToWillWord2",
+      "name": "H4",
+      "plugin": "Dragonborn.esm"
+    },
+    {
+      "form_id": "040179D9",
+      "editor_id": "DLC2BendToWillWord1",
+      "name": "Gol",
+      "plugin": "Dragonborn.esm"
+    }
+  ]
+}

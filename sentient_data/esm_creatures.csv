@@ -1,0 +1,762 @@
+source_esm,creature_id,name,level,health,gold,script_id,form_id,race,voice_type
+Skyrim.esm,EncDremoraWarlock06,Dremora Valkynaz,,,,,00016FFA,DremoraRace,CrDremoraVoice
+Skyrim.esm,EncDremoraMelee06,Dremora Valynaz,,,,,00016FF8,DremoraRace,CrDremoraVoice
+Skyrim.esm,EncDremoraWarlock05,Dremora Markynaz,,,,,00016FF7,DremoraRace,CrDremoraVoice
+Skyrim.esm,EncDremoraMelee05,Dremora Markynaz,,,,,00016FF4,DremoraRace,CrDremoraVoice
+Skyrim.esm,EncDremoraWarlock04,Dremora Kynreeve,,,,,00016FF3,DremoraRace,CrDremoraVoice
+Skyrim.esm,EncDremoraMelee04,Dremora Kynreeve,,,,,00016F6A,DremoraRace,CrDremoraVoice
+Skyrim.esm,EncDremoraWarlock03,Dremora Kynval,,,,,00016F69,DremoraRace,CrDremoraVoice
+Skyrim.esm,EncDremoraMelee03,Dremora Kynval,,,,,00016F40,DremoraRace,CrDremoraVoice
+Skyrim.esm,EncDremoraWarlock02,Dremora Caitiff,,,,,00016F04,DremoraRace,CrDremoraVoice
+Skyrim.esm,EncDremoraMelee02,Dremora Caitiff,,,,,00016EF0,DremoraRace,CrDremoraVoice
+Skyrim.esm,AudioTemplateDragonQuiet,AudioTemplateDragonQuiet,,,,,0010FD64,DragonRace,CrDragonVoice
+Skyrim.esm,SummonEncDragonPriest,Dragon Priest,,,,,0010FC15,DragonPriestRace,CrDragonPriestVoice
+Skyrim.esm,EncDwarvenCenturion01,Dwarven Centurion,,,,,0010F9B9,DwarvenCenturionRace,CrDwarvenCenturionVoice
+Skyrim.esm,SummonEncDremoraLord,Dremora Lord,,,,,0010DDEE,DremoraRace,CrDremoraVoice
+Skyrim.esm,TG05KarliahHorse,Horse,,,,,0010F7FD,HorseRace,CrHorseVoice
+Skyrim.esm,SummonAtronachStormNPCPotent,Potent Storm Atronach,,,,,0010EE47,AtronachStormRace,CrAtronachStormVoice
+Skyrim.esm,SummonAtronachFrostNPCPotent,Potent Frost Atronach,,,,,0010EE46,AtronachFrostRace,CrAtronachFrostVoice
+Skyrim.esm,SummonAtronachStormNPC,Storm Atronach,,,,,0010EE45,AtronachStormRace,CrAtronachStormVoice
+Skyrim.esm,SummonAtronachFrostNPC,Frost Atronach,,,,,0010EE43,AtronachFrostRace,CrAtronachFrostVoice
+Skyrim.esm,EncDwarvenSphere03,Dwarven Sphere Master,,,,,0010EC8E,DwarvenSphereRace,CrDwarvenSphereVoice
+Skyrim.esm,EncDwarvenSphere01,Dwarven Sphere,,,,,0010EC89,DwarvenSphereRace,CrDwarvenSphereVoice
+Skyrim.esm,EncDwarvenSpider03,Dwarven Spider Guardian,,,,,0010EC87,DwarvenSpiderRace,CrDwarvenSpiderVoice
+Skyrim.esm,EncDwarvenSpider01,Dwarven Spider Worker,,,,,0010EC86,DwarvenSpiderRace,CrDwarvenSpiderVoice
+Skyrim.esm,EncDwarvenCenturion02,Dwarven Centurion Guardian,,,,,0010E753,DwarvenCenturionRace,CrDwarvenCenturionVoice
+Skyrim.esm,EncDwarvenSphereMalfunction,Malfunctioning Dwarven Sphere,,,,,0010E752,DwarvenSphereRace,CrDwarvenSphereVoice
+Skyrim.esm,GuardSolitudeImperialCastleDour,Solitude Guard,,,,,0010C068,FoxRace,00000000
+Skyrim.esm,dunHonningbrewRatGuy,Hamelyn,,,,,0010A04C,FoxRace,00000000
+Skyrim.esm,WEFollowerDog,Stray Dog,,,,,00109487,DogCompanionRace,CrDogVoice
+Skyrim.esm,LvlSilverHandAmbush5,Silver Hand,,,,,00108BBF,FoxRace,00000000
+Skyrim.esm,LvlSilverHandAmbush2,Silver Hand,,,,,00108BBE,FoxRace,00000000
+Skyrim.esm,LvlSilverHandAmbush3,Silver Hand,,,,,00108BBD,FoxRace,00000000
+Skyrim.esm,LvlSilverHandAmbush1,Silver Hand,,,,,00108BBC,FoxRace,00000000
+Skyrim.esm,LvlSilverHandAmbush4,Silver Hand,,,,,00108BBB,FoxRace,00000000
+Skyrim.esm,C04GlenmorilWitchHeadless,Glenmoril Witch,,,,,00106269,HagravenRace,CrHagravenVoice
+Skyrim.esm,GuardWinterholdCollege,College Guard,,,,,00105CBB,FoxRace,00000000
+Skyrim.esm,WEThalmorElvenArmor,Thalmor Justiciar,,,,,0010516F,FoxRace,00000000
+Skyrim.esm,WEThalmorElvenArmorNoHelmet,Thalmor Justiciar,,,,,0010516E,FoxRace,00000000
+Skyrim.esm,DA05EncWhiteStag,White Stag,,,,,00104F46,WhiteStagRace,CrDeerVoice
+Skyrim.esm,encGhost06MagicF,Ghost,,,,,00104B5B,FoxRace,00000000
+Skyrim.esm,dunRannveigSkeletonMage,Skeleton,,,,,00104176,SkeletonRace,CrSkeletonVoice
+Skyrim.esm,GuardFalkreathSons,Falkreath Guard,,,,,00103962,FoxRace,00000000
+Skyrim.esm,dunMS06PotemaSkeleton,Potema's Remains,,,,,0010349B,SkeletonRace,CrSkeletonVoice
+Skyrim.esm,TG03SkeeverDead,Skeever,,,,,0010195B,SkeeverRace,CrSkeeverVoice
+Skyrim.esm,GuardFalkreathImperial,Falkreath Guard,,,,,0010107B,FoxRace,00000000
+Skyrim.esm,dunShearpointKrosisDragonPriest,Krosis,,,,,00100767,DragonPriestRace,CrDragonPriestVoice
+Skyrim.esm,GuardSolitudeSonsBase,Stormcloak Guard,,,,,00100750,FoxRace,00000000
+Skyrim.esm,dunDaintySloadLvlSailorAmbush,Corsair,,,,,00100567,FoxRace,00000000
+Skyrim.esm,dunDaintySloadLvlSailorOutfit,Corsair,,,,,00100566,FoxRace,00000000
+Skyrim.esm,TG09TreasCorpseAnders,Anders,,,,,000FF224,SkeletonRace,CrSkeletonVoice
+Skyrim.esm,TG09TreasCorpseNystrom,Nystrom,,,,,000FF208,SkeletonRace,CrSkeletonVoice
+Skyrim.esm,MQResurrectDragon3,Viinturuth,,,,,000FE432,FoxRace,00000000
+Skyrim.esm,MQResurrectDragon2,Nahagliiv,,,,,000FE431,FoxRace,00000000
+Skyrim.esm,MQResurrectDragon1,Vuljotnaak,,,,,000FE430,FoxRace,00000000
+Skyrim.esm,MG07Dog,Spectral Warhound,,,,,000F9060,MG07DogRace,CrWolfVoice
+Skyrim.esm,EncAtronachFlameHoldPosLinked256,Flame Atronach,,,,,000F8B11,AtronachFlameRace,CrAtronachFlameVoice
+Skyrim.esm,dunSkuldafnNahkriin,Nahkriin,,,,,000F849B,DragonPriestRace,CrDragonPriestVoice
+Skyrim.esm,dunLabyrinthianFireMagi,Fire Spirit,,,,,000F82BC,NordRace,CrDraugrVoice
+Skyrim.esm,dunLabyrinthianFrostMagi,Frost Spirit,,,,,000F82BA,NordRace,CrDraugrVoice
+Skyrim.esm,WEBountyCollectorMaleNord,Bounty Collector,,,,,000F812A,FoxRace,00000000
+Skyrim.esm,EncDragon05Frost,Ancient Dragon,,,,,000F811E,DragonRace,CrDragonVoice
+Skyrim.esm,EncDragon05Fire,Ancient Dragon,,,,,000F811C,DragonRace,CrDragonVoice
+Skyrim.esm,EncDragon04Fire,Elder Dragon,,,,,000F811B,DragonRace,CrDragonVoice
+Skyrim.esm,EncDragon04Frost,Elder Dragon,,,,,000F811A,DragonRace,CrDragonVoice
+Skyrim.esm,EncDragon02Fire,Blood Dragon,,,,,000F80FD,DragonRace,CrDragonVoice
+Skyrim.esm,AudioTemplateWerewolf,AudioTemplateWerewolf,,,,,000F7EAD,DefaultRace,CrWerewolfVoice
+Skyrim.esm,MG07LabyrinthianThrall02,Enthralled Wizard,,,,,000F7385,NordRace,MaleUniqueGhost
+Skyrim.esm,MG07LabyrinthianDraugrTemplate,Hallowed Dead,,,,,000F71E0,DraugrMagicRace,CrDraugrVoice
+Skyrim.esm,dunWaywardPassGhost,Spirit of the Ancient Traveler,,,,,000F6768,NordRace,CrAtronachFrostVoice
+Skyrim.esm,PlayerWolfSpirit,Wolf Spirit,,,,,000F608C,C06WolfSpiritRace,CrWolfVoice
+Skyrim.esm,CR13VilkasWolfSpirit,Vilkas's Wolf Spirit,,,,,000F6089,C06WolfSpiritRace,CrWolfVoice
+Skyrim.esm,CR13FarkasWolfSpirit,Farkas's Wolf Spirit,,,,,000F6087,C06WolfSpiritRace,CrWolfVoice
+Skyrim.esm,EncSkeletonNecro01Missile,Corrupted Shade,,,,,000F5BBB,SkeletonNecroRace,CrSkeletonVoice
+Skyrim.esm,EncSkeletonNecroSC01Missile,Corrupted Shade,,,,,000F5BBA,SkeletonNecroRace,CrSkeletonVoice
+Skyrim.esm,EncSkeletonNecroImp01Missile,Corrupted Shade,,,,,000F5BB9,SkeletonNecroRace,CrSkeletonVoice
+Skyrim.esm,MG07LabyrinthianDragonPriest,Morokei,,,,,000F496C,DragonPriestRace,CrDragonPriestVoice
+Skyrim.esm,EncSprigganMatron,Spriggan Matron,,,,,000F3905,SprigganMatronRace,CrSprigganVoice
+Skyrim.esm,DBTreasCorpseSkeleton,Gaston Bellefort,,,,,000F23B8,SkeletonRace,CrSkeletonVoice
+Skyrim.esm,DA09ShadeUnique,Malkoran's Shade,,,,,000EBE2E,SkeletonNecroPriestRace,CrDragonPriestVoice
+Skyrim.esm,EncSkeletonNecroSC01Melee1H,Corrupted Shade,,,,,000EBA05,SkeletonNecroRace,CrSkeletonVoice
+Skyrim.esm,EncSkeletonNecro01Melee1H,Corrupted Shade,,,,,000EB876,SkeletonNecroRace,CrSkeletonVoice
+Skyrim.esm,EncSkeletonNecroImp01Melee1H,Corrupted Shade,,,,,000EB870,SkeletonNecroRace,CrSkeletonVoice
+Skyrim.esm,encWispShade,Shade,,,,,000F1181,WispShadeRace,CrWispVoice
+Skyrim.esm,EncUderfrykte,Troll,,,,,000F077A,TrollRace,CrTrollVoice
+Skyrim.esm,POISkeeverEnraged,Skeever,,,,,000EF610,SkeeverRace,CrSkeeverVoice
+Skyrim.esm,POIHorkerEnchanted,Horker,,,,,000EF607,HorkerRace,CrHorkerVoice
+Skyrim.esm,TreasCorpseSinderion,Sinderion,,,,,000EEDF1,SkeletonRace,CrSkeletonVoice
+Skyrim.esm,POIBlackreachSinderionDwarvenSphere,Dwarven Sphere,,,,,000EED25,DwarvenSphereRace,CrDwarvenSphereVoice
+Skyrim.esm,dunReachwaterRockGauldurSkeleton,Gauldur,,,,,000EDB3B,RigidSkeletonRace,CrSkeletonVoice
+Skyrim.esm,dunReachwaterRockSigdisDuplicate,Sigdis Gauldurson,,,,,000ECF13,FoxRace,00000000
+Skyrim.esm,E3DemoEncTrollFrost,Frost Troll,,,,,000EBC2E,TrollFrostRace,CrTrollVoice
+Skyrim.esm,E3DemoEncDragonFrost,Dragon,,,,,000EAFB4,DragonRace,CrDragonVoice
+Skyrim.esm,GuardWhiterunImperialTemplate,Whiterun Guard,,,,,000EA0A2,FoxRace,00000000
+Skyrim.esm,WERJ05BloodHorkerMissile,Blood Horker,,,,,000DAE8C,FoxRace,00000000
+Skyrim.esm,WERJ05BloodHorker2H,Blood Horker,,,,,000DAE86,FoxRace,00000000
+Skyrim.esm,WIThugCommonerM,Hired Thug,,,,,000D783C,FoxRace,00000000
+Skyrim.esm,WIThugNordM,Hired Thug,,,,,000D783B,FoxRace,00000000
+Skyrim.esm,AudioTemplateWisp,AudioTemplateWisp,,,,,000D3ADA,WolfRace,CrWispVoice
+Skyrim.esm,MS09LvlMage,Northwatch Mage,,,,,000C4EB1,FoxRace,00000000
+Skyrim.esm,MS04EncDwarvenCenturionVision,Dwarven Centurion,,,,,000C3CB9,DwarvenCenturionRace,CrDwarvenCenturionVoice
+Skyrim.esm,MS04VisionDwarvenSphere,Dwarven Sphere,,,,,000C272D,DwarvenSphereRace,CrDwarvenSphereVoice
+Skyrim.esm,AudioTemplateHagraven,AudioTemplateHagraven,,,,,000C0D8A,DefaultRace,CrHagravenVoice
+Skyrim.esm,AudioTemplateSkeleton,AudioTemplateSkeleton,,,,,000BFB2A,SkeletonRace,CrSkeletonVoice
+Skyrim.esm,DA13LvlAfflictedMelee1HWERefugee,Afflicted Refugee,,,,,000BEDE5,DA13AfflictedRace,MaleEvenToned
+Skyrim.esm,DA13LvlAfflictedWizardWERemnants,Afflicted Remnants,,,,,000BEDE4,FoxRace,00000000
+Skyrim.esm,DA13LvlAfflictedMelee1HWERemnants,Afflicted Remnants,,,,,000BEDE3,FoxRace,00000000
+Skyrim.esm,WEBountyHunterWizard,Bounty Hunter,,,,,000BC0A1,FoxRace,00000000
+Skyrim.esm,WEBountyHunterMissile,Bounty Hunter,,,,,000BC0A0,FoxRace,00000000
+Skyrim.esm,WEBountyHunterBoss,Bounty Hunter,,,,,000BC09F,FoxRace,00000000
+Skyrim.esm,WEDL05Thug,Thug,,,,,000B91B0,FoxRace,00000000
+Skyrim.esm,WEDL03ImpBodyguard,Bodyguard,,,,,000B91A6,FoxRace,00000000
+Skyrim.esm,EncMagicAnomaly,Magic Anomaly,,,,,000B6F94,MagicAnomalyRace,CrIceWraithVoice
+Skyrim.esm,WEThalmorMage,Thalmor Justiciar,,,,,000B5E11,FoxRace,00000000
+Skyrim.esm,dunSouthfringeSpellsword,Spellsword,,,,,000B11EF,FoxRace,00000000
+Skyrim.esm,dunSouthfringePetFox,Pumpkin,,,,,000B11A7,FoxRace,CrFoxVoice
+Skyrim.esm,MS03ChaletGuardBow,Black-Briar Mercenary,,,,,000AD09C,FoxRace,00000000
+Skyrim.esm,EncChicken,Chicken,,,,,000A91A0,ChickenRace,CrChickenVoice
+Skyrim.esm,E3demoFox,Fox,,,,,0009A744,FoxRace,CrFoxVoice
+Skyrim.esm,e3DemoAlphaWolf,Alpha Wolf,,,,,0009931A,WolfRace,CrWolfVoice
+Skyrim.esm,GuardHeartwoodMillSons,Rift Guard,,,,,0009415F,FoxRace,00000000
+Skyrim.esm,dunTrevasWatchStalleosVanguardFemale,Stalleo's Bodyguard,,,,,00093A76,FoxRace,00000000
+Skyrim.esm,dunLabyrinthianSkeletonMage,Skeleton,,,,,0009362B,SkeletonRace,CrSkeletonVoice
+Skyrim.esm,dunLabyrinthianUndeadDragon,Skeletal Dragon,,,,,0009192C,UndeadDragonRace,CrDragonVoice
+Skyrim.esm,EncHorsePalomino,Horse,,,,,00068D6E,HorseRace,CrHorseVoice
+Skyrim.esm,EncHorseGrey,Horse,,,,,00068D6D,HorseRace,CrHorseVoice
+Skyrim.esm,EncHorseBlackAndWhite,Horse,,,,,00068D6B,HorseRace,CrHorseVoice
+Skyrim.esm,EncHorseBrown,Horse,,,,,00068D5B,HorseRace,CrHorseVoice
+Skyrim.esm,EncHorseBlack,Horse,,,,,00068D07,HorseRace,CrHorseVoice
+Skyrim.esm,EncHorseSaddledPalomino,Horse,,,,,00068D04,HorseRace,CrHorseVoice
+Skyrim.esm,EncHorseSaddledGrey,Horse,,,,,00068D03,HorseRace,CrHorseVoice
+Skyrim.esm,EncHorseSaddledBlackAndWhite,Horse,,,,,00068D02,HorseRace,CrHorseVoice
+Skyrim.esm,EncHorseSaddledBlack,Horse,,,,,00068CFA,HorseRace,CrHorseVoice
+Skyrim.esm,GuardDawnstarSonsNoShift,Dawnstar Guard,,,,,0008757D,FoxRace,00000000
+Skyrim.esm,GuardDawnstarSonsNight18x12,Dawnstar Guard,,,,,000874FE,FoxRace,00000000
+Skyrim.esm,GuardDawnstarSonsDay6x12,Dawnstar Guard,,,,,000874FD,FoxRace,00000000
+Skyrim.esm,GuardDawnstarSonsNight19x12,Dawnstar Guard,,,,,000874FC,FoxRace,00000000
+Skyrim.esm,GuardDawnstarSonsDay7x12,Dawnstar Guard,,,,,000874FB,FoxRace,00000000
+Skyrim.esm,GuardSolitudeImperialBase,Solitude Guard,,,,,000853C4,FoxRace,00000000
+Skyrim.esm,EncFoxArctic,Snow Fox,,,,,000829B6,FoxRace,CrFoxVoice
+Skyrim.esm,EncFox,Fox,,,,,000829B3,FoxRace,CrFoxVoice
+Skyrim.esm,dunPOISlaughterFisherman02,Skeggr,,,,,0007F699,RigidSkeletonRace,CrDraugrVoice
+Skyrim.esm,dunPOISlaughterFisherman01,Advard,,,,,0007F692,RigidSkeletonRace,CrDraugrVoice
+Skyrim.esm,DA16LvlVaerminaDevoteeDream,Vaermina Devotee,,,,,0007AD00,FoxRace,00000000
+Skyrim.esm,WerewolfPreloadActor,Werewolf,,,,,0007871B,WerewolfBeastRace,CrWerewolfVoice
+Skyrim.esm,dunSnowyPOIGhost,Ghost,,,,,000725F6,NordRace,CrAtronachFrostVoice
+Skyrim.esm,EncHare,Rabbit,,,,,0006DC9D,HareRace,CrHareVoice
+Skyrim.esm,CWMission08EncCowPainted,Cow,,,,,0006681E,CowRace,CrCowVoice
+Skyrim.esm,DA13EncAfflicted00Template,Afflicted,,,,,00064A42,DA13AfflictedRace,MaleEvenToned
+Skyrim.esm,LvlSilverhandMelee1HAggro1024,Silver Hand,,,,,0006466C,FoxRace,00000000
+Skyrim.esm,CWSiegeWhiterunImperialSoldier,Whiterun Guard,,,,,00063F35,FoxRace,00000000
+Skyrim.esm,dunMarkarthWizard_Spider,Aicantar's Spider,,,,,0005CF36,DwarvenSpiderRace,CrDwarvenSpiderVoice
+Skyrim.esm,dunDaintySloadLvlSailorExterior,Corsair,,,,,0005B615,FoxRace,00000000
+Skyrim.esm,DragonBridgeGoatLucky,Goat,,,,,0005487E,GoatRace,CrGoatVoice
+Skyrim.esm,AudioTemplateHorker,AudioTemplateHorker,,,,,0004737E,HorkerRace,CrHorkerVoice
+Skyrim.esm,AudioTemplateMudcrab,AudioTemplateMudcrab,,,,,0003E8A1,DefaultRace,CrMudcrabVoice
+Skyrim.esm,EncDragon03Frost,Frost Dragon,,,,,000351C3,DragonRace,CrDragonVoice
+Skyrim.esm,DA04DroktCorpse,Drokt,,,,,00026DF0,RigidSkeletonRace,CrSkeletonVoice
+Skyrim.esm,EncMudcrabGiant,Mudcrab,,,,,00021875,MudcrabRace,CrMudcrabVoice
+Skyrim.esm,dunMarkarthWizardSecurity_Missile_EvenTonedF,Wizards' Guard,,,,,000154CA,FoxRace,00000000
+Skyrim.esm,dunMarkarthWizardSecurity_Missile_EvenTonedM,Wizards' Guard,,,,,000154C9,FoxRace,00000000
+Skyrim.esm,dunMarkarthWizardSecurity_Melee_EvenTonedF,Wizards' Guard,,,,,000154C8,FoxRace,00000000
+Skyrim.esm,dunMarkarthWizardSecurity_Melee_EvenTonedM,Wizards' Guard,,,,,000154C7,FoxRace,00000000
+Skyrim.esm,dunHunterTroll,Guardian Troll Spirit,,,,,000E7EB2,TrollFrostRace,CrTrollVoice
+Skyrim.esm,dunHunterMammoth,Mammoth Guardian Spirit,,,,,000E7EAF,MammothRace,CrMammothVoice
+Skyrim.esm,dunHunterSabreCat,Sabre Cat Guardian Spirit,,,,,000E7EAD,SabreCatSnowyRace,CrSabreCatVoice
+Skyrim.esm,dunHunterBear,Ursine Guardian,,,,,000E7EA9,BearSnowRace,CrBearVoice
+Skyrim.esm,dunJaphetsLvlBanditWizard,Blood Horker,,,,,000E6D76,FoxRace,00000000
+Skyrim.esm,dunJaphetslvlBanditMissile,Blood Horker,,,,,000E6D75,FoxRace,00000000
+Skyrim.esm,dunJaphetsLvlBanditMeleeTank,Blood Horker,,,,,000E6D74,FoxRace,00000000
+Skyrim.esm,dunJaphetslvlBanditMelee2H,Blood Horker,,,,,000E6D73,FoxRace,00000000
+Skyrim.esm,dunJaphetslvlBanditMeleeAny,Blood Horker,,,,,000E6D71,FoxRace,00000000
+Skyrim.esm,dunHunterSkeeverGuardian,Skeever Guardian Spirit,,,,,000E662E,SkeeverRace,CrSkeeverVoice
+Skyrim.esm,dunHunterWolfGuardian,Wolf Guardian Spirit,,,,,000E662D,WolfRace,CrWolfVoice
+Skyrim.esm,dunHunterMudcrab,Mudcrab Guardian Spirit,,,,,000E662B,MudcrabRace,CrMudcrabVoice
+Skyrim.esm,dunJaphetsFollySkeleton,Japhet,,,,,000E63D6,DraugrRace,CrDraugrVoice
+Skyrim.esm,dunDaintySloadLvlSailor,Corsair,,,,,000E5F38,FoxRace,00000000
+Skyrim.esm,dunDaintySload_LvlSailorCaptain,First Mate,,,,,000E5F37,FoxRace,00000000
+Skyrim.esm,EncMudcrabLarge,Mudcrab,,,,,000E4011,MudcrabRace,CrMudcrabVoice
+Skyrim.esm,EncMudcrabMedium,Mudcrab,,,,,000E4010,MudcrabRace,CrMudcrabVoice
+Skyrim.esm,LvlBanditBossMelee2HNordM,Bandit Chief,,,,,000E1646,FoxRace,00000000
+Skyrim.esm,dunCragslaneLvlPitWolf,Pit Wolf,,,,,000E160D,FoxRace,00000000
+Skyrim.esm,EncBanditWolf,Pit Wolf,,,,,000DDCD0,WolfRace,CrWolfVoice
+Skyrim.esm,dunPOITundra_LvlThalmor01,Agent Lorcalin,,,,,000DD99E,FoxRace,00000000
+Skyrim.esm,dunPOIPoacherLvlBanditMeleeTankAggro1024,Poacher,,,,,000D96D3,FoxRace,00000000
+Skyrim.esm,dunPOIPoacherLvlBanditMissileAggro1024,Poacher,,,,,000D96D2,FoxRace,00000000
+Skyrim.esm,dunPOITundraMarshDog,Meeko,,,,,000D95E9,DogCompanionRace,CrDogVoice
+Skyrim.esm,dunCragslaneLvlDogfightCrowd,Gambler,,,,,000D81F3,FoxRace,00000000
+Skyrim.esm,dunMistwatchGuard02,Mistwatch Bandit,,,,,000D3BDF,FoxRace,00000000
+Skyrim.esm,dunFrostmereCryptPaleLady,The Pale Lady,,,,,000D37F4,WispRace,CrWispVoice
+Skyrim.esm,TestEncReinDeer,Deer,,,,,000D249A,DeerRace,CrDeerVoice
+Skyrim.esm,EncGoatSprigganCompanion,Goat,,,,,000D206E,GoatRace,CrGoatVoice
+Skyrim.esm,POILvlTrapperHostile01,Trapper,,,,,000D1686,FoxRace,00000000
+Skyrim.esm,POILvlTrapperHostile02,Trapper,,,,,000D1685,FoxRace,00000000
+Skyrim.esm,LvlTreasureHunter,Treasure Hunter,,,,,000D1240,FoxRace,00000000
+Skyrim.esm,EncDeer,Deer,,,,,000CF89D,DeerRace,CrDeerVoice
+Skyrim.esm,HowlSummonWolf,Pack Member,,,,,000CF79E,WolfRace,CrWolfVoice
+Skyrim.esm,dunPOIFallForestMineSkeleton,Bern,,,,,000CF3A4,RigidSkeletonRace,CrSkeletonVoice
+Skyrim.esm,SummonAtronachStormThrallPotent,Storm Thrall,,,,,000CDECE,AtronachStormRace,CrAtronachStormVoice
+Skyrim.esm,SummonAtronachFrostThrallPotent,Frost Thrall,,,,,000CDECD,AtronachFrostRace,CrAtronachFrostVoice
+Skyrim.esm,SummonAtronachFlameThrallPotent,Flame Thrall,,,,,000CDECC,AtronachFlameRace,CrAtronachFlameVoice
+Skyrim.esm,dunForelhostLvlGhostBase,Dragon Cultist,,,,,000CD63E,NordRace,CrDraugrVoice
+Skyrim.esm,TG04EECGuard,East Empire Warden,,,,,000CA6D1,FoxRace,00000000
+Skyrim.esm,C00GiantForWhiterunBattle,Giant,,,,,000C97D1,C00GiantOutsideWhiterunRace,CrGiantVoice
+Skyrim.esm,LvlSilverhandMissile_HoldPos256,Silver Hand,,,,,000C7410,FoxRace,00000000
+Skyrim.esm,EncCowPainted,Cow,,,,,000C39F1,CowRace,CrCowVoice
+Skyrim.esm,dunMIstwatchLvlBanditWizard,Mistwatch Bandit,,,,,000C0126,FoxRace,00000000
+Skyrim.esm,dunMistwatchLvlBanditMeleeTank,Mistwatch Bandit,,,,,000C0125,FoxRace,00000000
+Skyrim.esm,dunMistwatchLvlBanditMeleeBerserker,Mistwatch Bandit,,,,,000C0124,FoxRace,00000000
+Skyrim.esm,dunMistwatchLvlBanditMissile,Mistwatch Bandit,,,,,000C0116,FoxRace,00000000
+Skyrim.esm,dunMistwatchLvlBanditMeleeAnyAggro1024,Mistwatch Bandit,,,,,000C0115,FoxRace,00000000
+Skyrim.esm,dunMistwatchLvlBanditMissileAggro1024,Mistwatch Bandit,,,,,000C0114,FoxRace,00000000
+Skyrim.esm,dunMistwatchGuard01,Mistwatch Bandit,,,,,000C0113,FoxRace,00000000
+Skyrim.esm,LvlBanditBossEvenTonedMAggro1024,Bandit Chief,,,,,000C0037,FoxRace,00000000
+Skyrim.esm,MQ104Messenger,Whiterun Guard,,,,,000BD05C,FoxRace,00000000
+Skyrim.esm,TreasCorpseSkeletonRigid,Skeleton,,,,,000B9FD8,RigidSkeletonRace,CrSkeletonVoice
+Skyrim.esm,DunAnsilvundDraugrWarlordFemale,Fjori,,,,,000A222B,FoxRace,00000000
+Skyrim.esm,DBLisDead,Lis,,,,,000A19FF,FrostbiteSpiderRace,CrFrostbiteSpiderVoice
+Skyrim.esm,DBLis,Lis,,,,,000A19FE,FrostbiteSpiderRace,CrFrostbiteSpiderVoice
+Skyrim.esm,EncWerewolf06Boss,Werewolf Vargr,,,,,000A1976,WerewolfBeastRace,CrWerewolfVoice
+Skyrim.esm,EncWerewolf05Boss,Werewolf Beastmaster,,,,,000A1975,WerewolfBeastRace,CrWerewolfVoice
+Skyrim.esm,EncWerewolf04Boss,Werewolf Skinwalker,,,,,000A1974,WerewolfBeastRace,CrWerewolfVoice
+Skyrim.esm,EncWerewolf03Boss,Werewolf Brute,,,,,000A1973,WerewolfBeastRace,CrWerewolfVoice
+Skyrim.esm,EncWerewolf02Boss,Werewolf Savage,,,,,000A1972,WerewolfBeastRace,CrWerewolfVoice
+Skyrim.esm,EncWerewolf06,Werewolf Vargr,,,,,000A092F,WerewolfBeastRace,CrWerewolfVoice
+Skyrim.esm,EncWerewolf05,Werewolf Beastmaster,,,,,000A092E,WerewolfBeastRace,CrWerewolfVoice
+Skyrim.esm,EncWerewolf04,Werewolf Skinwalker,,,,,000A092D,WerewolfBeastRace,CrWerewolfVoice
+Skyrim.esm,EncWerewolf03,Werewolf Brute,,,,,000A092C,WerewolfBeastRace,CrWerewolfVoice
+Skyrim.esm,EncWerewolf02,Werewolf Savage,,,,,000A092B,WerewolfBeastRace,CrWerewolfVoice
+Skyrim.esm,LvlVampireThrallMissileHold,Vampire's Thrall,,,,,0008E2F7,FoxRace,00000000
+Skyrim.esm,dunHarmugstahlAdventurer,Adventurer,,,,,00055BA7,FoxRace,00000000
+Skyrim.esm,AudioTemplateMammoth,AudioTemplateMammoth,,,,,0001C060,MammothRace,CrMammothVoice
+Skyrim.esm,AudioTemplateGoat,AudioTemplateGoat,,,,,0005E3D2,GoatDomesticsRace,CrGoatVoice
+Skyrim.esm,EncSkeleton01Melee1Hshield,Skeleton,,,,,0002D1FD,SkeletonRace,CrSkeletonVoice
+Skyrim.esm,EncSkeleton01Missile,Skeleton,,,,,0002D1FC,SkeletonRace,CrSkeletonVoice
+Skyrim.esm,EncSkeleton01Melee2H,Skeleton,,,,,0002D1E0,SkeletonRace,CrSkeletonVoice
+Skyrim.esm,EncSkeleton01Melee1H,Skeleton,,,,,0002D1DE,SkeletonRace,CrSkeletonVoice
+Skyrim.esm,MGRDremoraSummon,Unbound Dremora,,,,,00099F2F,FoxRace,00000000
+Skyrim.esm,MS03Horse,Frost,,,,,00097E1E,HorseRace,CrHorseVoice
+Skyrim.esm,LvlFisherman,Fisherman,,,,,00097976,FoxRace,00000000
+Skyrim.esm,HorseForCarrriageTemplate,Horse,,,,,00084785,CartHorseRace,CrHorseVoice
+Skyrim.esm,EncWolfDead,Wolf,,,,,000753CE,WolfRace,CrWolfVoice
+Skyrim.esm,dunYngvildLvlGhostMeleeCommoner,Yngvild Ghost,,,,,000743AE,FoxRace,00000000
+Skyrim.esm,dunYngvildLvlGhostMeleeEvenToned,Yngvild Ghost,,,,,00074361,FoxRace,00000000
+Skyrim.esm,dunYngvildLvlGhostMeleeNord,Yngvild Ghost,,,,,00074360,FoxRace,00000000
+Skyrim.esm,HorseForCarriageNew,Horse,,,,,00072A08,CartHorseRace,CrHorseVoice
+Skyrim.esm,WE25Fugitive,Fugitive,,,,,00062158,FoxRace,00000000
+Skyrim.esm,MS03ChaletGuard,Black-Briar Mercenary,,,,,00046E84,FoxRace,00000000
+Skyrim.esm,dunMorvunskarNaris,Naris the Wicked,,,,,000427A6,FoxRace,00000000
+Skyrim.esm,AudioTemplateSpiderFrostbiteGiant,AudioTemplateSpiderFrostbiteGiant,,,,,000BF55C,DefaultRace,CrFrostbiteSpiderGiantVoice
+Skyrim.esm,MQ104SoldierSurvivor,Whiterun Guard,,,,,000B799D,FoxRace,00000000
+Skyrim.esm,AudioTemplateAtronachFlame,AudioTemplateAtronachFlame,,,,,000B5D82,DefaultRace,CrAtronachFrostVoice
+Skyrim.esm,GuardSolitudeImperialBluePalaceMaleNordCommander,Solitude Guard,,,,,000B3E4F,FoxRace,00000000
+Skyrim.esm,dunBlackreachLVLFalmerServant,Falmer Servant,,,,,000B2D35,FoxRace,00000000
+Skyrim.esm,DBEncTroll,Udefrykte,,,,,000AFBA2,TrollFrostRace,CrTrollVoice
+Skyrim.esm,GuardMarkarthImperialExterior,Markarth City Guard,,,,,000AC9CA,FoxRace,00000000
+Skyrim.esm,AudioTemplateAtronachStorm,AudioTemplateAtronachStorm,,,,,000ABF38,DefaultRace,CrAtronachFrostVoice
+Skyrim.esm,dunFolgunthurThralls_LvlDraugrAmbushMissile,Draugr Thrall,,,,,000ABAA1,FoxRace,00000000
+Skyrim.esm,dunFolgunthurThralls_LvlDraugrAmbushMelee1HMelee,Draugr Thrall,,,,,000ABAA0,FoxRace,00000000
+Skyrim.esm,dunFolgunthur_MikrulGauldurson,Mikrul Gauldurson,,,,,000AB6FF,FoxRace,00000000
+Skyrim.esm,DunGallowsRock_LvlSilverHandMissileHold,Silver Hand,,,,,000AA08A,FoxRace,00000000
+Skyrim.esm,LvlSilverhandBoss,Silver Hand,,,,,000A9548,FoxRace,00000000
+Skyrim.esm,AudioTemplateWolf,AudioTemplateWolf,,,,,000A85C7,WolfRace,00000000
+Skyrim.esm,dunGeirmundSigdisDuplicate,Sigdis Gauldurson,,,,,000A6848,FoxRace,00000000
+Skyrim.esm,dunGeirmundSigdis,Sigdis Gauldurson,,,,,000A6842,FoxRace,00000000
+Skyrim.esm,EncChaurus,Chaurus,,,,,000A5600,ChaurusRace,CrChaurusVoice
+Skyrim.esm,dunRatwayBanditMissile,Vagrant,,,,,000A3F8E,FoxRace,00000000
+Skyrim.esm,C04GlenmorilWitch,Glenmoril Witch,,,,,000A350A,HagravenRace,CrHagravenVoice
+Skyrim.esm,WETreasureHunterActor,Treasure Hunter,,,,,000A17AF,FoxRace,00000000
+Skyrim.esm,MS09LvllThalmorBoss,Northwatch Interrogator,,,,,0009F360,FoxRace,00000000
+Skyrim.esm,MS09LvlMissile,Northwatch Archer,,,,,0009F35F,FoxRace,00000000
+Skyrim.esm,GuardLeftHandMineImperial,Reach Hold Guard,,,,,0009E481,FoxRace,00000000
+Skyrim.esm,GuardSalviusFarmImperial,Markarth City Guard,,,,,0009E47F,FoxRace,00000000
+Skyrim.esm,DA16LvlBanditMeleeOrcMDream,Orcish Invader,,,,,0009E15C,FoxRace,00000000
+Skyrim.esm,DA16LvlBanditMeleeOrcMAmbush,Orcish Invader,,,,,0009DDCE,FoxRace,00000000
+Skyrim.esm,DA16LvlVaerminaDevotee,Vaermina Devotee,,,,,0009DDCD,FoxRace,00000000
+Skyrim.esm,dunSnaplegSpriggan,Spriggan,,,,,0009DA9B,SprigganRace,CrSprigganVoice
+Skyrim.esm,SummonFlamingThrall,Flaming Thrall,,,,,0009CE28,WolfRace,CrWolfVoice
+Skyrim.esm,Shadowmere,Shadowmere,,,,,0009CCD7,HorseRace,CrHorseVoice
+Skyrim.esm,dunKilkreathWarlock,Malkoran,,,,,0009CB66,FoxRace,00000000
+Skyrim.esm,dunBluePalaceAtronachFlame,Flame Thrall,,,,,0009B2AE,AtronachFlameRace,CrAtronachFlameVoice
+Skyrim.esm,dunBluePalacePelagiusAtronachFlame,Pelagius' Flame Thrall,,,,,0009B2AD,AtronachFlameRace,CrAtronachFlameVoice
+Skyrim.esm,dunBluePalacePelagiusAtronachFrost,Pelagius' Frost Thrall,,,,,0009B2AC,AtronachFrostRace,CrAtronachFrostVoice
+Skyrim.esm,dunBluePalaceAtronachFrost,Frost Thrall,,,,,0009B2AB,AtronachFrostRace,CrAtronachFrostVoice
+Skyrim.esm,dunBluePalaceAtronachStorm,Storm Thrall,,,,,0009B2AA,AtronachStormRace,CrAtronachStormVoice
+Skyrim.esm,dunBluePalacePelagiusAtronachStorm,Pelagius's Storm Thrall,,,,,0009B2A9,AtronachStormRace,CrAtronachStormVoice
+Skyrim.esm,EncSprigganSwarm,Spriggan Swarm,,,,,0009AA3B,SprigganSwarmRace,00000000
+Skyrim.esm,TrainedDog,Vigilance,,,,,0009A7AA,DogCompanionRace,CrDogVoice
+Skyrim.esm,WEOrcHunter,Orc Hunter,,,,,0009A544,FoxRace,00000000
+Skyrim.esm,dunSkuldafnDragonDraugr,Dragon,,,,,00096E48,DragonRace,CrDragonVoice
+Skyrim.esm,LvlArenaPrisoner,Fellow Prisoner,,,,,000967DE,FoxRace,00000000
+Skyrim.esm,DA05_LvlHuntersOfHircine,Hunter of Hircine,,,,,000955B7,FoxRace,00000000
+Skyrim.esm,dunMistwatchFjola,Bandit Leader,,,,,00090739,FoxRace,00000000
+Skyrim.esm,AlduinBase,Alduin,,,,,0008E4F1,AlduinRace,CrUniqueAlduin
+Skyrim.esm,AudioTemplateDwarvenCenturion,AudioTemplateDwarvenCenturion,,,,,0008CF6D,DefaultRace,CrDwarvenCenturionVoice
+Skyrim.esm,GuardMarkarthImperialKeep,Markarth City Guard,,,,,0008B319,FoxRace,00000000
+Skyrim.esm,AudioTemplateBear,AudioTemplateBear,,,,,0008A3C2,DefaultRace,CrBearVoice
+Skyrim.esm,SummonAtronachStormPotent,Potent Storm Atronach,,,,,0004E944,AtronachStormRace,CrAtronachStormVoice
+Skyrim.esm,SummonAtronachFrostPotent,Potent Frost Atronach,,,,,0004E943,AtronachFrostRace,CrAtronachFrostVoice
+Skyrim.esm,SummonAtronachFlamePotent,Potent Flame Atronach,,,,,0004E940,AtronachFlameRace,CrAtronachFlameVoice
+Skyrim.esm,dunHonningbrewMeaderyencSkeever,Venomfang Skeever,,,,,000490F2,SkeeverWhiteRace,CrSkeeverVoice
+Skyrim.esm,TiberDog,Tiber,,,,,00023EF1,DogRace,CrDogVoice
+Skyrim.esm,YsgramorDog,Ysgramor,,,,,00023EED,DogRace,CrDogVoice
+Skyrim.esm,SummonFireStorm,Fire Storm,,,,,000877EB,WolfRace,CrWolfVoice
+Skyrim.esm,dunMarkarthWizard_LvlGuardImperial,Markarth City Guard,,,,,0008713A,FoxRace,00000000
+Skyrim.esm,AudioTemplateDwarvenSpider,AudioTemplateDwarvenSpider,,,,,0007EDC9,DefaultRace,CrDwarvenSpiderVoice
+Skyrim.esm,BlackreachDragon,Vulthuryol,,,,,0007EAC7,DragonRace,CrDragonVoice
+Skyrim.esm,SummonAtronachStormThrall,Storm Thrall,,,,,0007E87F,AtronachStormRace,CrAtronachStormVoice
+Skyrim.esm,SummonAtronachFrostThrall,Frost Thrall,,,,,0007E87E,AtronachFrostRace,CrAtronachFrostVoice
+Skyrim.esm,SummonAtronachFlameThrall,Flame Thrall,,,,,0007E87D,AtronachFlameRace,CrAtronachFlameVoice
+Skyrim.esm,MG05Creature,Magic Anomaly,,,,,00079915,MagicAnomalyRace,CrIceWraithVoice
+Skyrim.esm,InvisibleNPC,Ghost Axe,,,,,00071E6B,InvisibleRace,CrAtronachStormVoice
+Skyrim.esm,EncC06WolfSpirit,Kodlak's Wolf Spirit,,,,,00058303,C06WolfSpiritRace,CrWolfVoice
+Skyrim.esm,ArnbjornWerewolf,Arnbjorn,,,,,00032896,WerewolfBeastRace,CrWerewolfVoice
+Skyrim.esm,TreasCorpseWerewolf,Werewolf,,,,,0001B150,WerewolfBeastRace,CrWerewolfVoice
+Skyrim.esm,MiddenVelehk,Velehk Sain,,,,,00075C7F,DremoraRace,CrDremoraVoice
+Skyrim.esm,LvlEscapedPrisoner,Escaped Prisoner,,,,,00071733,FoxRace,00000000
+Skyrim.esm,WIChangeLocation03Wizard,Challenger,,,,,0006E02C,FoxRace,00000000
+Skyrim.esm,AudioTemplateFalmer,AudioTemplateFalmer,,,,,0006759A,DefaultRace,CrFalmerVoice
+Skyrim.esm,EncSummonFamiliar,Familiar,,,,,000640B5,WolfRace,CrWolfVoice
+Skyrim.esm,KarthwastenSilverBloodGuard,Silver-Blood Mercenary,,,,,000622E1,FoxRace,00000000
+Skyrim.esm,DA08KarindaHorse,Karinda,,,,,0005F865,HorseRace,CrHorseVoice
+Skyrim.esm,AudioTemplateChaurus,AudioTemplateChaurus,,,,,0005C305,DefaultRace,CrChaurusVoice
+Skyrim.esm,GuardMarkarthCidhnaMine,Silver-Blood Guard,,,,,0003680A,FoxRace,00000000
+Skyrim.esm,GuardKolskeggrImperial,Reach Hold Guard,,,,,0001FD69,FoxRace,00000000
+Skyrim.esm,GuardSoljundsImperial,Reach Hold Guard,,,,,00061367,FoxRace,00000000
+Skyrim.esm,AudioTemplateAtronachFrost,AudioTemplateAtronachFrost,,,,,0005ED6F,DefaultRace,CrAtronachFrostVoice
+Skyrim.esm,dunRatwayBanditMelee,Lowlife,,,,,0005CBE9,FoxRace,00000000
+Skyrim.esm,LvlEastEmpireMercenary,East Empire Mercenary,,,,,00056AFD,FoxRace,00000000
+Skyrim.esm,CWSiegeImperialSoldierGeneral,Imperial General,,,,,000559E0,FoxRace,00000000
+Skyrim.esm,CWSiegeSonsSoldierGeneral,Stormcloak General,,,,,000559DF,FoxRace,00000000
+Skyrim.esm,dunbwpSkeever,Skeever,,,,,000481A0,SkeeverRace,CrSkeeverVoice
+Skyrim.esm,MQ101Alduin,Alduin,,,,,00032B94,AlduinRace,CrUniqueAlduin
+Skyrim.esm,DunRannveigGhostLvlBandit01Melee2H,Subjugated Ghost,,,,,000515F6,FoxRace,00000000
+Skyrim.esm,DunRannveigGhostLvlBanditMissile,Ghost Adventurer,,,,,000515F5,FoxRace,00000000
+Skyrim.esm,dunValthumeHevnoraak,Hevnoraak,,,,,0004D6E7,DragonPriestRace,CrDragonPriestVoice
+Skyrim.esm,DB10_LvlPenitusOculatus_NazirFighter,Arcturus,,,,,0004D6CA,FoxRace,00000000
+Skyrim.esm,MG03Caller,The Caller,,,,,0004D246,FoxRace,00000000
+Skyrim.esm,dunTrevasWatchStalleosVanguardMale,Stalleo's Bodyguard,,,,,0004B4B1,FoxRace,00000000
+Skyrim.esm,stalleo,Stalleo,,,,,0004B4AF,FoxRace,00000000
+Skyrim.esm,EncDraugr05TemplateBossEbony,Draugr Death Overlord,,,,,0004247F,DraugrRace,CrDraugrVoice
+Skyrim.esm,EncDraugr05TemplateBoss,Draugr Death Overlord,,,,,0004247E,DraugrRace,CrDraugrVoice
+Skyrim.esm,EncDraugr04TemplateBoss,Draugr Scourge Lord,,,,,0004247D,DraugrRace,CrDraugrVoice
+Skyrim.esm,EncDraugr03TemplateBoss,Draugr Wight Lord,,,,,0004247C,DraugrRace,CrDraugrVoice
+Skyrim.esm,EncDraugr02TemplateBoss,Draugr Overlord,,,,,0004247B,DraugrRace,CrDraugrVoice
+Skyrim.esm,LvlVampireThrallConjurer,Vampire's Thrall,,,,,00042267,FoxRace,00000000
+Skyrim.esm,EncFrostbiteSpiderSnowLarge,Frostbite Spider,,,,,0004203F,FrostbiteSpiderRaceLarge,CrFrostbiteSpiderGiantVoice
+Skyrim.esm,EncFrostbiteSpiderLarge,Frostbite Spider,,,,,00041FB4,FrostbiteSpiderRaceLarge,CrFrostbiteSpiderVoice
+Skyrim.esm,LvlVampireThrallWizardNordM,Vampire's Thrall,,,,,0002EEEE,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallWizardNordF,Vampire's Thrall,,,,,0002EEED,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallWizardGuard,Vampire's Thrall,,,,,0002EEEC,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallWizardEvenTonedM,Vampire's Thrall,,,,,0002EEEB,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallWizardEvenTonedF,Vampire's Thrall,,,,,0002EEEA,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallWizardCommonerM,Vampire's Thrall,,,,,0002EEE9,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallWizardCommonerF,Vampire's Thrall,,,,,0002EEE8,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallWizard,Vampire's Thrall,,,,,0002EEE7,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMissileNordM,Vampire's Thrall,,,,,0002EEE6,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMissileNordF,Vampire's Thrall,,,,,0002EEE5,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMissileGuard,Vampire's Thrall,,,,,0002EEE1,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMissileEvenTonedM,Vampire's Thrall,,,,,0002EEE0,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMissileEvenTonedF,Vampire's Thrall,,,,,0002EEDF,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMissileCommonerM,Vampire's Thrall,,,,,0002EEDE,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMissileCommonerF,Vampire's Thrall,,,,,0002EEDD,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMissile,Vampire's Thrall,,,,,0002EEDC,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMeleeTankGuard,Vampire's Thrall,,,,,0002EED8,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMeleeTank,Vampire's Thrall,,,,,0002EED7,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMeleeNordM,Vampire's Thrall,,,,,0002EED6,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMeleeNordF,Vampire's Thrall,,,,,0002EED5,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMeleeEvenTonedM,Vampire's Thrall,,,,,0002EED3,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMeleeEvenTonedF,Vampire's Thrall,,,,,0002EED2,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMeleeCommonerM,Vampire's Thrall,,,,,0002EED1,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMeleeCommonerF,Vampire's Thrall,,,,,0002EED0,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMeleeBerserker,Vampire's Thrall,,,,,0002EE9E,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMeleeAnySitLinkedRef,Vampire's Thrall,,,,,0002EE9D,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMeleeAnyGuard,Vampire's Thrall,,,,,0002ED86,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMeleeAny,Vampire's Thrall,,,,,0002ED6E,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMelee2HGuard,Vampire's Thrall,,,,,0002ED6D,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMelee2H,Vampire's Thrall,,,,,0002ED6B,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMelee1HGuard,Vampire's Thrall,,,,,0002EC1B,FoxRace,00000000
+Skyrim.esm,LvlVampireThrallMelee1H,Vampire's Thrall,,,,,0002EB0B,FoxRace,00000000
+Skyrim.esm,MS09LvlMelee1H,Northwatch Guard,,,,,00027F78,FoxRace,00000000
+Skyrim.esm,dunNilheimLvlBanditGuard,Guard,,,,,0001BB21,FoxRace,00000000
+Skyrim.esm,Telrav,Telrav,,,,,0001BA08,FoxRace,00000000
+Skyrim.esm,LvlBanditBossOrcM,Bandit Chief,,,,,0001B0EB,FoxRace,00000000
+Skyrim.esm,LvlBanditBossNordM,Bandit Chief,,,,,0001B0E1,FoxRace,00000000
+Skyrim.esm,LvlBanditBossNordF,Bandit Chief,,,,,0001B0DE,FoxRace,00000000
+Skyrim.esm,LvlBanditBossEvenTonedM,Bandit Chief,,,,,0001B0DD,FoxRace,00000000
+Skyrim.esm,LvlBanditBossEvenTonedF,Bandit Chief,,,,,0001B0DC,FoxRace,00000000
+Skyrim.esm,LvlBanditBossCommonerM,Bandit Chief,,,,,0001B0DB,FoxRace,00000000
+Skyrim.esm,LvlBanditBossCommonerF,Bandit Chief,,,,,0001B0D8,FoxRace,00000000
+Skyrim.esm,dunForsakenCaveCuralmil,Curalmil,,,,,00048B55,FoxRace,00000000
+Skyrim.esm,GuardWindhelmSons,Windhelm Guard,,,,,00045C31,FoxRace,00000000
+Skyrim.esm,Odahviing,Odahviing,,,,,00045920,DragonRace,CrUniqueOdahviing
+Skyrim.esm,GuardRiftenSonsKeepPrison01,Riften Guard Jailor,,,,,000458A7,FoxRace,00000000
+Skyrim.esm,GuardRiftenImperialKeepPrison01,Imperial Guard Jailor,,,,,0004587C,FoxRace,00000000
+Skyrim.esm,GuardRiftenSonsBase,Riften Guard,,,,,00045854,FoxRace,00000000
+Skyrim.esm,GuardRiftenImperialBase,Imperial Guard,,,,,00045853,FoxRace,00000000
+Skyrim.esm,EncDraugr05TemplateEbony,Draugr Deathlord,,,,,00044C5B,DraugrRace,CrDraugrVoice
+Skyrim.esm,LvlSilverHandMeleeAny,Silver Hand,,,,,0004499F,FoxRace,00000000
+Skyrim.esm,Anska,Anska,,,,,000443F3,FoxRace,00000000
+Skyrim.esm,GuardLoreiusFarmSons,Pale Hold Guard,,,,,00043D22,FoxRace,00000000
+Skyrim.esm,GuardLoreiusFarmImperial,Roadside Guard,,,,,00043D21,FoxRace,00000000
+Skyrim.esm,Trius,Trius,,,,,00043BAD,FoxRace,00000000
+Skyrim.esm,DA13encAfflicted,Afflicted Devotee,,,,,00043AB8,DA13AfflictedRace,MaleCoward
+Skyrim.esm,EncGoatDomestic,Goat,,,,,0004359C,GoatRace,CrGoatVoice
+Skyrim.esm,dunVolskyggeDragonPriest01,Volsung,,,,,00041930,DragonPriestRace,CrDragonPriestVoice
+Skyrim.esm,LvlBanditBoss,Bandit Chief,,,,,0003DF17,FoxRace,00000000
+Skyrim.esm,DunAnsilvundDraugrWarlord,Holgeir,,,,,0003D722,FoxRace,00000000
+Skyrim.esm,Paarthurnax,Paarthurnax,,,,,0003C57C,DragonRace,CrUniquePaarthurnax
+Skyrim.esm,AudioTemplateSpiderFrostbite,AudioTemplateSpiderFrostbite,,,,,00038A33,DefaultRace,CrFrostbiteSpiderVoice
+Skyrim.esm,GuardDawnstarSonsNight20x12,Dawnstar Guard,,,,,0002D795,FoxRace,00000000
+Skyrim.esm,GuardDawnstarSonsDay8x12,Dawnstar Guard,,,,,0002D794,FoxRace,00000000
+Skyrim.esm,dunYngvildWarlock,Arondil,,,,,00037D80,FoxRace,00000000
+Skyrim.esm,dunRagnOtar,Otar the Mad,,,,,0003763A,DragonPriestRace,CrDragonPriestVoice
+Skyrim.esm,dunRagSaerek,Guardian Saerek,,,,,0003725E,FoxRace,00000000
+Skyrim.esm,dunRagnTorsten,Guardian Torsten,,,,,00037231,FoxRace,00000000
+Skyrim.esm,EncFalmer03Template,Falmer Gloomlurker,,,,,00029980,FalmerRace,CrFalmerVoice
+Skyrim.esm,CWCourierSons,Stormcloak Courier,,,,,0003BCC7,FoxRace,00000000
+Skyrim.esm,CWCourierImperial,Imperial Courier,,,,,0003BCC6,FoxRace,00000000
+Skyrim.esm,EncFalmer05Template,Falmer Shadowmaster,,,,,0003B54F,FalmerRace,CrFalmerVoice
+Skyrim.esm,EncFalmer04Template,Falmer Nightprowler,,,,,0003B54E,FalmerRace,CrFalmerVoice
+Skyrim.esm,EncFalmer02Template,Falmer Skulker,,,,,0003B54D,FalmerRace,CrFalmerVoice
+Skyrim.esm,EncFalmer01Template,Falmer,,,,,0003B54C,FalmerRace,CrFalmerVoice
+Skyrim.esm,EncDraugr05Template,Draugr Deathlord,,,,,0003B54B,DraugrRace,CrDraugrVoice
+Skyrim.esm,EncDraugr04Template,Draugr Scourge,,,,,0003B54A,DraugrRace,CrDraugrVoice
+Skyrim.esm,EncDraugr03Template,Draugr Wight,,,,,0003B549,DraugrRace,CrDraugrVoice
+Skyrim.esm,EncDraugr02Template,Restless Draugr,,,,,0003B548,DraugrRace,CrDraugrVoice
+Skyrim.esm,EncDraugr01Template,Draugr,,,,,0003B547,DraugrRace,CrDraugrVoice
+Skyrim.esm,MS13FrostbiteSpider,Wounded Frostbite Spider,,,,,0003A1E0,FrostbiteSpiderRaceGiant,CrFrostbiteSpiderGiantVoice
+Skyrim.esm,GuardRoriksteadImperial,Whiterun Guard,,,,,00039FD7,FoxRace,00000000
+Skyrim.esm,dunHarmugstahlWarlock,Kornalus,,,,,00039BB7,FoxRace,00000000
+Skyrim.esm,dunBlindcliffHagraven,Melka,,,,,00039B3E,HagravenRace,CrHagravenVoice
+Skyrim.esm,GuardMarkarthImperialNightShift01,Markarth City Guard,,,,,00036F05,FoxRace,00000000
+Skyrim.esm,WIThug,Hired Thug,,,,,00035B5E,FoxRace,00000000
+Skyrim.esm,BleakFallsDragon,Dragon,,,,,000354CA,DragonRace,CrDragonVoice
+Skyrim.esm,DunForelhostDragonPriestRahgot,Rahgot,,,,,00035351,DragonPriestRace,CrDragonPriestVoice
+Skyrim.esm,DunRannveigGhostLvlBandit01Melee1H,Subjugated Ghost,,,,,0003481A,FoxRace,00000000
+Skyrim.esm,MQ106Dragon,Sahloknir,,,,,00032D9B,FoxRace,00000000
+Skyrim.esm,Ianusu,Vokun,,,,,000327C2,DragonPriestRace,CrDragonPriestVoice
+Skyrim.esm,GuardSarethiFarmSons,Rift Guard,,,,,000303ED,FoxRace,00000000
+Skyrim.esm,GuardMerryfairFarmSons,Rift Guard,,,,,00030275,FoxRace,00000000
+Skyrim.esm,GuardSnowShodSons,Riften Guard,,,,,000300A4,FoxRace,00000000
+Skyrim.esm,Torom,Torom,,,,,0002F442,DogRace,CrDogVoice
+Skyrim.esm,AudioTemplateDragon,AudioTemplateDragon,,,,,0002F2F0,DragonRace,CrDragonVoice
+Skyrim.esm,EncGoatWild,Goat,,,,,0002EBE2,GoatRace,CrGoatVoice
+Skyrim.esm,GuardHjaalmarchSons,Stormcloak Guard,,,,,0002C81C,FoxRace,00000000
+Skyrim.esm,GuardHjaalmarchImperial,Hjaalmarch Guard,,,,,0002C81B,FoxRace,00000000
+Skyrim.esm,GuardShorsStoneSonsBase,Shor's Stone Guard,,,,,0002A3D8,FoxRace,00000000
+Skyrim.esm,GuardShorsStoneImperialBase,Imperial Guard,,,,,0002A3D7,FoxRace,00000000
+Skyrim.esm,GuardWinterholdSons,Winterhold Guard,,,,,00024B63,FoxRace,00000000
+Skyrim.esm,GuardKarthwastenImperial01,Reach Hold Guard,,,,,0002429A,FoxRace,00000000
+Skyrim.esm,GuardIvarsteadSonsBase,Ivarstead Guard,,,,,00021240,FoxRace,00000000
+Skyrim.esm,GuardIvarsteadImperialBase,Imperial Guard,,,,,0002123F,FoxRace,00000000
+Skyrim.esm,GuardMarkarthImperialDayShift01,Markarth City Guard,,,,,000210CE,FoxRace,00000000
+Skyrim.esm,SummonAtronachStorm,Storm Atronach,,,,,000204C2,AtronachStormRace,CrAtronachStormVoice
+Skyrim.esm,SummonAtronachFrost,Frost Atronach,,,,,000204C1,AtronachFrostRace,CrAtronachFrostVoice
+Skyrim.esm,SummonAtronachFlame,Flame Atronach,,,,,000204C0,AtronachFlameRace,CrAtronachFlameVoice
+Skyrim.esm,DA14Giant,Grok,,,,,0001F3BB,GiantRace,CrGiantVoice
+Skyrim.esm,Stump,Stump,,,,,0001E62A,DogRace,CrDogVoice
+Skyrim.esm,DA14Hagraven,Moira,,,,,0001CB33,HagravenRace,CrHagravenVoice
+Skyrim.esm,DA14Goat,Gleda the Goat,,,,,0001CB2C,GoatRace,CrGoatVoice
+Skyrim.esm,MQ104Dragon,Mirmulnir,,,,,0001CA05,FoxRace,00000000
+Skyrim.esm,EncDragon01Fire,Dragon,,,,,0001CA03,DragonRace,CrDragonVoice
+Skyrim.esm,JyrikGauldurson,Jyrik Gauldurson,,,,,0001BB28,FoxRace,00000000
+Skyrim.esm,AudioTemplateSkeever,AudioTemplateSkeever,,,,,00017F3A,DefaultRace,CrSkeeverVoice
+Skyrim.esm,AudioTemplateSabreCat,AudioTemplateSabreCat,,,,,00017F39,DefaultRace,CrSabreCatVoice
+Skyrim.esm,EncWisp,Wisp,,,,,0002C3C7,WitchlightRace,00000000
+Skyrim.esm,DA05Lucerne,Lucerne,,,,,0002ABBE,HagravenRace,FemaleOldGrumpy
+Skyrim.esm,LvlSilverhandMelee2H,Silver Hand,,,,,0002AB89,FoxRace,00000000
+Skyrim.esm,LvlSilverhandMissile,Silver Hand,,,,,0002AB88,FoxRace,00000000
+Skyrim.esm,LvlSilverhandMelee1H,Silver Hand,,,,,0002AB87,FoxRace,00000000
+Skyrim.esm,DA01MalynVarenCorpse,Malyn Varen,,,,,00028AD2,RigidSkeletonRace,CrSkeletonVoice
+Skyrim.esm,MS06Potema,Queen Potema,,,,,00026C52,WispRace,FemaleCommander
+Skyrim.esm,EncDremoraWarlock01,Dremora Churl,,,,,00025D1D,DremoraRace,CrDremoraVoice
+Skyrim.esm,Drascua,Drascua,,,,,000240D7,HagravenRace,CrHagravenVoice
+Skyrim.esm,EncWolfIce,Ice Wolf,,,,,00023ABF,WolfRace,CrWolfVoice
+Skyrim.esm,EncWolf,Wolf,,,,,00023ABE,WolfRace,CrWolfVoice
+Skyrim.esm,EncWispMother,Wispmother,,,,,00023ABD,WispRace,CrWispVoice
+Skyrim.esm,EncWerewolf01,Werewolf,,,,,00023ABC,WerewolfBeastRace,CrWerewolfVoice
+Skyrim.esm,EncTrollFrost,Frost Troll,,,,,00023ABB,TrollFrostRace,CrTrollVoice
+Skyrim.esm,EncTroll,Troll,,,,,00023ABA,TrollRace,CrTrollVoice
+Skyrim.esm,EncSpriggan,Spriggan,,,,,00023AB9,SprigganRace,CrSprigganVoice
+Skyrim.esm,EncSlaughterfish,Slaughterfish,,,,,00023AB8,SlaughterfishRace,CrSlaughterfishVoice
+Skyrim.esm,EncSkeever,Skeever,,,,,00023AB7,SkeeverRace,CrSkeeverVoice
+Skyrim.esm,EncSabreCatSnow,Snowy Sabre Cat,,,,,00023AB6,SabreCatSnowyRace,CrSabreCatVoice
+Skyrim.esm,EncSabreCat,Sabre Cat,,,,,00023AB5,SabreCatRace,CrSabreCatVoice
+Skyrim.esm,EncMammothWild,Mammoth,,,,,00023AB4,MammothRace,CrMammothVoice
+Skyrim.esm,EncIceWraith,Ice Wraith,,,,,00023AB3,IceWraithRace,CrIceWraithVoice
+Skyrim.esm,EncHorseSaddledBrown,Horse,,,,,00023AB2,HorseRace,CrHorseVoice
+Skyrim.esm,EncHorker,Horker,,,,,00023AB1,HorkerRace,CrHorkerVoice
+Skyrim.esm,EncHagraven,Hagraven,,,,,00023AB0,HagravenRace,CrHagravenVoice
+Skyrim.esm,EncGiant01,Giant,,,,,00023AAE,GiantRace,CrGiantVoice
+Skyrim.esm,EncFrostbiteSpiderSnowGiant,Giant Frostbite Spider,,,,,00023AAD,FrostbiteSpiderRaceGiant,CrFrostbiteSpiderGiantVoice
+Skyrim.esm,EncFrostbiteSpiderSnow,Frostbite Spider,,,,,00023AAC,FrostbiteSpiderRace,CrFrostbiteSpiderVoice
+Skyrim.esm,EncFrostbiteSpiderGiant,Giant Frostbite Spider,,,,,00023AAB,FrostbiteSpiderRaceGiant,CrFrostbiteSpiderGiantVoice
+Skyrim.esm,EncFrostbiteSpider,Frostbite Spider,,,,,00023AAA,FrostbiteSpiderRace,CrFrostbiteSpiderVoice
+Skyrim.esm,EncAtronachStorm,Storm Atronach,,,,,00023AA8,AtronachStormRace,CrAtronachStormVoice
+Skyrim.esm,EncAtronachFrost,Frost Atronach,,,,,00023AA7,AtronachFrostRace,CrAtronachFrostVoice
+Skyrim.esm,EncAtronachFlame,Flame Atronach,,,,,00023AA6,AtronachFlameRace,CrAtronachFlameVoice
+Skyrim.esm,EncDwarvenSpider02,Dwarven Spider,,,,,00023A98,DwarvenSpiderRace,CrDwarvenSpiderVoice
+Skyrim.esm,EncDwarvenSphere02,Dwarven Sphere Guardian,,,,,00023A97,DwarvenSphereRace,CrDwarvenSphereVoice
+Skyrim.esm,EncDwarvenCenturion03,Dwarven Centurion Master,,,,,00023A96,DwarvenCenturionRace,CrDwarvenCenturionVoice
+Skyrim.esm,EncDremoraMelee01,Dremora Churl,,,,,00023A95,DremoraRace,CrDremoraVoice
+Skyrim.esm,EncDragonPriest,Dragon Priest,,,,,00023A93,DragonPriestRace,CrDragonPriestVoice
+Skyrim.esm,EncDog,Dog,,,,,00023A92,DogRace,CrDogVoice
+Skyrim.esm,EncElk,Elk,,,,,00023A91,ElkRace,CrDeerVoice
+Skyrim.esm,EncCow,Cow,,,,,00023A90,CowRace,CrCowVoice
+Skyrim.esm,EncChaurusReaper,Chaurus Reaper,,,,,00023A8F,ChaurusReaperRace,CrChaurusVoice
+Skyrim.esm,EncBearSnow,Snow Bear,,,,,00023A8C,BearSnowRace,CrBearVoice
+Skyrim.esm,EncBearCave,Cave Bear,,,,,00023A8B,BearBrownRace,CrBearVoice
+Skyrim.esm,EncBear,Bear,,,,,00023A8A,BearBlackRace,CrBearVoice
+Skyrim.esm,LvlOrcMelee,Orc,,,,,0001E7BB,FoxRace,00000000
+Skyrim.esm,DA03Barbas,Barbas,,,,,0001BFC5,DA03BarbasDogRace,CrDogVoice
+Skyrim.esm,DA05Sinding,Sinding,,,,,000136AC,WerewolfBeastRace,MaleCommonerAccented
+Skyrim.esm,dunCrackedTuskGhunzul,Ghunzul,,,,,00013679,FoxRace,00000000
+Update.esm,dunBluePalaceWingEncGoatDomestic,Goat,,,,,01000804,GoatRace,CrGoatVoice
+Dawnguard.esm,DLC1VQ02VampLordLoadDummy,Load Dummy,,,,,020145A5,DLC1VampireBeastRace,DLC1MaleUniqueHarkon
+Dawnguard.esm,DLC1EncGargoyleSentinel,Gargoyle Sentinel,,,,,02014487,DLC1GargoyleVariantBossRace,CrGargoyleVoice
+Dawnguard.esm,DLC1_BF_AudioTemplateFalmerSILENT,AudioTemplateFalmer,,,,,02012452,DefaultRace,CrFalmerVoice
+Dawnguard.esm,DLC1LD_EncDwarvenSpiderSummonMishapScrap,Broken Dwarven Spider,,,,,020121A9,DwarvenSpiderRace,CrDwarvenSpiderVoice
+Dawnguard.esm,AudioTemplateSkeletonMistman,AudioTemplateSkeletonMistman,,,,,02011CD5,SkeletonRace,CrMistmanVoice
+Dawnguard.esm,AudioTemplateVampireLord,AudioTemplateVampireLord,,,,,02011CD2,FoxRace,00000000
+Dawnguard.esm,DLC1lvlDragonNaaslaarum,Naaslaarum,,,,,02010E9C,DragonRace,CrDragonVoice
+Dawnguard.esm,DLC1lvlDragonVoslaarum,Voslaarum,,,,,02010E99,DragonRace,CrDragonVoice
+Dawnguard.esm,tempDLC1EncGargoyleBoss,Gargoyle Brute,,,,,02010CFA,DLC1GargoyleVariantBossRace,CrGargoyleVoice
+Dawnguard.esm,DLC1FalmerValleyForestFalmerBoss,Falmer Warmonger,,,,,0200FC80,FalmerRace,CrFalmerVoice
+Dawnguard.esm,DLC1EncGargoyleSummonAmulet,Gargoyle,,,,,0200F4D6,DLC1GargoyleVariantGreenRace,CrGargoyleVoice
+Dawnguard.esm,DLC1SoulCairnWispWALL,Whispering Spirit,,,,,0200EBB1,DLC1SoulCairnSoulWispRace,00000000
+Dawnguard.esm,DLC1nVampireCorruptedShade,Corrupted Shade,,,,,0200E7B9,SkeletonNecroRace,CrSkeletonVoice
+Dawnguard.esm,DLC1VCSkeletonWarrior1h2,Skeleton,,,,,0200CADD,SkeletonArmorRace,CrSkeletonVoice
+Dawnguard.esm,DLC1VCSkeletonWarriorMissile2,Skeleton,,,,,0200CADB,SkeletonArmorRace,CrSkeletonVoice
+Dawnguard.esm,DLC1SoulCairnBonemanSummon,Boneman,,,,,020045B9,DLC1BlackSkeletonRace,CrSkeletonVoice
+Dawnguard.esm,DLC1SoulCairnMistmanSummon,Mistman,,,,,020045B7,DLC1SoulCairnSkeletonNecroRace,CrMistmanVoice
+Dawnguard.esm,DLC1SoulCairnWrathmanSummon,Wrathman,,,,,020045B4,DLC1SoulCairnSkeletonArmorRace,CrSkeletonVoice
+Dawnguard.esm,DLC1LvlSoulCairnWrathmanAmbush,Wrathman,,,,,02004575,DLC1SoulCairnSkeletonArmorRace,CrSkeletonVoice
+Dawnguard.esm,DLC1RadiantScoutVampire,Vampire Scout,,,,,020041D5,FoxRace,00000000
+Dawnguard.esm,DLC1RadiantScoutHunter,Dawnguard Scout,,,,,020041D4,FoxRace,00000000
+Dawnguard.esm,DLC1EncChaurusHunterFledgling,Chaurus Hunter Fledgling,,,,,020029A1,DLC1ChaurusHunterRace,CrChaurusVoice
+Dawnguard.esm,DLC1HireableVampireDeathhound2,CuSith,,,,,0201AA78,DLC1DeathHoundCompanionRace,CrDogDeathHound
+Dawnguard.esm,DLC1HireableVampireDeathhound1,Garmr,,,,,0201AA77,DLC1DeathHoundCompanionRace,CrDogDeathHound
+Dawnguard.esm,DLC1HireableHunterDog2,Sceolang,,,,,0201AA76,DLC1HuskyArmoredCompanionRace,CrDogHusky
+Dawnguard.esm,DLC1HireableHunterDog1,Bran,,,,,0201AA74,DLC1HuskyArmoredCompanionRace,CrDogHusky
+Dawnguard.esm,DLC1HarkonCombat,Lord Harkon,,,,,0201A93D,DLC1VampireBeastRace,DLC1MaleUniqueHarkon
+Dawnguard.esm,DLC1SoulCairnWisp,Whispering Spirit,,,,,0201A8EF,DLC1SoulCairnSoulWispRace,00000000
+Dawnguard.esm,DLC01SoulCairnReaper,Reaper,,,,,0201A73E,SkeletonRace,CrSkeletonVoice
+Dawnguard.esm,DLC1VQ01GiantSpider,Wounded Frostbite Spider,,,,,0201A5C6,FrostbiteSpiderRaceGiant,CrFrostbiteSpiderGiantVoice
+Dawnguard.esm,DLC1SoulCairnEncSkeleton01Melee2H,Skeleton,,,,,02019AB1,SkeletonRace,CrSkeletonVoice
+Dawnguard.esm,DLC1SoulCairnEncMistMen01Magic1,Mist Man,,,,,02019AB0,DLC1SoulCairnSkeletonNecroRace,MaleUniqueGhost
+Dawnguard.esm,DLC1EncHusky,Husky,,,,,02018B34,DLC1HuskyBareRace,CrDogHusky
+Dawnguard.esm,DLC1EncHuskyArmored,Dog,,,,,02018B30,DLC1HuskyArmoredRace,CrDogHusky
+Dawnguard.esm,DLC1VCSkeletonWarriorMissile1,Skeleton,,,,,02017E96,SkeletonArmorRace,CrSkeletonVoice
+Dawnguard.esm,DLC1VCSkeletonWarrior2h,Skeleton,,,,,02017E95,SkeletonArmorRace,CrSkeletonVoice
+Dawnguard.esm,DLC1VCSkeletonWarrior1h1,Skeleton,,,,,02017E94,SkeletonArmorRace,CrSkeletonVoice
+Dawnguard.esm,DLC1VCSkeletonMage,Skeleton,,,,,02017E92,SkeletonArmorRace,CrSkeletonVoice
+Dawnguard.esm,DLC1EncGargoyleSmall,Gargoyle,,,,,02017702,DLC1GargoyleVariantGreenRace,CrGargoyleVoice
+Dawnguard.esm,DLC1EncGargoyleSummon,Gargoyle,,,,,02016907,DLC1GargoyleVariantGreenRace,CrGargoyleVoice
+Dawnguard.esm,DLC01SoulCairnSoulCow,Soul,,,,,0201602C,CowRace,CrCowVoice
+Dawnguard.esm,DLC1EncFalmer06Template,Falmer Warmonger,,,,,02015CAC,FalmerRace,CrFalmerVoice
+Dawnguard.esm,DLC1LD_Forgemaster,The Forgemaster,,,,,02015401,FoxRace,00000000
+Dawnguard.esm,DLC1LD_EncDwarvenSpider00,Warped Dwarven Spider,,,,,0201534B,DwarvenSpiderRace,CrDwarvenSpiderVoice
+Dawnguard.esm,DLC1LD_EncDwarvenSphere00,Warped Dwarven Sphere,,,,,02015343,DwarvenSphereRace,CrDwarvenSphereVoice
+Dawnguard.esm,DLC1_BF_FrostAtronachBossTemplate,Ancient Frost Atronach,,,,,02015138,AtronachFrostRace,CrAtronachFrostVoice
+Dawnguard.esm,DLC1_BF_LVLFrozenFalmerShaman,Frozen Shaman,,,,,02015125,FalmerFrozenVampRace,CrFalmerVoice
+Dawnguard.esm,DLC1_BF_FrozenFalmerMeleeTemplate,Frozen Vampire Falmer,,,,,0201511E,FalmerFrozenVampRace,CrFalmerVoice
+Dawnguard.esm,DLC1_BF_FrozenChaurusTemplate,Frozen Chaurus,,,,,0201511B,DLC1_BF_ChaurusRace,CrChaurusVoice
+Dawnguard.esm,DLC01SoulCairnSoulOrcMale,Soul,,,,,020150B6,OrcRace,CrAtronachFrostVoice
+Dawnguard.esm,DLC1LvlSoulCairnBonemanMeleeAmbush,Boneman,,,,,020150AF,DLC1BlackSkeletonRace,CrSkeletonVoice
+Dawnguard.esm,DLC1LvlSoulCairnBonemanMelee,Boneman,,,,,020150AE,DLC1BlackSkeletonRace,CrSkeletonVoice
+Dawnguard.esm,DLC1LD_EncDwarvenSphereSummonMishap,Broken Dwarven Sphere,,,,,020142BD,DwarvenSphereRace,CrDwarvenSphereVoice
+Dawnguard.esm,DLC1LD_EncDwarvenSpiderSummonMishap,Broken Dwarven Spider,,,,,020142BC,DwarvenSpiderRace,CrDwarvenSpiderVoice
+Dawnguard.esm,DLC1LvlRedwaterThrallMissileEvenTonedFAggro1024,Vampire's Thrall,,,,,02014071,FoxRace,00000000
+Dawnguard.esm,DLC1EncSprigganEarthMother,Spriggan Earth Mother,,,,,02013B74,SprigganEarthMotherRace,CrSprigganVoice
+Dawnguard.esm,DLC1DunRuunvaldVigCrossbow,Charmed Vigilant,,,,,020135BF,FoxRace,00000000
+Dawnguard.esm,DLC1DunRuunvaldVigMelee,Charmed Vigilant,,,,,020135BC,FoxRace,00000000
+Dawnguard.esm,DLC1EncSabreCatMasterPackage,Vale Sabre Cat,,,,,0201133A,DLC1SabreCatGlowRace,CrSabreCatVoice
+Dawnguard.esm,DLC1DarkFallEncSabreCat,Vale Sabre Cat,,,,,0201063C,DLC1SabreCatGlowRace,CrSabreCatVoice
+Dawnguard.esm,EncCowNoRespawn,Cow,,,,,0200F9A9,CowRace,CrCowVoice
+Dawnguard.esm,DLC1WELvlDawnGuardHunter,Dawnguard Hunter,,,,,0200F7EF,FoxRace,00000000
+Dawnguard.esm,DLC1EncSabreCatDEAD,Vale Sabre Cat,,,,,0200F798,DLC1SabreCatGlowRace,CrSabreCatVoice
+Dawnguard.esm,DLC1EncDeerGlowingDEAD,Vale Deer,,,,,0200F797,DLC1DeerGlowRace,CrDeerVoice
+Dawnguard.esm,DLC1FrostGiant,Frost Giant,,,,,0200E25A,GiantRace,CrGiantVoice
+Dawnguard.esm,DLC1_BF_LVLFrostAtronachBoss,Frost Atronach,,,,,0200E193,AtronachFrostRace,CrAtronachFrostVoice
+Dawnguard.esm,DLC1FalmerFeralMelee,Feral Falmer,,,,,0200D984,FalmerRace,CrFalmerVoice
+Dawnguard.esm,DLC1FalmerFeralWingsMelee,Feral Falmer,,,,,0200D983,FalmerRace,CrFalmerVoice
+Dawnguard.esm,DLC1_BF_FrozenFalmerWingsMelee,Frozen Vampire Falmer,,,,,0200D982,FalmerRace,CrFalmerVoice
+Dawnguard.esm,DLC1EncTrollFrostArmored,Armored Frost Troll,,,,,0200D0B9,DLC1TrollFrostRaceArmored,CrTrollVoice
+Dawnguard.esm,DLC1EncTrollArmored,Armored Troll,,,,,0200D0B8,DLC1TrollRaceArmored,CrTrollVoice
+Dawnguard.esm,DLC1LD_EncDwarvenSpiderSummon02,Dwarven Spider,,,,,0200CFBC,DwarvenSpiderRace,CrDwarvenSpiderVoice
+Dawnguard.esm,DLC1LD_EncDwarvenSpiderSummon01,Dwarven Spider Worker,,,,,0200CFBB,DwarvenSpiderRace,CrDwarvenSpiderVoice
+Dawnguard.esm,DLC1LD_EncDwarvenSphereSummon02,Dwarven Sphere Guardian,,,,,0200CFBA,DwarvenSphereRace,CrDwarvenSphereVoice
+Dawnguard.esm,DLC1LD_EncDwarvenSphereSummon01,Dwarven Sphere,,,,,0200CFB8,DwarvenSphereRace,CrDwarvenSphereVoice
+Dawnguard.esm,DLC1DurnehviirSummon,Durnehviir,,,,,0200C71A,DLC1UndeadDragonRace,CrDragonVoice
+Dawnguard.esm,DLC1EncDragon07Frost,Legendary Dragon,,,,,0200C5FD,DragonRace,CrDragonVoice
+Dawnguard.esm,DLC1EncDragon07Fire,Legendary Dragon,,,,,0200C5F5,DragonRace,CrDragonVoice
+Dawnguard.esm,DLC1encDeathHound,Death Hound,,,,,0200C5EF,DLC1DeathHoundRace,CrDogDeathHound
+Dawnguard.esm,DLC1VQ05BonemanSummon,Boneman,,,,,0200BFF0,DLC1BlackSkeletonRace,CrSkeletonVoice
+Dawnguard.esm,DLC1LvlSoulCairnBonemanMissileAmbush,Boneman,,,,,0200BF5E,DLC1BlackSkeletonRace,CrSkeletonVoice
+Dawnguard.esm,DLC1LvlSoulCairnMistmanAmbush,Mistman,,,,,0200BF5C,DLC1SoulCairnSkeletonNecroRace,CrMistmanVoice
+Dawnguard.esm,DLC01SoulCairnHorseSummon,Arvak,,,,,0200BDD0,HorseRace,CrHorseVoice
+Dawnguard.esm,DLC01SoulCairnKeeperBowArrow,Keeper,,,,,020074F9,DLC1SoulCairnKeeperRace,CrSkeletonVoice
+Dawnguard.esm,DLC01SoulCairnKeeper2H,Keeper,,,,,020074F8,DLC1SoulCairnKeeperRace,CrSkeletonVoice
+Dawnguard.esm,DLC1EncGargoyle,Gargoyle Brute,,,,,0200A2CC,DLC1GargoyleRace,CrGargoyleVoice
+Dawnguard.esm,TestCenturionBoss,Dwarven Centurion Master,,,,,02009D42,DwarvenCenturionRace,CrDwarvenCenturionVoice
+Dawnguard.esm,AudioTemplateChaurusHunter,AudioTemplateChaurusHunter,,,,,02008E39,FoxRace,CrChaurusInsectVoice
+Dawnguard.esm,DLC1dunRedwaterDenVampireThrallWizardEvenTonedM,Vampire's Thrall,,,,,02008D28,FoxRace,00000000
+Dawnguard.esm,DLC1HowlSummonWerewolf,Pack Member,,,,,02008A6D,WerewolfBeastRace,CrWerewolfVoice
+Dawnguard.esm,DLC1HowlSummonIceWolf,Pack Member,,,,,02008A6C,WolfRace,CrWolfVoice
+Dawnguard.esm,DLC1EncDragon06Fire,Revered Dragon,,,,,02008431,DragonRace,CrDragonVoice
+Dawnguard.esm,DLC1TestPhilAtronach,Storm Atronach,,,,,02007EAC,AtronachStormRace,CrAtronachStormVoice
+Dawnguard.esm,DLC01SoulCairnKeeperShield,Keeper,,,,,02007B0F,DLC1SoulCairnKeeperRace,CrSkeletonVoice
+Dawnguard.esm,DLC1LvlSoulCairnMistman,Mistman,,,,,020071AF,DLC1SoulCairnSkeletonNecroRace,CrMistmanVoice
+Dawnguard.esm,DLC1LvlSoulCairnWrathman,Wrathman,,,,,020071AD,DLC1SoulCairnSkeletonArmorRace,CrSkeletonVoice
+Dawnguard.esm,DLC1LvlSoulCairnBonemanMissile,Boneman,,,,,020071AA,DLC1BlackSkeletonRace,CrSkeletonVoice
+Dawnguard.esm,DLC1_BF_FrozenFalmerShamanTemplate,Frozen Falmer Shaman,,,,,02006D11,FalmerFrozenVampRace,CrFalmerVoice
+Dawnguard.esm,DLC1_BF_LVLFrozenFalmerMelee,Frozen Falmer,,,,,02006D10,FoxRace,00000000
+Dawnguard.esm,DLC1SoulCairnEncSkeletonNecro01Melee1H02,Shade,,,,,02006AF1,DLC1SoulCairnSkeletonNecroRace,MaleUniqueGhost
+Dawnguard.esm,DLC1SoulCairnEncSkeletonNecro01Melee1H,Shade,,,,,02006AF0,DLC1SoulCairnSkeletonNecroRace,MaleUniqueGhost
+Dawnguard.esm,DLC1EncChaurusHunter,Chaurus Hunter,,,,,02005204,DLC1ChaurusHunterRace,CrChaurusVoice
+Dawnguard.esm,DLC1RadiantDisguisedHunterPilgrim,Traveling Pilgrim,,,,,02004C26,FoxRace,00000000
+Dawnguard.esm,DLC1RadiantDisguisedHunterBard,Traveling Bard,,,,,02004C25,FoxRace,00000000
+Dawnguard.esm,DLC1RadiantDisguisedHunterMerchant,Traveling Merchant,,,,,02004C24,FoxRace,00000000
+Dawnguard.esm,DLC1EncSabreCatVale,Vale Sabre Cat,,,,,02003C67,DLC1SabreCatGlowRace,CrSabreCatVoice
+Dawnguard.esm,DLC1_WESC04_VampireAssassin,Vampire Assassin,,,,,020034D5,FoxRace,00000000
+Dawnguard.esm,DLC1Durnehviir,Durnehviir,,,,,020030D8,DLC1UndeadDragonRace,CrDragonVoice
+Dawnguard.esm,DLC1EncDeerGlowing,Vale Deer,,,,,02002C02,DLC1DeerGlowRace,CrDeerVoice
+Dawnguard.esm,EncSkeletonArmor01Melee1H00,Skeleton,,,,,020023E3,SkeletonArmorRace,CrSkeletonVoice
+HearthFires.esm,BYOHPlayerHorseSaddledBlackNoRespawn,Horse,,,,,03010FBE,HorseRace,CrHorseVoice
+HearthFires.esm,BYOHPlayerHorseSaddledGreyNoRespawn,Horse,,,,,03010FBB,HorseRace,CrHorseVoice
+HearthFires.esm,BYOHPlayerHorseSaddledPalominoNoRespawn,Horse,,,,,0300F9A8,HorseRace,CrHorseVoice
+HearthFires.esm,BYOHRelationshipAdoptionCritter_FoxArctic,Vix,,,,,0301381B,FoxRace,CrFoxVoice
+HearthFires.esm,BYOHRelationshipAdoptionCritter_Fox,Kit,,,,,0301381A,FoxRace,CrFoxVoice
+HearthFires.esm,BYOHRelationshipAdoptionCritter_Skeever,Biter,,,,,03013819,SkeeverWhiteRace,CrSkeeverVoice
+HearthFires.esm,BYOHRelationshipAdoptionCritter_Mudcrab,Pincer,,,,,03013818,MudcrabRace,CrMudcrabVoice
+HearthFires.esm,BYOHRelationshipAdoptionCritter_Hare,Cotton,,,,,03013817,HareRace,CrHareVoice
+Dragonborn.esm,AudioTemplateWerebear,AudioTemplateWerebear,,,,,0401E290,FoxRace,00000000
+Dragonborn.esm,DLC2SummonAshGuardianNeloth,Ash Guardian,,,,,0401DBDC,dlc2AshGuardianRace,CrAtronachStormVoice
+Dragonborn.esm,AudioTemplateRieklingQuiet,AudioTemplateRieklingQuiet,,,,,0403D589,FoxRace,00000000
+Dragonborn.esm,AudioTemplateRiekling,AudioTemplateRiekling,,,,,0403D588,FoxRace,00000000
+Dragonborn.esm,DLC2EncMountedRiekling03A,Riekling Charger,,,,,0403CFE7,DLC2MountedRieklingRace,DLC2RieklingVoice
+Dragonborn.esm,DLC2EncMountedRiekling02,Riekling Courser,,,,,0403CFE6,DLC2MountedRieklingRace,DLC2RieklingVoice
+Dragonborn.esm,DLC2EncMountedRiekling01,Riekling Rider,,,,,0403CFE5,DLC2MountedRieklingRace,DLC2RieklingVoice
+Dragonborn.esm,DLC2EncRiekling04Melee,Riekling Warrior,,,,,0403CBA3,DLC2RieklingRace,DLC2RieklingVoice
+Dragonborn.esm,AudioTemplateAshGuardian,AudioTemplateAshGuardian,,,,,0403C359,DefaultRace,CrAtronachFrostVoice
+Dragonborn.esm,AudioTemplateBristleback,AudioTemplateBristleback,,,,,0403ABCF,MammothRace,CrMammothVoice
+Dragonborn.esm,DLC2SprigganBurntPrisoner,Burnt Spriggan,,,,,04039FDA,DLC2SprigganBurntRace,CrSprigganVoice
+Dragonborn.esm,DLC2SprigganPrisoner,Spriggan,,,,,04039FD7,SprigganRace,CrSprigganVoice
+Dragonborn.esm,DLC2MQ06MiraakDragon,Sahrotaar,,,,,04039B6B,DragonRace,CrDragonVoice
+Dragonborn.esm,AudioTemplateBabyNetch,AudioTemplateMammoth,,,,,040397E9,MammothRace,CrMammothVoice
+Dragonborn.esm,DLC2dunHaknirShoal_LvlBanditWizard,Pirate Mage,,,,,040377D5,FoxRace,00000000
+Dragonborn.esm,DLC2dunAltarOfThrondFallaise,Fallaise,,,,,040369EE,HagravenRace,CrHagravenVoice
+Dragonborn.esm,DLC2dunAltarOfThrondEttiene,Ettiene,,,,,040369ED,HagravenRace,CrHagravenVoice
+Dragonborn.esm,DLC2dunAltarOfThrondIsobel,Isobel,,,,,040369EC,HagravenRace,CrHagravenVoice
+Dragonborn.esm,DLC2EncDragon06FireNoScript,Serpentine Dragon,,,,,04036134,DragonRace,CrDragonVoice
+Dragonborn.esm,DLC2EncDragon06FrostNoScript,Serpentine Dragon,,,,,04036133,DragonRace,CrDragonVoice
+Dragonborn.esm,DLC2EncDragon06Fire,Serpentine Dragon,,,,,0403612E,DragonRace,CrDragonVoice
+Dragonborn.esm,AudioTemplateSeeker,AudioTemplateSeeker,,,,,04034FDA,FoxRace,CrSeekerVoice
+Dragonborn.esm,DLC2dunKarstaagIceWraithSummoned,Ice Wraith,,,,,04034B5A,DLC2dunKarstaagIceWraithRace,CrIceWraithVoice
+Dragonborn.esm,DLC2LvlMountedRieklingBossNoRespawn,Mounted Riekling,,,,,04034B51,FoxRace,00000000
+Dragonborn.esm,AudioTemplateAshGhoul,AudioTemplateAshGhoul,,,,,0403365B,FoxRace,00000000
+Dragonborn.esm,DLC2EncDwarvenBallista03,Dwarven Ballista Master,,,,,04033252,DLC2DwarvenBallistaRace,CrDwarvenSphereVoice
+Dragonborn.esm,DLC2EncDwarvenBallista02,Dwarven Ballista Guardian,,,,,04033251,DLC2DwarvenBallistaRace,CrDwarvenSphereVoice
+Dragonborn.esm,DLC2EncDwarvenBallista01,Dwarven Ballista,,,,,04033250,DLC2DwarvenBallistaRace,CrDwarvenSphereVoice
+Dragonborn.esm,DLC2SummonWerebear,Werebear,,,,,040322B3,DLC2WerebearBeastRace,CrWerewolfVoice
+Dragonborn.esm,DLC2EncWerebear,Werebear,,,,,040322B1,DLC2WerebearBeastRace,CrWerewolfVoice
+Dragonborn.esm,DLC2KagrumezDwarvenSpherePet,Steadfast Dwarven Sphere,,,,,04031D95,FoxRace,00000000
+Dragonborn.esm,DLC2KagrumezDwarvenSpiderPet,Steadfast Dwarven Spider,,,,,04031D94,FoxRace,00000000
+Dragonborn.esm,DLC2EncIceWraith,Ice Wraith,,,,,04031845,IceWraithRace,CrIceWraithVoice
+Dragonborn.esm,DLC2SummonSeekerHigh,High Seeker,,,,,04030CDE,DLC2SeekerRace,CrSeekerVoice
+Dragonborn.esm,DLC2MaximianRemains,Maximian Axius,,,,,04030C9E,SkeletonRace,CrSkeletonVoice
+Dragonborn.esm,DLC2EncDragon06Frost,Serpentine Dragon,,,,,0402C88A,DragonRace,CrDragonVoice
+Dragonborn.esm,DLC2DragonSkeleton,Dragon,,,,,0402BF3B,UndeadDragonRace,CrDragonVoice
+Dragonborn.esm,TestDwarvenBallista,Dwarven Ballista Test,,,,,0402B019,DLC2DwarvenBallistaRace,CrDwarvenSphereVoice
+Dragonborn.esm,DLC2EncDraugrHulkingM00,Hulking Draugr,,,,,0402A6FE,DLC2HulkingDraugrRace,CrDraugrVoice
+Dragonborn.esm,DLC2EncSeeker03,High Seeker,,,,,04028E83,DLC2SeekerRace,CrSeekerVoice
+Dragonborn.esm,DLC2EncSeeker01,Seeker,,,,,04028E7F,DLC2SeekerRace,CrSeekerVoice
+Dragonborn.esm,DLC2EncNetchCalf,Netch Calf,,,,,0402857F,DLC2NetchCalfRace,CrNetchVoice
+Dragonborn.esm,DLC2EncNetchBull,Bull Netch,,,,,0402857E,DLC2NetchRace,CrNetchVoice
+Dragonborn.esm,DLC2dunKarstaagIceWraith,Ice Wraith,,,,,04028246,DLC2dunKarstaagIceWraithRace,CrIceWraithVoice
+Dragonborn.esm,DLC2ExpSpiderPackmuleFriendCUT,Pack Spider,,,,,040274A0,DLC2ExpSpiderPackmuleRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2ExpSpiderOilFriend,Oil Spider,,,,,0402749A,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2ExpSpiderGlowingFriend,Glowing Spider,,,,,04027495,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2ExpSpiderPackmuleCUT,Pack Spider,,,,,04027482,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2ExpSpiderGlowing,Glowing Spider,,,,,0402747E,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2LvlMoragTongMissile,Morag Tong Assassin,,,,,040271C4,FoxRace,00000000
+Dragonborn.esm,DLC2LvlMoragTongMelee1H,Morag Tong Assassin,,,,,040271C3,FoxRace,00000000
+Dragonborn.esm,AudioTemplateBigNetch,AudioTemplateMammoth,,,,,04026B44,MammothRace,CrMammothVoice
+Dragonborn.esm,DLC2KagrumezLvlDwarvenSphereFight2,Tempered Sphere,,,,,04026638,FoxRace,00000000
+Dragonborn.esm,DLC2KagrumezLvlDwarvenSphereFight3,Tempered Sphere,,,,,04026637,FoxRace,00000000
+Dragonborn.esm,dlc2SpectralDragonSummon,Spectral Dragon,,,,,040265B1,dlc2SpectralDragonRace,CrIceWraithVoice
+Dragonborn.esm,dlc2DBAncientDragonborn,Ancient Dragonborn,,,,,040265AA,InvisibleRace,SPECIALMaleUniqueHakon
+Dragonborn.esm,DLC2SV01EncSkeletonNecro01Melee1HAllowWander,Corrupted Shade,,,,,04026373,SkeletonNecroRace,CrSkeletonVoice
+Dragonborn.esm,DLC2dunHorkerIslandEncHorker,Lord Tusk,,,,,04026196,HorkerRace,CrHorkerVoice
+Dragonborn.esm,DLC2EncMudcrabSolstheim,Solstheim Mudcrab,,,,,04025AE4,MudcrabRace,CrMudcrabVoice
+Dragonborn.esm,DLC2AcolyteAhzidal,Ahzidal,,,,,040248E9,DLC2AcolyteDragonPriestRace,CrDragonPriestVoice
+Dragonborn.esm,DLC2AcolyteZahkriisos,Zahkriisos,,,,,040248E8,DLC2AcolyteDragonPriestRace,CrDragonPriestVoice
+Dragonborn.esm,DLC2AcolyteDukaan,Dukaan,,,,,040248E1,DLC2AcolyteDragonPriestRace,CrDragonPriestVoice
+Dragonborn.esm,DLC2EncBoar01,Bristleback,,,,,0402403B,DLC2BoarRace,DLC2CrBristlebackVoice
+Dragonborn.esm,DLC2MiraakDragon,Sahrotaar,,,,,04023F7B,DragonRace,CrDragonVoice
+Dragonborn.esm,DLC2EncNetchTest,Netch,,,,,0402173B,DLC2NetchRace,CrNetchVoice
+Dragonborn.esm,DLC2RR03MilliusSkeleton,Millius,,,,,04020A47,SkeletonRace,CrSkeletonVoice
+Dragonborn.esm,DLC2RR03GratianSkeleton,Gratian Caerellius,,,,,04020A2D,SkeletonRace,CrSkeletonVoice
+Dragonborn.esm,DLC2ExpSpiderShockJumpingFriend,Jumping Shock Spider,,,,,0402095E,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2ExpSpiderShockCloakingFriend,Shock Cloaked Spider,,,,,0402095D,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2ExpSpiderShockCloaking,Shock Cloaked Spider,,,,,0402095C,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2ExpSpiderFrostCloaking,Frost Cloaked Spider,,,,,040206E1,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2ExpSpiderFrostJumpingFriend,Jumping Frost Spider,,,,,040206DD,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2ExpSpiderFrostCloakingFriend,Frost Cloaked Spider,,,,,040206DC,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2DremoraButler,Dremora Butler,,,,,0401FF20,DLC2DremoraRace,MaleElfHaughty
+Dragonborn.esm,AudioTemplateLurker,AudioTemplate Lurker,,,,,0401FDFB,DLC2LurkerRace,CrFishmanVoice
+Dragonborn.esm,DLC2MiraakMQ06,Miraak,,,,,0401FB98,DLC2MiraakRace,DLC2MaleUniqueMiraak
+Dragonborn.esm,dlc2FireWyrmCreated,Fire Wyrm,,,,,0401F990,dlc2SpectralDragonRace,CrIceWraithVoice
+Dragonborn.esm,DLC2MH02Bilgemuck,Bilgemuck,,,,,0401F189,DLC2BoarRace,DLC2CrBristlebackVoice
+Dragonborn.esm,AudioTemplateAshHopper,AudioTemplateAshHopper,,,,,0401F179,DefaultRace,CrScribVoice
+Dragonborn.esm,DLC2SummonSeeker,Seeker,,,,,0401EEC9,DLC2SeekerRace,CrSeekerVoice
+Dragonborn.esm,DLC2DremoraMerchant,Dremora Merchant,,,,,0401EEB1,DLC2DremoraRace,DLC2MaleDarkElfCynical
+Dragonborn.esm,DLC2ExpSpiderShockJumping,Jumping Shock Spider,,,,,0401DFED,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2ExpSpiderFrostJumping,Jumping Frost Spider,,,,,0401DFEC,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2SummonTrollFrost,Frost Troll,,,,,0401DFA1,TrollFrostRace,CrTrollVoice
+Dragonborn.esm,DLC2EncSeeker02,Seeker Aspirant,,,,,0401DCBA,DLC2SeekerRace,CrSeekerVoice
+Dragonborn.esm,DLC2ExpSpiderOil,Oil Spider,,,,,0401D9FE,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2dunNorthshoreLandingCrabBoss,Old Salty,,,,,0401D77A,MudcrabRace,CrMudcrabVoice
+Dragonborn.esm,DLC2SummonAshSpawn01,Ash Spawn,,,,,0401CDF8,DLC2AshSpawnRace,crAshSpawnVoice
+Dragonborn.esm,DLC2FrostGiant01,Frost Giant,,,,,0401CAD6,DLC2GhostFrostGiantRace,CrGiantVoice
+Dragonborn.esm,DLC2SV01DragonPriestBoss,Vahlok the Jailor,,,,,0401CAD5,DragonPriestRace,CrDragonPriestVoice
+Dragonborn.esm,DLC2ExpSpiderPoisonCloakingFriend,Poisonous Cloaked Spider,,,,,0401CAAE,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2ExpSpiderPoisonCloaking,Poisonous Cloaked Spider,,,,,0401CAAD,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2EncAshHopper,Ash Hopper,,,,,0401B657,DLC2AshHopperRace,CrScribVoice
+Dragonborn.esm,DLC2EncRiekling03Melee,Riekling Hunter,,,,,0401B64F,DLC2RieklingRace,DLC2RieklingVoice
+Dragonborn.esm,DLC2EncRiekling02Melee,Riekling Scout,,,,,0401B64E,DLC2RieklingRace,DLC2RieklingVoice
+Dragonborn.esm,DLC2EncNetchBetty,Betty Netch,,,,,0401B649,DLC2NetchRace,CrNetchVoice
+Dragonborn.esm,DLC2EncLurker04,Lurker Vindicator,,,,,0401B645,DLC2LurkerRace,CrFishmanVoice
+Dragonborn.esm,DLC2EncLurker03,Lurker Sentinel,,,,,0401B642,DLC2LurkerRace,CrFishmanVoice
+Dragonborn.esm,DLC2EncLurker02,Lurker Guardian,,,,,0401B641,DLC2LurkerRace,CrFishmanVoice
+Dragonborn.esm,DLC2EncLurker01,Lurker,,,,,0401B640,DLC2LurkerRace,CrFishmanVoice
+Dragonborn.esm,DLC2EncSprigganBurnt,Burnt Spriggan,,,,,0401B63F,DLC2SprigganBurntRace,CrSprigganVoice
+Dragonborn.esm,DLC2EncHorkerYoungling,Horker Youngling,,,,,0401B63E,HorkerRace,CrHorkerVoice
+Dragonborn.esm,DLC2EncAshSpawn1H03,Ash Spawn Immolator,,,,,0401B63A,DLC2AshSpawnRace,crAshSpawnVoice
+Dragonborn.esm,DLC2EncAshSpawn1H02,Ash Spawn Skirmisher,,,,,0401B639,DLC2AshSpawnRace,crAshSpawnVoice
+Dragonborn.esm,DLC2EncAshSpawn1H01,Ash Spawn,,,,,0401B636,DLC2AshSpawnRace,crAshSpawnVoice
+Dragonborn.esm,DLC2encAshGuardian,Ash Guardian,,,,,0401AAAF,dlc2AshGuardianRace,CrAtronachStormVoice
+Dragonborn.esm,DLC2LvlBanditBoss,Reaver Lord,,,,,0401AA2C,FoxRace,00000000
+Dragonborn.esm,DLC2RR01AttackingAshSpawn,Ash Spawn,,,,,0401A568,FoxRace,00000000
+Dragonborn.esm,DLC2ThirskRieklingChief,Riekling Chief,,,,,0401A508,DLC2RieklingRace,DLC2RieklingVoice
+Dragonborn.esm,DLC2EncAshHopperTest,Ash Hopper,,,,,04019AD0,DLC2AshHopperRace,CrScribVoice
+Dragonborn.esm,DLC2dunKarstaag,Karstaag,,,,,04019665,DLC2GhostFrostGiantRace,DLC2CrGiantVoiceKarstaag
+Dragonborn.esm,DLC2DetectionTarget,Detection Target,,,,,04019617,HareRace,CrHareVoice
+Dragonborn.esm,DLC2ExpSpiderFireCloakingFriend,Flame Cloaked Spider,,,,,04019529,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2ExpSpiderAlbinoEMPTY,Albino Spider,,,,,0401926C,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2dunGyldenhulHaknirSkeleton,Haknir Death-Brand,,,,,04018DDB,RigidSkeletonRace,CrSkeletonVoice
+Dragonborn.esm,TestMeleeAndMissile,Test Guardian,,,,,0401832C,DwarvenSphereRace,CrDwarvenSphereVoice
+Dragonborn.esm,DLC2MQ05Dragon,Krosulhah,,,,,04017F87,DragonRace,CrDragonVoice
+Dragonborn.esm,DLC2EncRiekling01Melee,Riekling,,,,,04017F47,DLC2RieklingRace,DLC2RieklingVoice
+Dragonborn.esm,testjeffbDragon,Dragon,,,,,04017A22,DragonRace,CrDragonVoice
+Dragonborn.esm,DLC2EncMountedRiekling,Mounted Riekling,,,,,040179D1,DLC2MountedRieklingRace,DLC2RieklingVoice
+Dragonborn.esm,DLC2ExpSpiderFireCloaking,Flame Cloaked Spider,,,,,04017077,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2ExpSpiderAlbinoFriend,Albino Spider,,,,,04017074,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2ExpSpiderAlbino,Albino Spider,,,,,040145C5,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,TestDLC2Lurker,Lurker,,,,,04014494,DLC2LurkerRace,CrFishmanVoice
+Dragonborn.esm,DLC2ExpSpiderFireJumpingFriend,Jumping Flame Spider,,,,,04014491,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2ExpSpiderTemplate,Imbued Spider,,,,,04014490,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2ExpSpiderPoisonJumpingFriend,Jumping Poisonous Spider,,,,,0401448B,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2ExpSpiderFireJumping,Jumping Flame Spider,,,,,0401447A,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice
+Dragonborn.esm,DLC2ExpSpiderPoisonJumping,Jumping Poisonous Spider,,,,,04014447,DLC2ExpSpiderBaseRace,CrFrostbiteSpiderVoice

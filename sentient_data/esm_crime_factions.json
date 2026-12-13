@@ -1,0 +1,85 @@
+{
+  "count": 10,
+  "holds": [
+    {
+      "local_id": "0267EA",
+      "plugin": "Skyrim.esm",
+      "editor_id": "CrimeFactionWhiterun",
+      "hold": "Whiterun",
+      "capital": "Whiterun",
+      "banner": "banner/whiterun"
+    },
+    {
+      "local_id": "029DB0",
+      "plugin": "Skyrim.esm",
+      "editor_id": "CrimeFactionHaafingar",
+      "hold": "Haafingar",
+      "capital": "Solitude",
+      "banner": "banner/solitude"
+    },
+    {
+      "local_id": "0267E3",
+      "plugin": "Skyrim.esm",
+      "editor_id": "CrimeFactionEastmarch",
+      "hold": "Eastmarch",
+      "capital": "Windhelm",
+      "banner": "banner/windhelm"
+    },
+    {
+      "local_id": "02816B",
+      "plugin": "Skyrim.esm",
+      "editor_id": "CrimeFactionRift",
+      "hold": "The Rift",
+      "capital": "Riften",
+      "banner": "banner/riften"
+    },
+    {
+      "local_id": "02816C",
+      "plugin": "Skyrim.esm",
+      "editor_id": "CrimeFactionReach",
+      "hold": "The Reach",
+      "capital": "Markarth",
+      "banner": "banner/markarth"
+    },
+    {
+      "local_id": "028170",
+      "plugin": "Skyrim.esm",
+      "editor_id": "CrimeFactionFalkreath",
+      "hold": "Falkreath",
+      "capital": "Falkreath",
+      "banner": "banner/falkreath"
+    },
+    {
+      "local_id": "02816E",
+      "plugin": "Skyrim.esm",
+      "editor_id": "CrimeFactionPale",
+      "hold": "The Pale",
+      "capital": "Dawnstar",
+      "banner": "banner/dawnstar"
+    },
+    {
+      "local_id": "02816D",
+      "plugin": "Skyrim.esm",
+      "editor_id": "CrimeFactionHjaalmarch",
+      "hold": "Hjaalmarch",
+      "capital": "Morthal",
+      "banner": "banner/hjaalmarch"
+    },
+    {
+      "local_id": "02816F",
+      "plugin": "Skyrim.esm",
+      "editor_id": "CrimeFactionWinterhold",
+      "hold": "Winterhold",
+      "capital": "Winterhold",
+      "banner": "banner/winterhold"
+    },
+    {
+      "local_id": "018279",
+      "plugin": "Dragonborn.esm",
+      "editor_id": "DLC2CrimeRavenRockFaction",
+      "hold": "Solstheim",
+      "capital": "Raven Rock",
+      "banner": "banner/solstheim"
+    }
+  ]
+}

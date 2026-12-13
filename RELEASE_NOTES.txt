@@ -1,0 +1,15 @@
+Sentient Skyrim LE 2.0
+TESV.exe 1.9.32.0 + SKSE 1.07.03
+
+WHAT'S NEW IN 2.0
+- Natural NPC-to-NPC and group conversations: nearby NPCs walk over to meet up, face one another, speak one voiced line at a time with native 3D Say and FaceGen lip sync, and return cleanly to their normal routines afterward.
+- Close NPC pairs hold full conversations in place instead of collapsing into single barks, while combat, furniture use, and active vanilla scenes are handled per actor without shutting Sentient down.
+- Tuned for Google Gemma 4 E2B (google/gemma-4-e2b) as the fast local baseline with nearly instant first lines and no video-memory spill.
+- Live 3D World Map and Local Map in the Control Panel with textured buildings, terrain detail, live actor poses, and zero save-load blocking.
+- Full sentient world: every NPC and creature (including wildlife such as skeevers, configurable in the Control Panel) has persistent save-linked memory, distinct cloned voices, organic quests, rumors, parley/tolls, guidance, and lessons.
+- Mod Organizer 2 Sentient Startup integration and one-click desktop launch support.
+
+CORE FEATURES
+- Hands-free microphone and hotkey speech (F6 talk, F7 microphone toggle, F8 listening in, F10 speak your mind, Y/N accept or decline offers).
+- Required voice cloning and lip sync built locally on your PC from your own Skyrim voice archives via XTTS v2 and Creation Kit xwmaencode.exe (no Bethesda audio or artwork is shipped).
+- Eleven-page Control Panel at http://127.0.0.1:50008 decorated live from your own game archives: live 3D/local maps, character overview, inventory, quests, hold bounties & factions, NPC directory, memories & save timelines, world knowledge, story director, gameplay switches, and health diagnostics.
