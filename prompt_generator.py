@@ -591,7 +591,11 @@ def build_player_spoken_prompt(player_data, player_memory, cell_entities, action
     bounty = player_data.get("bounty", 0)
     reputation = player_data.get("reputation", 0)
     factions = player_data.get("factions", [])
-    faction_str = ", ".join(factions) if factions else "None"
+    # The plugin sends factions as dicts ({"name": ..., "rank": ...}); older data sent plain names.
+    faction_names = [str(f.get("name") or f.get("id") or "").strip() if isinstance(f, dict) else str(f).strip()
+                     for f in (factions or [])]
+    faction_names = [n for n in faction_names if n]
+    faction_str = ", ".join(faction_names) if faction_names else "None"
     
     equipped_gear = player_data.get("equipped_gear", [])
     gear_str = ", ".join([g.get("name", str(g)) if isinstance(g, dict) else str(g) for g in equipped_gear]) if equipped_gear else "Nothing equipped"

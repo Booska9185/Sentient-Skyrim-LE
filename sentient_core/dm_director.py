@@ -958,6 +958,7 @@ def direct_listen_scene(
     player_can_be_included: bool = False,
     recently_detected_by: Sequence[str] | None = None,
     canon_lookup: Callable[[str, str], Mapping[str, Any] | None] | None = None,
+    public_facts: Sequence[str] = (),
 ) -> dict[str, Any]:
     """AI Dungeon Master live scene casting & dramatic direction.
 
@@ -1066,6 +1067,8 @@ def direct_listen_scene(
         + (f" | Time: {game_time}" if game_time else ""),
         f"DM Archetype: {dm_state.get('archetype', PROFILE.chronicler_title)} | Mood: {dm_state.get('mood', 'Grounded')}",
     ]
+    if public_facts:
+        briefing.append("Current public game state (takes precedence over the transcript): " + " ".join(public_facts))
     notes = str(dm_state.get("notes") or "").strip()
     if notes and not notes.startswith("Chronicle initiated."):
         briefing.append(f"Campaign Notes: {_clip(notes, 180)}")
@@ -1182,7 +1185,8 @@ def direct_listen_scene(
             if not is_radiant
             else "Do NOT choose 'bark' for radiant group scenes. "
         )
-        + "Forbid generic weather small talk and filler. "
+        + "Use known facts for events and outcomes. A rumor can be doubted; an unknown event is not a premise. "
+        "Give the speakers a reason to talk based on their current work, relationships, or a witnessed change. "
         f'Return ONLY valid JSON: {{"action":"{allowed_actions}","group_index":0,"npc_id":"","direction":"<1-2 concise sentences under 35 words>"}}'
     )
     dm_prompt = "\n".join(briefing)
@@ -1340,6 +1344,364 @@ def direct_listen_scene(
     }
 
 
+# ------------------------------------------------------------------------------------------------ the AI DM directs
+# User decision 2026-12-14: the AI DM is the director on top, for every overheard scene and every solo remark. The World
+# Engine supplies the truth (its options: news, storylines, moods, family, work, the place); the DM picks what is said,
+# the stakes, what each person wants and how the scene moves (adaptive pacing: storylines build to a payoff), and may
+# start small personal storylines. The World Engine stages each line and keeps the consequences. A failed DM call fails
+# the scene visibly ([DM DIRECTOR ERROR]); nothing stands in for it.
+_DM_TURNS = {"build": "build", "clash": "clash", "reveal": "reveal", "payoff": "payoff", "breather": "breather",
+             "escalate": "build", "rising": "build", "conflict": "clash", "confrontation": "clash", "twist": "reveal",
+             "resolve": "payoff", "resolution": "payoff", "rest": "breather", "calm": "breather"}
+_DM_STORY_KINDS = ("grudge", "debt", "rivalry", "romance", "friendship", "worry")
+# what only the game may start (user decision 2026-12-14): deaths, attacks, disappearances.
+# An accusation of taking something (Ysolda's mead, 2026-12-16) is a grudge the talk may carry.
+_DM_BIG_EVENT = re.compile(r"\b(dead|died|dies|death|kill\w*|murder\w*|attack\w*|ambush\w*|"
+                           r"disappear\w*|vanish\w*|kidnap\w*|abduct\w*)\b", re.I)
+
+
+def _dm_failed(reason: str) -> dict[str, Any]:
+    print(f"[DM DIRECTOR ERROR] The AI DM could not direct this: {reason}")
+    return {"error": reason}
+
+
+def _dm_person_line(actor: Mapping[str, Any], canon_lookup: Callable[[str, str], Mapping[str, Any] | None] | None) -> str:
+    nm = str(actor.get("name") or actor.get("id") or "someone")
+    cls = str(actor.get("class") or actor.get("role") or "").strip()
+    fac = str(actor.get("faction") or "").strip()
+    bits = [b for b in (cls, fac if fac.lower() not in ("", "none") else "") if b]
+    hook = ""
+    if canon_lookup is not None:
+        try:
+            canon = canon_lookup(str(actor.get("id") or "").split("#", 1)[0], nm) or {}
+        except Exception as exc:
+            print(f"[DM DIRECTOR ERROR] the game's description of {nm} could not be read: {exc}")
+            canon = {}
+        if isinstance(canon, Mapping):
+            facts = canon.get("canon_facts")
+            hook = _clip(canon.get("home_details") or "", 90)
+            if isinstance(facts, str) and facts.strip():
+                hook = (hook + " " if hook else "") + "Says things like: " + _clip(facts, 140)
+    return f"- {nm}" + (f" ({', '.join(bits)})" if bits else "") + (f": {hook}" if hook else "")
+
+
+def _dm_presence_rule(presence: str, player_line: str) -> str:
+    if player_line:
+        return "The player just spoke to them: they answer the player directly."
+    if presence in ("face", "near"):
+        return ("The player is close enough to hear: the speakers talk to each other, and never talk about the player in "
+                "the third person.")
+    return "The player is out of sight: nobody mentions the player."
+
+
+def _dm_campaign(world_id: str, active_cell: str) -> list[str]:
+    snap = load_dm_snapshot(world_id, active_cell=active_cell)
+    out: list[str] = []
+    if snap["chronicle"]:
+        out.append("Recent chronicle: " + " | ".join(_clip(c, 100) for c in snap["chronicle"][:3]))
+    quests = [q for q in snap["active_quests"][:3] if q.get("title")]
+    if quests:
+        out.append("Open quests: " + "; ".join(
+            f"'{_clip(q.get('title'), 50)}'" + (f" ({_clip(q.get('stakes') or q.get('description'), 70)})"
+                                                if (q.get("stakes") or q.get("description")) else "") for q in quests))
+    legend = snap.get("legend") or {}
+    if isinstance(legend, Mapping) and legend:
+        epithet = str(legend.get("epithet") or "").strip()
+        deeds = [str(d) for d in (legend.get("deeds") or [])][-3:] if isinstance(legend.get("deeds"), list) else []
+        if epithet or deeds:
+            out.append("The player's legend: " + (f"known as {epithet}" if epithet else "")
+                       + ("; " if epithet and deeds else "") + "; ".join(_clip(d, 60) for d in deeds))
+    return out
+
+
+def _dm_name_match(word: str, names: Sequence[str]) -> str:
+    w = " ".join(str(word or "").split()).strip().lower()
+    if not w:
+        return ""
+    for n in names:
+        if n.lower() == w:
+            return n
+    for n in names:
+        if n.lower().split()[0] == w.split()[0]:
+            return n
+    return ""
+
+
+# Validate final speech, after the director's brief and before voice or memory.
+# The lore database contains named cells, not an exhaustive list of outdoor
+# features. Only rule out port infrastructure in known inland settlements.
+_INLAND = {"whiterun", "falkreath", "markarth", "rorikstead", "ivarstead", "riverwood"}
+_PORT = re.compile(r"\b(?:harbou?rs?|harbou?rfront|docks?|dockside|dockyards?|wharfs?|wharves|quays?|shipyards?|seaports?)\b")
+_NONLOCAL = re.compile(r"\b(?:if|suppose|imagine|would|could|wish|dream|remember|used to|back in|heard about|no|never|without|lack|lacks|not|isn't|aren't|doesn't|don't|hasn't|haven't|build|built|safe haven|safe harbou?r)\b")
+_HERE = re.compile(r"\b(?:here|nearby|local|our|this town|this city|just outside|across the street)\b")
+
+
+def allows_local_geography(text: str, place: str, speaker: str = "") -> bool:
+    from . import world_adapter
+    try:
+        engine = world_adapter.engine()
+    except world_adapter.we.WorldEngineError:
+        return True
+    cell = str(place or "").split(",", 1)[0].strip()
+    town = (engine.town_of(cell) or cell).casefold()
+    towns = {str(t).casefold() for t in engine.towns} | _INLAND
+    if town not in towns:
+        return True
+    for clause in re.split(r"[.!?;\n]", text.casefold().replace("’", "'")):
+        if not clause or _NONLOCAL.search(clause):
+            continue
+        other = any(t != town and t and re.search(r"\b" + re.escape(t) + r"\b", clause)
+                    for t in towns if t in clause)
+        if other:
+            continue  # A trip or comparison with another city is not a local claim.
+        suspect = ""
+        if town in _INLAND:
+            for match in _PORT.finditer(clause):
+                before, after = clause[:match.start()], clause[match.end():]
+                if re.match(r"\s+(?:a |any )?(?:grudge|doubts?|suspicions?|resentment|ill will|secrets?|hopes?|fugitives?|feelings?|wages|pay)\b", after):
+                    continue
+                if (_HERE.search(clause) or town in clause or
+                        re.search(r"\b(?:the|these|those|this|at|near|by|past|along|toward|towards|from|to|on|around)\s+(?:(?:the|old|main|east|west|north|south|city|river|new|busy|outer|inner)\s+)*$", before)):
+                    suspect = match.group()
+                    break
+        # Use explicit location claims only: mentioning a distant palace is legitimate.
+        if not suspect:
+            for name, owner in engine.place_town.items():
+                if len(name) < 5 or name not in clause or name in towns or owner.casefold() == town:
+                    continue
+                if name in {"guard barracks", "hall of the dead", "barracks", "jail", "market", "temple", "cemetery"}:
+                    continue
+                site = re.escape(name.removeprefix("the "))
+                city = re.escape(town)
+                if re.search(rf"\b(?:{city}'s |our |here at |here in )(?:the )?{site}\b|\b{site}\s+(?:is |stands |lies )?(?:here\b|(?:here )?in {city}\b)", clause):
+                    suspect = name
+                    break
+        if suspect:
+            print(f"[DM GEOGRAPHY] {speaker}: rejected local landmark {suspect!r} in {town}")
+            return False
+    return True
+
+
+def direct_scene(
+    world_id: str,
+    cast: Sequence[Mapping[str, Any]],
+    options: Sequence[Mapping[str, Any]],
+    *,
+    llm_call: Callable[[str, str], str],
+    active_cell: str = "",
+    weather: str = "",
+    game_time: str = "",
+    presence: str = "",
+    player_line: str = "",
+    recent_lines: Sequence[str] = (),
+    canon_lookup: Callable[[str, str], Mapping[str, Any] | None] | None = None,
+    public_facts: Sequence[str] = (),
+    casting_beat: str = "",
+) -> dict[str, Any]:
+    """The AI DM directs an overheard scene. options: the World Engine's scene_options for this cast. Returns
+    {"choice", "direction", "story", "beat", "turn", "stakes", "pick", "kind"}, or {"error"} (logged)."""
+    if not options:
+        return _dm_failed("the World Engine gave the DM nothing to choose from")
+    names = [str(a.get("name") or "").strip() for a in cast if str(a.get("name") or "").strip()]
+    brief = [f"Where (everyone is here right now; in the seed, stakes and beat call it 'here', never by name): {active_cell or PROFILE.default_region}" + (f" | Weather: {weather}" if weather else "")
+             + (f" | Time: {game_time}" if game_time else ""), "Who is here:"]
+    brief += [_dm_person_line(a, canon_lookup) for a in cast]
+    if public_facts:
+        brief.append("Public events: " + " ".join(public_facts))
+    brief += _dm_campaign(world_id, active_cell)
+    from .wiki_lore import brief_lines as _wiki_brief  # the DM reads the wiki (user, 2026-12-15); only names go out
+    brief += _wiki_brief("skyrimle", names, active_cell)
+    if player_line:
+        brief.append(f"The player just said to them: \"{_clip(player_line, 200)}\"")
+    said = [ln for ln in recent_lines if str(ln).strip()][-6:]
+    if said:
+        brief.append("Said here recently (never repeat it):\n" + "\n".join(f"  {_clip(s, 140)}" for s in said))
+    if casting_beat:
+        brief.append(f"Casting note: {_clip(casting_beat, 200)}")
+    brief.append("What the world says they could talk about:")
+    for i, opt in enumerate(options, 1):
+        brief.append(f"{i}. [{opt.get('kind')}] {opt.get('premise')}" + (f" ({opt.get('note')})" if opt.get("note") else ""))
+    story_n = next((i for i, o in enumerate(options, 1) if o.get("kind") == "new_story"), 0)
+    rivals = options[story_n - 1].get("rivals", ()) if story_n else ()
+    kinds = ", ".join(k for k in _DM_STORY_KINDS if k != "rivalry" or rivals)
+    story_rule = (f" Option {story_n} starts a NEW small, personal storyline: choose it only when no other option has "
+                  f"something real at stake. Use the speakers' listed roles and interests. Never invent a trade "
+                  f"or shared history. Start with a request or offer made now. Then fill story_kind ({kinds}), "
+                  "story_between (the two names) and story_seed (one sentence naming the concrete thing that starts it: "
+                  "what is owed, promised, broken, said or won, and between whom).") if story_n else ""
+    system = (
+        f"You are the AI Dungeon Master of a living {PROFILE.prompt_game_name}. You direct the overheard scene below the "
+        "way a great tabletop DM runs a table: every scene has a reason to happen and something at stake, and "
+        "storylines build over several scenes to a payoff. Pacing: mostly everyday life with real stakes; let open "
+        "storylines build (build, clash, reveal, payoff) and resolve; give a breather after a payoff. Never repeat what "
+        "was said here recently.\n"
+        f"Choose the option that makes the best scene right now, by its number.{story_rule}\n"
+        "An exchange is a chance for different opinions, affection or dry humor. Keep the chosen question "
+        "specific. Give each person a different reason to care. Never turn a landmark into evidence of "
+        "trouble or use vague reports, disturbances or general unease as a plot. "
+        "Then direct it: stakes (one sentence: what is at stake in this talk), wants (one line per speaker, "
+        "\"Name: what they want from this talk\"), turn (build, clash, reveal, payoff or breather), beat (one sentence "
+        "under 30 words: how the scene moves from its first line to its last).\n"
+        "Use only the facts given. Small personal details are fine. Never invent deaths, attacks, thefts, "
+        f"disappearances or quest outcomes. {_dm_presence_rule(presence, player_line)}\n"
+        'Return ONLY JSON: {"pick": 1, "story_kind": "", "story_between": [], "story_seed": "", "stakes": "", '
+        '"wants": ["Name: what they want"], "turn": "build", "beat": ""}'
+    )
+    try:
+        raw = llm_call(system, "\n".join(brief))
+    except Exception as exc:
+        if exc.__class__.__name__ == "StreamStopped":
+            raise
+        return _dm_failed(f"the model call failed: {exc or exc.__class__.__name__}")
+    parsed = _parse_dm_director_json(raw or "")
+    if not parsed:
+        return _dm_failed(f"the model returned no usable JSON: {_clip(raw, 160)!r}")
+    try:
+        pick = int(parsed.get("pick"))
+    except (TypeError, ValueError):
+        return _dm_failed(f"the model picked no option: {_clip(raw, 160)!r}")
+    if not 1 <= pick <= len(options):
+        return _dm_failed(f"the model picked option {pick}, but there are {len(options)}")
+    opt = options[pick - 1]
+    stakes, beat = _clip(parsed.get("stakes") or "", 220), _clip(parsed.get("beat") or "", 240)
+    if not stakes or not beat:
+        return _dm_failed(f"the model gave no stakes or no beat: {_clip(raw, 160)!r}")
+    wants: list[str] = []
+    for item in parsed.get("wants") or []:
+        if isinstance(item, Mapping):
+            item = f"{item.get('who') or item.get('name') or ''}: {item.get('want') or ''}"
+        who, sep, want = str(item).partition(":")
+        match = _dm_name_match(who, names)
+        if match and sep and want.strip():
+            wants.append(f"{match.split()[0]} wants: {_clip(want.strip(), 150)}")
+        else:
+            print(f"[DM DIRECTOR] left out a want that names nobody in this scene: {_clip(item, 100)!r}")
+    turn_raw = str(parsed.get("turn") or "").strip().lower()
+    turn = _DM_TURNS.get(turn_raw, "")
+    if turn_raw and not turn:
+        print(f"[DM DIRECTOR] left out a turn the DM does not use: {turn_raw!r}")
+    story = None
+    if opt.get("kind") == "new_story":
+        kind = str(parsed.get("story_kind") or "").strip().lower()
+        seed = _clip(parsed.get("story_seed") or "", 200)
+        if kind not in _DM_STORY_KINDS:
+            return _dm_failed(f"the DM may not start a {kind!r} storyline")
+        if not seed:
+            return _dm_failed("the DM started a storyline without saying what starts it")
+        if _DM_BIG_EVENT.search(seed):
+            return _dm_failed(f"the storyline seed is a big event, which only the game may start: {seed!r}")
+        between_raw = [str(x) for x in (parsed.get("story_between") or []) if str(x).strip()]
+        if not between_raw and len(names) == 2:
+            between_raw = list(names)  # a two-person scene: the storyline can only be between them
+        between = [_dm_name_match(b, names) for b in between_raw[:2]]
+        if len(between) != 2 or not all(between) or between[0] == between[1]:
+            return _dm_failed(f"the storyline must be between two people in this scene, not {between_raw!r}")
+        if kind == "rivalry" and not any({a, b} == set(between) for a, b, _ in rivals):
+            return _dm_failed(f"no eligible shared trade for a rivalry between {between!r}")
+        story = {"kind": kind, "seed": seed, "between": between}
+    _stage = re.search(
+        r"\b(slams?|slammed|drops?|dropped|chops?|chopping|stabs?|stabbed|throws?|threw|grabs?|grabbed|"
+        r"hits?|swings?|swung|shoves?|shoved|wedges?|wedged|smashes?|smashed)\b",
+        beat, re.I)
+    if _stage:
+        # A beat that stages a physical action (an ingot slammed on a counter, a blade swung)
+        # was spoken back by every person in the room. The turn stays. The staged action does not.
+        print(f"[DM DIRECTOR] beat was a stage direction and was not given to the speakers: {beat!r}")
+        beat = {
+            "clash": "One of them pushes, and the other refuses to give way.",
+            "build": "One of them adds a detail the other did not want said.",
+            "reveal": "One of them admits the part they had been holding back.",
+            "payoff": "They settle it, and neither pretends the matter is smaller than it is.",
+            "breather": "The heat drops, and one of them says what is still unfinished.",
+        }.get(turn, "One of them presses, and the other answers from their own work.")
+        wants = [w for w in wants if not re.search(
+            r"\b(ingot|anvil|ore|forge|slam|chop|stab|blade|sword)\b", w, re.I)]
+    direction = [f"Stakes: {stakes}"] + wants + ["How it moves" + (f" ({turn})" if turn else "") + f": {beat}"]
+    if opt.get("kind") == "weather":
+        # The director chooses the topic and turn. Its free-form stakes are
+        # not evidence of local incidents or threats in an everyday scene.
+        beat = {
+            "clash": "Disagree about which time of day makes the work easiest and explain why.",
+            "build": "Compare how the conditions affect the same everyday task.",
+            "reveal": "Explain one practical reason for a preference about working at this hour.",
+            "payoff": "Settle on a practical way to make the work easier.",
+        }.get(turn, "Trade opinions about working at this hour and end on a dry observation.")
+        stakes = "Comfort or convenience during ordinary work."
+        direction = [beat]
+    print(f"[DM DIRECTOR] scene: option {pick} of {len(options)} [{opt.get('kind')}]"
+          + (f", new {story['kind']} storyline: {story['seed']}" if story else "") + f" | {turn or '-'} | {beat}")
+    return {"choice": opt.get("topic"), "direction": direction, "story": story, "beat": beat, "turn": turn,
+            "stakes": stakes, "pick": pick, "kind": opt.get("kind")}
+
+
+def direct_remark(
+    world_id: str,
+    speaker: Mapping[str, Any],
+    options: Sequence[Mapping[str, Any]],
+    *,
+    llm_call: Callable[[str, str], str],
+    active_cell: str = "",
+    weather: str = "",
+    game_time: str = "",
+    presence: str = "",
+    dm_cue: str = "",
+    recent_remarks: Sequence[str] = (),
+    canon_lookup: Callable[[str, str], Mapping[str, Any] | None] | None = None,
+    public_facts: Sequence[str] = (),
+    suggestion: str = "",
+) -> dict[str, Any]:
+    """The AI DM directs one solo remark. options: the World Engine's bark_options for this person. Returns
+    {"choice", "angle", "pick"}, or {"error"} (logged)."""
+    if not options:
+        return _dm_failed("the World Engine gave the DM nothing to choose from for this remark")
+    name = str(speaker.get("name") or "someone")
+    short = name.split()[0]
+    brief = [f"Where (everyone is here right now; in the seed, stakes and beat call it 'here', never by name): {active_cell or PROFILE.default_region}" + (f" | Weather: {weather}" if weather else "")
+             + (f" | Time: {game_time}" if game_time else ""), "Who speaks:", _dm_person_line(speaker, canon_lookup)]
+    if public_facts:
+        brief.append("Public events: " + " ".join(public_facts))
+    brief += _dm_campaign(world_id, active_cell)[:2]
+    if dm_cue:
+        brief.append(f"Scene cue: {_clip(dm_cue, 200)}")
+    said = [r for r in recent_remarks if str(r).strip()][-3:]
+    if said:
+        brief.append("Their last remarks (never repeat them): " + " | ".join(_clip(r, 120) for r in said))
+    if suggestion:
+        brief.append(f"An idea you may use: {_clip(suggestion, 160)}")
+    brief.append("What the world says they could remark on:")
+    for i, opt in enumerate(options, 1):
+        brief.append(f"{i}. [{opt.get('kind')}] {short} {str(opt.get('instruction') or '').rstrip('.')}")
+    system = (
+        f"You are the AI Dungeon Master of a living {PROFILE.prompt_game_name}. One person is about to say something aloud "
+        "on their own. Choose a different subject from the recent remarks. Follow the selected option closely. "
+        "Give a private opinion or a small dilemma, not a description of gestures. A person's job need not "
+        "explain their tastes. Pick what it is about (an option number) and give the angle that makes it worth hearing: one "
+        "sentence under 25 words, specific to this person and this moment. Use only the facts given; small personal "
+        f"details are fine; never invent deaths, attacks, thefts or quest outcomes. {_dm_presence_rule(presence, '')}\n"
+        'Return ONLY JSON: {"pick": 1, "angle": ""}'
+    )
+    try:
+        raw = llm_call(system, "\n".join(brief))
+    except Exception as exc:
+        if exc.__class__.__name__ == "StreamStopped":
+            raise
+        return _dm_failed(f"the model call for {name}'s remark failed: {exc or exc.__class__.__name__}")
+    parsed = _parse_dm_director_json(raw or "")
+    if not parsed:
+        return _dm_failed(f"the model returned no usable JSON for {name}'s remark: {_clip(raw, 160)!r}")
+    try:
+        pick = int(parsed.get("pick"))
+    except (TypeError, ValueError):
+        return _dm_failed(f"the model picked no option for {name}'s remark: {_clip(raw, 160)!r}")
+    if not 1 <= pick <= len(options):
+        return _dm_failed(f"the model picked option {pick} for {name}'s remark, but there are {len(options)}")
+    angle = _clip(parsed.get("angle") or "", 200)
+    if not angle:
+        return _dm_failed(f"the model gave no angle for {name}'s remark: {_clip(raw, 160)!r}")
+    print(f"[DM DIRECTOR] remark by {name}: option {pick} of {len(options)} [{options[pick - 1].get('kind')}] | {angle}")
+    return {"choice": options[pick - 1], "angle": angle, "pick": pick}
+
+
 def build_listen_dm_direction(
     world_id: str,
     active_cell: str,
@@ -1358,7 +1720,7 @@ def build_listen_dm_direction(
         lines.append("## Game Master Direction")
         lines.append(f"- Active Scene Beat{action_label}: {clean_beat}")
         lines.append(
-            f"- Anti-Stale Rule: Commit to this beat with sharp, specific {LORE.BARK_WORLD} details—NEVER repeat or rephrase earlier dialogue and NEVER fall back on generic weather small talk."
+            "- Use this beat when it fits the supplied facts. Develop a fresh reply through the speakers’ work, motives, or disagreement."
         )
     dm_state = snap["dm_state"]
     mood = str(dm_state.get("mood") or "").strip()
@@ -1382,7 +1744,7 @@ def build_listen_dm_direction(
             f"though {', '.join(clean_witnesses[:4])} saw someone pass through this area moments ago; never greet or address an unseen listener."
         )
     else:
-        lines.append("- Scene Direction: Talk naturally among yourselves about whatever is really on their minds today: their own work, family, the town, the weather, news or a rivalry. Money, prices and debts only if their own lore is about that—completely unaware of any hidden listener.")
+        lines.append("- Scene Direction: Talk naturally among yourselves about whatever is really on their minds today: their own work, family, the town, the weather, news or a rivalry—completely unaware of any hidden listener.")
     return "\n".join(lines)
 
 

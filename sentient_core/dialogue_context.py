@@ -62,8 +62,11 @@ def _npc_mind_shape(out, speaker, observation, memory, action_log):
     m, npc = _npc_mind_npc(speaker, observation)
     if m is None:
         return out
-    entries = [str(e) for e in (action_log or {}).get("short_term") or []]
-    return _npc_mind.safe(m.shape_prompt, out, npc, memory, entries, _cell(observation), default=out)
+    # The legacy action log contains unscoped strings, not witness receipts.
+    # Passing it into shape_prompt/sync_events would relabel remote historic
+    # entries as events in the current cell. Actor memory and known gossip
+    # remain supplied by the existing NPC mind itself.
+    return _npc_mind.safe(m.shape_prompt, out, npc, memory, (), _cell(observation), default=out)
 
 
 def _npc_mind_turn(speaker, observation, turn):
@@ -73,6 +76,21 @@ def _npc_mind_turn(speaker, observation, turn):
     facts = _npc_mind.safe(m.turn_knowledge, npc, turn.text, default=[]) or []
     return ["### What you know that bears on this (use only what fits; you may be unsure)"] + facts if facts else []
 # --- end npc-engine ---
+
+# --- world-engine: Sentient World Engine hook (stamped by "Sentient World Engine/stamp_world.py") ---
+
+def _world_mind(speaker, observation):
+    """World Engine: what is on this NPC's mind in the living world (stamped by stamp_world.py)."""
+    from sentient_core import world_adapter as _world
+    if speaker.is_creature or not speaker.name:
+        return []
+    target = observation.get("target") if isinstance(observation.get("target"), dict) else {}
+    try:
+        return _world.mind_block_active({**target, "name": speaker.name, "id": speaker.npc_id})
+    except Exception as exc:
+        _world.we.log_error(f"'on your mind' for {speaker.name}", exc)
+        return []
+# --- end world-engine ---
 
 from game_lore import LORE
 from sentient_game_profile import PROFILE
@@ -479,9 +497,10 @@ def situation_groups(
         groups.add("greeting")
     remembered = " ".join([str(memory.get("long_term_summary") or ""), *map(str, memory.get("intermediate_chunks") or [])])
     disposition = _int(target.get("disposition"))
-    if GROUP_WORDS["romance"].search(remembered) or (
-        _key(target.get("gender")) == "female" and history and (disposition is None or disposition >= 50)
-    ):
+    is_child = "child" in " ".join([_key(target.get("race")), _key(target.get("class")), _key((speaker.canon or {}).get("race"))])
+    if is_child:
+        groups.discard("romance")
+    elif GROUP_WORDS["romance"].search(remembered) or (disposition is None or disposition >= 40):
         groups.add("romance")
     return groups
 
@@ -677,21 +696,14 @@ def _recent_events(action_log: Mapping[str, Any], speaker_name: str) -> List[str
 
 
 def _happenings(action_log: Mapping[str, Any], quest_log: Mapping[str, Any], speaker_name: str) -> List[str]:
-    lines: List[str] = []
-    events = _recent_events(action_log, speaker_name)
-    if events:
-        lines.append("### Recent events here (background, mention only if it fits)")
-        lines += [f"- {_clip(event, LIMITS['event_chars'])}" for event in events]
-    deeds = str(action_log.get("long_term_summary") or "").strip()
-    if deeds:
-        lines += ["### What people say the player has done (rumors, background)", _clip(deeds, LIMITS["deeds_chars"])]
-    journal = [str(chunk).strip() for chunk in quest_log.get("intermediate_chunks") or []]
-    journal += [entry[8:].strip() for entry in quest_log.get("short_term") or [] if isinstance(entry, str) and entry.startswith("Journal:")]
-    journal = _unique(journal)[-LIMITS["journal"]:]
-    if journal:
-        lines.append("### The player's quest journal (background only; do not steer the talk to it)")
-        lines += [f"- {_clip(entry, LIMITS['journal_chars'])}" for entry in journal]
-    return lines
+    """Private global player history is not actor-scoped evidence.
+
+    The current game's journal and action chronicle lack per-event witness or
+    briefing identity. They stay out of the NPC context, rather than merely
+    being marked "background." The caller already supplies actor memory and
+    separately verified public world state.
+    """
+    return []
 
 
 # --------------------------------------------------------------------------- conversation
@@ -708,7 +720,8 @@ def _facts(observation: Mapping[str, Any], action_log: Mapping[str, Any], speake
         "bounty": _int(player.get("bounty")),
         "earshot": sorted(person["name"] for person in people if person["earshot"] and not person["dead"]),
         "dead": sorted(person["name"] for person in people if person["dead"]),
-        "events": _recent_events(action_log, speaker_name),
+        # No source/witness qualification in these global action strings.
+        "events": [],
     }
 
 
@@ -753,6 +766,52 @@ def _changes(before: Mapping[str, Any], after: Mapping[str, Any], *, items: bool
     return ["### What changed since you last spoke"] + lines if lines else []
 
 
+def _quest_progress(world: Mapping[str, Any]) -> list[Mapping[str, Any]]:
+    quests = world.get("quest_progress")
+    return [quest for quest in quests if isinstance(quest, Mapping)] if isinstance(quests, list) else []
+
+
+def _relevant_quest_lines(world: Mapping[str, Any] | None, player_remark: str) -> list[str]:
+    """A title in the player's utterance does not disclose their private stage.
+
+    A relevant speaker can already answer from their own record knowledge or
+    memories. The raw player quest snapshot does not enumerate witnesses, so
+    omit non-public state until a real actor-qualified receipt is available.
+    Public civil war/hold state is the separate public_world_state contract.
+    """
+    return []
+
+
+def public_world_state(world: Mapping[str, Any] | None, location: str) -> list[str]:
+    if not isinstance(world, Mapping):
+        return []
+    facts = []
+    war = next((quest for quest in _quest_progress(world)
+                if str(quest.get("editor_id") or "").casefold() == "cwobj"), None)
+    if war and (war.get("status") == "completed" or war.get("stage") == 255):
+        side = world.get("civil_war_side")
+        if side in ("Imperial", "Stormcloak"):
+            facts.append(f"The Civil War ended in a {side} victory.")
+        else:
+            facts.append("The Civil War campaign is over.")
+        facts.append("Speak of the campaign as past. Discuss an aftermath that fits the current place and game state.")
+    ownership = world.get("hold_ownership")
+    if isinstance(ownership, Mapping):
+        place = location.strip().casefold().removesuffix(" (interior)")
+        local_holds = {
+            "whiterun gate": "Whiterun", "the bannered mare": "Whiterun", "bannered mare": "Whiterun",
+            "solitude": "Haafingar", "markarth": "The Reach", "morthal": "Hjaalmarch",
+            "dawnstar": "The Pale", "riften": "The Rift", "windhelm": "Eastmarch",
+        }
+        hold = local_holds.get(place, "")
+        if not hold:
+            hold = next((key for key in ownership if place in (key.casefold(), key.casefold() + " hold")), "")
+        owner = ownership.get(hold)
+        if owner in ("Imperial", "Stormcloak"):
+            facts.append(f"The current game records {hold} under {owner} control.")
+    return facts
+
+
 def start_context(
     speaker: Speaker,
     observation: Mapping[str, Any],
@@ -795,6 +854,9 @@ def start_context(
         "- Respond to what the player just said or did. Use relevant memories without recapping them or "
         "reusing earlier lines. Let your trade, loyalties, and experience shape your words. If you cannot "
         "confirm a route, quest outcome, or reward, say what you do know and leave the rest uncertain.",
+        "- Knowledge boundary: indexed schedules and placements are not live events. Do not invent a "
+        "rumor, crime, debt, injury, order, current occupant, task, or reward. Current game state takes "
+        "precedence over older memories. Opinions or intentions are fine when clearly phrased as such.",
     ]
     if str(custom_prompt or "").strip():
         out += ["", "### Custom Mod Instructions", str(custom_prompt).strip()]
@@ -804,6 +866,12 @@ def start_context(
     if lore:
         out += ["", "## The world", lore]
     out += ["", "## Who you are"] + _card(speaker, target, configs, trade)
+    world_progress = observation.get("world_progress")
+    public_facts = public_world_state(world_progress, _cell(observation))
+    if public_facts:
+        out += ["", "## Current public events (game state takes precedence over old memories)"]
+        out += [f"- {fact}" for fact in public_facts]
+    out += _relevant_quest_lines(world_progress, turn.text)
     remembered = _memory_lines(memory)
     if remembered:
         out += ["", "## What you remember"] + remembered
@@ -814,8 +882,9 @@ def start_context(
     if situation:
         out += ["", "## Also for this conversation"] + situation
     return DialogueContext(
-        system_prompt="\n".join(_npc_mind_shape(out, speaker, observation, memory, action_log)).strip(),  # npc-engine
-        groups=groups, facts=_facts(observation, action_log, speaker.name)
+        system_prompt="\n".join(_npc_mind_shape(out, speaker, observation, memory, action_log)
+                                + _world_mind(speaker, observation)).strip(),  # npc-engine + world-engine
+        groups=groups, facts={**_facts(observation, action_log, speaker.name), "public_world_state": public_facts}
     )
 
 
@@ -837,6 +906,11 @@ def continue_context(
         lines += _inventory_blocks(observation)
     facts = _facts(observation, action_log, speaker.name)
     lines += _changes(context.facts, facts, items="trade" in context.groups)
+    public_facts = public_world_state(observation.get("world_progress"), _cell(observation))
+    if public_facts != context.facts.get("public_world_state", []):
+        lines += [f"- Current public state: {fact}" for fact in public_facts]
+    facts["public_world_state"] = public_facts
+    lines += _relevant_quest_lines(observation.get("world_progress"), turn.text)
     lines += _npc_mind_turn(speaker, observation, turn)  # npc-engine: facts for what was just asked
     context.groups |= groups
     context.facts = facts
@@ -976,11 +1050,7 @@ def _mod_directions(
 
 
 def player_identity_line(player: Mapping[str, Any] | None) -> str:
-    """Who the player character is, so a line that names them never guesses their sex.
-
-    2026-12-07 (New Vegas): two NPCs overheard in Primm called the player, Booska, "that woman"; Booska is a man. The
-    scene prompt carried the player's deeds by name but never said who the player is.
-    """
+    """Historical private example omitted from QA package."""
     if not isinstance(player, Mapping):
         return ""
     name = str(player.get("name") or "").strip()
@@ -1007,13 +1077,24 @@ def build_listen_scene_prompt(
     stealth_context: str | None = None,
     participant_relationships: str | None = None,
     player_identity: str = "",
+    world_progress: Mapping[str, Any] | None = None,
+    active_cell: str = "",
 ) -> str:
     """Lean, prefix-friendly prompt for overheard and radiant NPC scenes in the active game."""
+    # Untyped records/quest logs cannot establish shared audience knowledge. Actual
+    # place observations and per-actor evidence are supplied through scoped context.
+    action_log, quest_log, db_ref_entries, custom_lore_entries = {}, {}, [], []
     names = [str(name).strip() for name in (npc_names or ()) if str(name).strip()][: LISTEN_LIMITS["participants"]]
     solo = len(names) == 1
 
     # Static prefix first so local llama-server KV cache stays hot across listen turns.
     out: List[str] = list(LISTEN_SOLO_RULES if solo else LISTEN_MULTI_RULES)
+    out.append(
+        "- Facts boundary: use supplied local records, observed events and the speaker's own knowledge. "
+        "A static placement or schedule is not evidence that the event happened. Do not introduce "
+        "a new debt, raid, crime, task or outcome as fact. When evidence is thin, make the exchange "
+        "a practical decision, a preference, or a question tied to the speaker's actual occupation."
+    )
     out.append(
         "- Give each speaker a distinct stake in the topic. Build on what was just said or what the speaker "
         "is doing. Let characters disagree or admit uncertainty, and treat local gossip as rumor."
@@ -1038,6 +1119,11 @@ def build_listen_scene_prompt(
             "- Discuss the player only when a speaker has a grounded reason, such as a witnessed deed or a "
             "recent direct exchange. Otherwise, let the NPCs talk about their own lives.",
         ))
+
+    public_facts = public_world_state(world_progress, active_cell)
+    if public_facts:
+        out += ["", "## Current public events (game state takes precedence over old memories)"]
+        out += [f"- {fact}" for fact in public_facts]
 
     out += ["", "## Privacy & Perception"]
     stealth_clean = str(stealth_context or "").strip()
@@ -1099,30 +1185,9 @@ def build_listen_scene_prompt(
     if mod_dirs:
         out += ["", "## Mod Guidelines", *mod_dirs]
 
-    recent_actions = _extract_recent_actions(
-        action_log,
-        limit_count=LISTEN_LIMITS["events"],
-        limit_chars=LISTEN_LIMITS["event_chars"],
-    )
-    deeds = (
-        _clip(action_log.get("long_term_summary"), LISTEN_LIMITS["deeds_chars"])
-        if isinstance(action_log, Mapping) and str(action_log.get("long_term_summary") or "").strip()
-        else ""
-    )
-    if recent_actions or deeds:
-        out += ["", "## Recent Events"]
-        out.extend(f"- {act}" for act in recent_actions)
-        if deeds:
-            out.append(f"- Local chronicle: {deeds}")
-
-    journal_lines = _extract_journal_lines(
-        quest_log,
-        limit_count=LISTEN_LIMITS["journal"],
-        limit_chars=LISTEN_LIMITS["journal_chars"],
-    )
-    if journal_lines:
-        out += ["", "## Quest Context"]
-        out.extend(f"- {entry}" for entry in journal_lines)
+    # No legacy global quest or action logs in the joint NPC scene. Their
+    # actor-specific memories and public world facts are already carried in
+    # participant_sheets and the scoped public-state section above.
 
     db_refs = [
         _clip(entry, LISTEN_LIMITS["lore_chars"])

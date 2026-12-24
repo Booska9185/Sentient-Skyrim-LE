@@ -74,6 +74,9 @@ constexpr std::uintptr_t kScriptMarkTemp = 0x00451D20;
 constexpr std::uintptr_t kScriptSetText = 0x00514420;
 constexpr std::uintptr_t kScriptCompileAndRun = 0x00515D60;
 constexpr std::uintptr_t kScriptDtor = 0x005166B0;
+constexpr std::uintptr_t kRuntimeDynamicCast = 0x00F51DAE; // skse 1.07.03 GameRTTI.cpp:3
+constexpr std::uintptr_t kRttiTESForm = 0x0123B000;        // skse 1.07.03 GameRTTI.cpp:231
+constexpr std::uintptr_t kRttiTESFullName = 0x0123B0D8;    // skse 1.07.03 GameRTTI.cpp:11
 }  // namespace addr
 
 enum FormType : std::uint8_t {
@@ -310,6 +313,21 @@ std::uint8_t FormTypeOf(const void* form) {
 std::string FormFullName(void* form) {
     if (!form) return "";
     try {
+        // In TESV.exe 1.9.32, TESForm::GetFullName (vtbl[0x2C]) returns nullptr on item/faction/quest forms;
+        // match SKSE 1.07.03 PapyrusForm::GetName / TESV GetName (0x00452300) via Runtime_DynamicCast to TESFullName.
+        using RuntimeDynamicCastFn = void* (__cdecl*)(void*, std::uint32_t, const void*, const void*, std::uint32_t);
+        auto dynCast = reinterpret_cast<RuntimeDynamicCastFn>(addr::kRuntimeDynamicCast);
+        if (void* full = dynCast(form, 0, reinterpret_cast<const void*>(addr::kRttiTESForm),
+                                 reinterpret_cast<const void*>(addr::kRttiTESFullName), 0)) {
+            const char* direct = *reinterpret_cast<const char* const*>(static_cast<const std::uint8_t*>(full) + 0x04);
+            std::string out = SafeStr(direct);
+            if (!out.empty()) return out;
+            void** fvtbl = *reinterpret_cast<void***>(full);
+            if (fvtbl && fvtbl[5]) {
+                out = SafeStr(reinterpret_cast<ThisStrFn>(fvtbl[5])(full));
+                if (!out.empty()) return out;
+            }
+        }
         void** vtbl = *reinterpret_cast<void***>(form);
         auto fn = reinterpret_cast<ThisStrFn>(vtbl[0x2C]);
         return SafeStr(fn(form));

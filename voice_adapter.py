@@ -28,7 +28,11 @@ from voice_core import (
     normalize_transcript,
 )
 
-_ROOT = Path(__file__).resolve().parent
+_ROOT = Path(os.environ.get("SENTIENT_GAME_ROOT") or Path(__file__).resolve().parent)
+_vad_lib = _ROOT / "voice_core" / "_webrtc"
+if _vad_lib.is_dir() and str(_vad_lib) not in sys.path:
+    sys.path.append(str(_vad_lib))
+_capture_context = threading.local()
 VOICE_CONFIG: dict[str, object] = {
     "enabled": True,
     "mic_enabled": True,
@@ -609,11 +613,14 @@ def transcribe_audio(audio_path: str) -> str:
     if not source.is_file():
         raise VoiceServiceUnavailableError(f"toggle-to-talk recording is unavailable: {source}")
 
-    body, content_type = _encode_multipart(
-        source.name,
-        source.read_bytes(),
-        {"language": _config.whisper.language, "response_format": "json"},
-    )
+    fields = {"language": _config.whisper.language, "response_format": "json"}
+    classified = getattr(_capture_context, "classified", None) == source
+    _capture_context.classified = None
+    if classified:
+        # Whisper's second VAD can discard the entire WebRTC-approved utterance.
+        # Leave server defaults intact for push-to-talk and RMS-only capture.
+        fields["vad"] = "false"
+    body, content_type = _encode_multipart(source.name, source.read_bytes(), fields)
     url = _config.whisper.service_url.rstrip("/") + "/inference"
     raw = ""
     for attempt in range(2):
@@ -638,13 +645,16 @@ def transcribe_audio(audio_path: str) -> str:
     try:
         parsed = json.loads(raw)
         if isinstance(parsed, dict):
+            if "text" not in parsed:
+                raise VoiceServiceUnavailableError("Whisper response lacks the text field")
             text_raw = str(parsed.get("text") or "")
     except ValueError:
         pass
 
     transcript = normalize_transcript(text_raw)
     if not transcript:
-        raise VoiceServiceUnavailableError("whisper-server returned an empty transcript")
+        gate = "local WebRTC" if classified else "server default"
+        raise VoiceServiceUnavailableError(f"whisper-server returned an empty transcript (VAD={gate}, file={source.name})")
     return transcript
 
 
@@ -794,6 +804,14 @@ def listen_for_speech_auto_vad(
         ]
 
     sample_rate = 16000
+    # RMS measures loudness alone. Classify the PCM before reporting an interruption.
+    _capture_context.classified = None
+    try:
+        import webrtcvad
+        detector = webrtcvad.Vad(2)
+    except (ImportError, OSError):
+        detector = None
+    frame_bytes = sample_rate // 50 * 2  # 20 ms, signed mono PCM16
     chunk_ms = 100
     chunk_samples = (sample_rate * chunk_ms) // 1000
     chunk_bytes = chunk_samples * 2
@@ -862,6 +880,12 @@ def listen_for_speech_auto_vad(
                 samples = struct.unpack(f"<{n_short}h", raw_pcm[: n_short * 2])
                 rms = (sum(s * s for s in samples) / max(1, n_short)) ** 0.5
                 total_chunks += 1
+                voiced = True
+                if detector is not None:
+                    votes = sum(detector.is_speech(raw_pcm[j:j + frame_bytes], sample_rate)
+                                for j in range(0, len(raw_pcm) - frame_bytes + 1, frame_bytes))
+                    voiced = votes >= 3
+
 
                 if not speech_started:
                     pre_roll.append(raw_pcm)
@@ -871,7 +895,7 @@ def listen_for_speech_auto_vad(
                         noise_floor = max(10.0, float(sorted(noise_samples)[len(noise_samples) // 2]))
                     threshold = max(110.0, min(1400.0, noise_floor * 3.0 + 60.0))
                     start_threshold_used = threshold
-                    if rms >= threshold:
+                    if voiced and rms >= threshold:
                         speech_trigger_count += 1
                         if speech_trigger_count >= 2:
                             speech_started = True
@@ -891,14 +915,14 @@ def listen_for_speech_auto_vad(
                             noise_floor = max(10.0, 0.7 * noise_floor + 0.3 * rms)
                         elif rms < noise_floor * 1.5:
                             noise_floor = 0.95 * noise_floor + 0.05 * rms
-                    if total_chunks >= max_wait_chunks:
+                    if not speech_started and total_chunks >= max_wait_chunks:
                         break
                 else:
                     recorded_chunks.append(raw_pcm)
                     speech_chunks += 1
                     end_threshold = max(60.0, min(1000.0, noise_floor * 1.8 + 30.0))
                     end_threshold_used = end_threshold
-                    if rms < end_threshold:
+                    if not voiced or rms < end_threshold:
                         silence_chunks += 1
                         if silence_chunks >= silence_chunks_needed:
                             break
@@ -915,6 +939,8 @@ def listen_for_speech_auto_vad(
             except Exception:
                 pass
 
+        if _cancel_listen_event.is_set():
+            return None
         if not speech_started or len(recorded_chunks) < 4:
             print(
                 f"[AI VOICE] VAD: no speech detected (loudest {peak_waiting_rms} RMS, needed "
@@ -934,6 +960,8 @@ def listen_for_speech_auto_vad(
             wf.setsampwidth(2)
             wf.setframerate(sample_rate)
             wf.writeframes(b"".join(recorded_chunks))
+        if detector is not None:
+            _capture_context.classified = target.resolve()
         return str(target)
 
 

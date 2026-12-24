@@ -72,22 +72,23 @@ def _parse_item_tags(tag_pattern: str, reply_text: str) -> list[tuple[str, int]]
     """Parse ``[TAG: count item]``, ``[TAG: item, count]``, or ``[TAG: item]`` tags."""
     items: list[tuple[str, int]] = []
     raw_matches = re.findall(
-        r"\[\s*(?:" + tag_pattern + r")\s*:\s*([^\]]+?)\s*\]",
+        r"\[\s*(?:" + tag_pattern + r")\s*:\s*([^\]]*?)\s*\]",
         reply_text,
         re.IGNORECASE,
     )
     for raw_arg in raw_matches:
         arg = raw_arg.strip()
         if not arg:
+            items.append(("", 0))
             continue
         # Pattern 1: Count first: [TAG: 10 Caps001] or [TAG: 10, Caps001]
-        m_count_first = re.match(r"^(\d+)[\s,:]+(.+)$", arg)
+        m_count_first = re.match(r"^([+-]?\d+)[\s,:]+(.+)$", arg)
         if m_count_first:
             count = int(m_count_first.group(1))
             item_name = m_count_first.group(2)
         else:
             # Pattern 2: Item first: [TAG: item_id, count] / [TAG: item_id: count] / [TAG: item_id count] / [TAG: item_id]
-            m_item_count = re.match(r"^(.+?)(?:\s*[,:]\s*|\s+)(\d+)$", arg)
+            m_item_count = re.match(r"^(.+?)(?:\s*[,:]\s*|\s+)([+-]?\d+)$", arg)
             if m_item_count:
                 item_name = m_item_count.group(1)
                 count = int(m_item_count.group(2))
@@ -95,8 +96,7 @@ def _parse_item_tags(tag_pattern: str, reply_text: str) -> list[tuple[str, int]]
                 item_name = arg
                 count = 1
         norm_id = _normalize_item_id(item_name)
-        if norm_id and count > 0 and not any(it[0] == norm_id for it in items):
-            items.append((norm_id, count))
+        items.append((norm_id, count))
     return items
 
 
@@ -123,7 +123,6 @@ def process_npc_action_tags(
                 f"[AI CORE SECURITY] Blocked attempt by {speaker} to give "
                 f"protected quest item/artifact: {item_id}"
             )
-            continue
         offered_items.append({"id": item_id, "count": count})
     cleaned = _GIVE_TAG_RE.sub("", cleaned).strip()
 
@@ -135,7 +134,6 @@ def process_npc_action_tags(
                 f"[AI CORE SECURITY] Blocked attempt by {speaker} to request "
                 f"protected quest item/artifact: {item_id}"
             )
-            continue
         requested_items.append({"id": item_id, "count": count})
     cleaned = _REQUEST_TAG_RE.sub("", cleaned).strip()
 
@@ -144,6 +142,72 @@ def process_npc_action_tags(
         print(f"[AI CORE ACTION TAGS] Extracted single-pass engine actions for {speaker}: {engine_actions}")
 
     return cleaned, engine_actions, requested_items, offered_items
+
+
+def validate_trade_proposals(requested_items, offered_items, request_data):
+    """Validate proposal stock/direction against this turn's runtime payload.
+
+    This is only proposal-time evidence, not a transfer receipt. The native
+    executor must still revalidate identities and quantities on acceptance.
+    Missing inventory is unknown, never permission to fabricate stock.
+    """
+    if requested_items and offered_items:
+        return [], [], ["mixed transfer directions cannot be represented by the native accept UI"]
+    if not requested_items and not offered_items:
+        return [], [], []
+    direction = "player_data" if requested_items else "target_data"
+    source = request_data.get(direction) if isinstance(request_data, dict) else None
+    inventory = source.get("inventory") if isinstance(source, dict) else None
+    if not isinstance(inventory, list):
+        return [], [], [f"{direction} inventory unavailable"]
+    proposals = requested_items or offered_items
+
+    def key(v):
+        text = str(v or "").strip().casefold()
+        raw = _normalize_item_id(text)
+        if raw == PROFILE.currency_edid or text == "0x0000000f":
+            return "0000000f"
+        if re.fullmatch(r"(?:0x)?[0-9a-f]{8}", raw):
+            return raw.removeprefix("0x")
+        return raw
+
+    stock = {}
+    for row in inventory:
+        if not isinstance(row, dict):
+            continue
+        aliases = {key(row.get(field)) for field in ("id", "recordId", "formId")} - {""}
+        # Require reported positive integer quantity; never substitute a default.
+        count = row.get("count", row.get("quantity"))
+        if type(count) is not int or count <= 0:
+            continue
+        if any(is_protected_quest_item(a) or is_protected_quest_item("0x" + a) for a in aliases):
+            continue
+        ref = str(row.get("formId") or "").strip().lower().removeprefix("0x")
+        if not re.fullmatch(r"[0-9a-f]{8}", ref) or ref == "00000000":
+            continue
+        if is_protected_quest_item(ref) or is_protected_quest_item("0x" + ref):
+            continue
+        for alias in aliases | {ref}:
+            stock.setdefault(alias, []).append((ref, count, str(row.get("name") or "").strip()))
+
+    validated, used = [], set()
+    for item in proposals:
+        if not isinstance(item, dict):
+            return [], [], ["malformed item proposal"]
+        raw = str(item.get("id") or "").strip()
+        count = item.get("count")
+        identity = key(raw)
+        if not identity or type(count) is not int or not 0 < count <= 100000:
+            return [], [], ["invalid item identity or count"]
+        matches = stock.get(identity, [])
+        if len(matches) != 1 or matches[0][0] in used or matches[0][1] < count:
+            return [], [], [f"{direction}: insufficient, absent, duplicate, or ambiguous stock for {identity}"]
+        if is_protected_quest_item(identity):
+            return [], [], [f"protected item {identity}"]
+        used.add(matches[0][0])
+        validated.append({"id": matches[0][0], "count": count,
+                          "name": matches[0][2] or matches[0][0]})
+    return (validated, [], []) if requested_items else ([], validated, [])
 
 
 SERVICE_ACTIONS: tuple[str, ...] = tuple(LORE.SERVICE_ACTIONS)

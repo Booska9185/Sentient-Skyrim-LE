@@ -151,113 +151,101 @@ class ConversationSessions:
             return len(keys)
 
 
-_SPEAKER_LINE_RE = re.compile(r"^\s*(?:[-*]\s*)?(?:\[([^\]]+)\]|([A-Za-z][A-Za-z0-9' _().-]{0,64}))\s*:\s*(.+)$")
+# Protocol labels may be localized names or instance IDs. Never guess a cast member.
+_SPEAKER_LINE_RE = re.compile(r"^\s*(?:[-*]\s*)?(?:\[([^\]]+)\]|([\w][\w'’ .()#-]{0,127}))\s*:\s*(.+)$")
+_INLINE_SPEAKER_BOUNDARY_RE = re.compile(r"""([.!?]["')\]]*)[ \t]+(?=\[[^\]\r\n]+\]\s*:|[\w][\w'’ .()#-]{0,127}\s*:)""")
+
+
+def _speaker_key(value: Any) -> str:
+    import unicodedata
+    return " ".join(unicodedata.normalize("NFC", str(value or "")).casefold().split())
+
+
+def _speaker_base(value: Any) -> str:
+    return _speaker_key(re.sub(r"\s*\([^)]*\)\s*$", "", str(value or "")))
+
+
+def resolve_roster_speaker(label: Any, participants: Sequence[Mapping[str, Any]]) -> Optional[Mapping[str, Any]]:
+    """Prefer exact IDs, then exact supplied labels/names, then unique role-stripped names.
+    Ambiguity at a stronger tier must not fall through to weaker matching.
+    """
+    key = _speaker_key(label)
+    if not key:
+        return None
+    roster = [p for p in participants if isinstance(p, Mapping)
+              and _speaker_key(p.get("id")) not in ("", "player")]
+
+    def unique(rows):
+        identities = {_speaker_key(p.get("id")) for p in rows}
+        return rows[0] if len(identities) == 1 else None
+
+    exact_id = [p for p in roster if key == _speaker_key(p.get("id"))]
+    if exact_id:
+        return unique(exact_id)
+    exact_label = [p for p in roster if key in (_speaker_key(p.get("name")), _speaker_key(p.get("label")))]
+    if exact_label:
+        return unique(exact_label)
+    base = _speaker_base(key)
+    equivalent = [p for p in roster if base and base == _speaker_base(p.get("name"))]
+    return unique(equivalent) if equivalent else None
 
 
 def parse_multi_speaker_lines(
     reply: str,
     participants: Sequence[Mapping[str, Any]],
+    *,
+    unlabelled_speaker_id: Optional[str] = None,
 ) -> List[Dict[str, Any]]:
-    """Split an NPC-to-NPC conversation reply into named speaker lines.
-
-    Each entry carries ``speaker`` (the NPC's real name, never ``"OVERHEARD"``)
-    and ``text``, plus optional ``speaker_id``, ``race``, and ``gender`` from
-    ``participants`` for 3D voice synthesis and lip-sync.
+    """A single actor or verified director-selected actor can speak without a label.
+    Explicit unknown, ambiguous or unexpectedly reassigned actors cannot.
     """
-    roster: List[Mapping[str, Any]] = [p for p in participants if isinstance(p, Mapping)]
-    default_part = roster[0] if roster else {}
-    default_name = str(default_part.get("name") or default_part.get("id") or "Resident").strip() or "Resident"
-
-    def _base_name(label: str) -> str:
-        return " ".join(re.sub(r"\s*\([^)]*\)\s*", " ", str(label or "")).strip().lower().split())
-
-    def _match_participant(raw_label: str) -> Optional[Mapping[str, Any]]:
-        clean = " ".join(str(raw_label or "").strip().lower().split())
-        if not clean:
-            return None
-        clean_base = _base_name(clean)
-        for p in roster:
-            pname = " ".join(str(p.get("name") or "").strip().lower().split())
-            pid = str(p.get("id") or "").strip().lower()
-            if clean == pname or (pid and clean == pid):
-                return p
-        for p in roster:
-            pname = " ".join(str(p.get("name") or "").strip().lower().split())
-            pbase = _base_name(pname)
-            if pname and (clean in pname or pname in clean):
-                return p
-            if clean_base and pbase and (clean_base == pbase or clean_base in pbase or pbase in clean_base):
-                return p
-        # Fuzzy match minor LLM spelling slips (e.g. "Vodius Nuccius" -> "Vodunius Nuccius")
-        best_p: Optional[Mapping[str, Any]] = None
-        best_ratio = 0.0
-        for p in roster:
-            pname = " ".join(str(p.get("name") or "").strip().lower().split())
-            pbase = _base_name(pname)
-            ratio = max(
-                difflib.SequenceMatcher(None, clean, pname).ratio() if pname else 0.0,
-                difflib.SequenceMatcher(None, clean_base, pbase).ratio() if (clean_base and pbase) else 0.0,
-            )
-            if ratio > best_ratio:
-                best_ratio = ratio
-                best_p = p
-        if best_p is not None and best_ratio >= 0.72:
-            return best_p
-        return None
-
-    def _strip_dup_prefix(text_val: str, speaker_label: str) -> str:
-        out = str(text_val or "").strip()
-        if not out:
-            return ""
-        for cand in (speaker_label, _base_name(speaker_label)):
-            if not cand:
-                continue
-            esc = re.escape(cand.strip())
-            out = re.sub(rf"^(?:\s*\[?{esc}\]?\s*:\s*)+", "", out, flags=re.IGNORECASE).strip()
-        return out.strip('"').strip()
-
+    roster = [p for p in participants if isinstance(p, Mapping)
+              and _speaker_key(p.get("id")) not in ("", "player")]
+    if not roster:
+        return []
+    allowed_plain = (resolve_roster_speaker(unlabelled_speaker_id, roster)
+                     if unlabelled_speaker_id else
+                     roster[0] if len({_speaker_key(p["id"]) for p in roster}) == 1 else None)
+    if unlabelled_speaker_id and allowed_plain is None:
+        print("[NPC ROSTER] rejected invalid director speaker")
+        return []
+    expected = allowed_plain if unlabelled_speaker_id else None
     parsed: List[Dict[str, Any]] = []
-    last_speaker: Dict[str, Any] = {
-        "speaker": default_name,
-        "speaker_id": str(default_part.get("id") or ""),
-        "race": str(default_part.get("race") or ""),
-        "gender": str(default_part.get("gender") or ""),
-    }
-
-    for raw_line in str(reply or "").splitlines():
+    dialogue = _INLINE_SPEAKER_BOUNDARY_RE.sub(r"\1\n", str(reply or ""))
+    for raw_line in dialogue.splitlines():
         line = raw_line.strip()
         if not line:
             continue
         match = _SPEAKER_LINE_RE.match(line)
         if match:
-            raw_name = (match.group(1) or match.group(2) or "").strip()
-            spoken = match.group(3).strip().strip('"')
-            matched = _match_participant(raw_name)
-            if matched is not None or match.group(1) is not None or len(raw_name.split()) <= 4:
-                if matched is not None:
-                    speaker_name = str(matched.get("name") or matched.get("id") or raw_name).strip()
-                    speaker_id = str(matched.get("id") or "")
-                    race = str(matched.get("race") or "")
-                    gender = str(matched.get("gender") or "")
-                else:
-                    speaker_name = raw_name or default_name
-                    speaker_id = ""
-                    race = ""
-                    gender = ""
-                last_speaker = {
-                    "speaker": speaker_name,
-                    "speaker_id": speaker_id,
-                    "race": race,
-                    "gender": gender,
-                }
-                spoken = _strip_dup_prefix(spoken, speaker_name)
-                if spoken:
-                    parsed.append({**last_speaker, "text": spoken})
+            label = (match.group(1) or match.group(2) or "").strip()
+            speaker = resolve_roster_speaker(label, roster)
+            if speaker is None or (expected is not None and _speaker_key(speaker["id"]) != _speaker_key(expected["id"])):
+                print(f"[NPC ROSTER] rejected unknown, ambiguous or unexpected speaker: {label!r}")
                 continue
-
-        cleaned_plain = _strip_dup_prefix(line.lstrip("-* ").strip().strip('"'), last_speaker["speaker"])
-        if cleaned_plain:
-            parsed.append({**last_speaker, "text": cleaned_plain})
-
+            spoken = match.group(3).strip()
+            while True:
+                duplicate = _SPEAKER_LINE_RE.match(spoken)
+                if not duplicate:
+                    break
+                dlabel = (duplicate.group(1) or duplicate.group(2) or "").strip()
+                dspeaker = resolve_roster_speaker(dlabel, roster)
+                if dspeaker is None or _speaker_key(dspeaker["id"]) != _speaker_key(speaker["id"]):
+                    break
+                spoken = duplicate.group(3).strip()
+        else:
+            speaker = allowed_plain
+            if speaker is None:
+                print("[NPC ROSTER] rejected unlabelled group line")
+                continue
+            spoken = line.lstrip("-* ").strip()
+        spoken = spoken.strip('"').strip()
+        if spoken:
+            parsed.append({
+                "speaker": str(speaker.get("name") or speaker["id"]),
+                "speaker_id": str(speaker["id"]),
+                "race": str(speaker.get("race") or ""),
+                "gender": str(speaker.get("gender") or ""),
+                "text": spoken,
+            })
     return parsed
-

@@ -60,6 +60,20 @@ DEFAULT_HOTKEYS = {
 UNSAFE_GAMEPLAY_HOTKEYS = frozenset({"V"})
 
 
+_NATIVE_KEYS = {
+    "HOTKEY_TALK": ("talk", "K"), "MICROPHONE_HOTKEY": ("mic", "V"),
+    "HOTKEY_LISTEN": ("listen", "L"), "HOTKEY_DESCRIBE": ("describe", "O"),
+    "HOTKEY_ACCEPT": ("accept", "Y"), "HOTKEY_DECLINE": ("decline", "N"),
+}
+
+
+def _native_key(disk, key, default):
+    alias, letter = _NATIVE_KEYS[key]
+    for name in (key, alias):
+        default = _normalize_hotkey(disk.get(name) or disk.get(letter), default)
+    return default
+
+
 def _normalize_hotkey(raw: object, default: str) -> str:
     """Same token set as the native Skyrim LE key parser (full names, not first letter)."""
     s = re.sub(r"[\s_-]+", "", str(raw or "").strip().upper())
@@ -249,6 +263,8 @@ class ControlPanelBackend:
         env_file = self.env_path if self.env_path.exists() else (self.root / "env_template.txt")
         values: dict[str, str] = {}
         for key in EDITABLE_SETTING_KEYS:
+            if key in DEFAULT_HOTKEYS:
+                continue  # native LoadConfig reads only hotkeys.json
             val = read_setting(key, environ={}, env_path=env_file)
             if val is not None:
                 values[key] = val
@@ -258,8 +274,7 @@ class ControlPanelBackend:
                 disk = json.loads(hk_path.read_text(encoding="utf-8"))
                 if isinstance(disk, dict):
                     for hk, default_val in DEFAULT_HOTKEYS.items():
-                        if disk.get(hk):
-                            values[hk] = _normalize_hotkey(disk[hk], default_val)
+                        values[hk] = _native_key(disk, hk, default_val)
             except (OSError, json.JSONDecodeError):
                 pass
         for hk, default_val in DEFAULT_HOTKEYS.items():
@@ -340,11 +355,12 @@ class ControlPanelBackend:
                 except (OSError, json.JSONDecodeError):
                     existing = {}
             hotkeys_payload = {
-                hk: _normalize_hotkey(
-                    clean_updates.get(hk) or existing.get(hk) or default_val,
+                **{k: v for k, v in existing.items() if not any(k in pair for pair in _NATIVE_KEYS.values())},
+                **{hk: _normalize_hotkey(
+                    clean_updates.get(hk) or _native_key(existing, hk, default_val),
                     default_val,
                 )
-                for hk, default_val in DEFAULT_HOTKEYS.items()
+                for hk, default_val in DEFAULT_HOTKEYS.items()}
             }
             self.config_dir.mkdir(parents=True, exist_ok=True)
             hk_path.write_text(json.dumps(hotkeys_payload, indent=2) + "\n", encoding="utf-8")
@@ -516,6 +532,7 @@ class ControlPanelBackend:
             "voice_prefix": PROFILE.voice_prefix,
             "voice_service": "XTTS",
             "active_world_id": active_world,
+            "snapshot_at": self._snapshot_at(env_json) if player_summary else None,
             "active_cell": active_cell,
             "weather": weather,
             "game_time": game_time,
@@ -1031,6 +1048,13 @@ class ControlPanelBackend:
         except Exception:
             return None
 
+    @staticmethod
+    def _snapshot_at(path: Path) -> str | None:
+        try:
+            return datetime.fromtimestamp(path.stat().st_mtime, tz=timezone.utc).isoformat()
+        except OSError:
+            return None
+
     def get_character(self, world_id: str = "") -> dict[str, Any]:
         """The player's Skyrim character sheet, from the live environment snapshot."""
         wid = _safe_id(world_id or self.active_world_id())
@@ -1044,16 +1068,16 @@ class ControlPanelBackend:
             if player.get(key) not in (None, ""):
                 sheet[key] = player[key]
         for key in ("name", "race", "level", "bounty", "reputation", "karma", "gender", "gold", "caps"):
-            if sheet.get(key) in (None, "") and player.get(key) not in (None, ""):
+            if player.get(key) not in (None, ""):
                 sheet[key] = player[key]
         if not sheet.get("class") and player.get("class"):
             sheet["class"] = {"name": player.get("class"), "major": [], "minor": []}
-        if not sheet.get("attributes") and isinstance(player.get("attributes"), Mapping):
-            sheet["attributes"] = [{"id": str(k).lower(), "name": k, "current": v, "base": v}
+        if isinstance(player.get("attributes"), Mapping):
+            sheet["attributes"] = [{"id": str(k).lower(), "name": k, "current": v}
                                    for k, v in player["attributes"].items()]
         if not sheet.get("skills") and isinstance(player.get("skills"), Mapping):
             sheet["skills"] = [{"name": k, "current": v, "base": v} for k, v in sorted(player["skills"].items())]
-        if not sheet.get("factions") and isinstance(player.get("factions"), list):
+        if isinstance(player.get("factions"), list):
             sheet["factions"] = player["factions"]
         if isinstance(player.get("skills_list"), list) and player["skills_list"]:
             sheet["skills"] = player["skills_list"]
@@ -1061,10 +1085,13 @@ class ControlPanelBackend:
             "perks", "shouts", "active_effects", "standing_stone", "hold_bounties", "companions",
             "bodies_near", "dragon_souls", "carry_weight", "perk_points", "gold", "is_sneaking",
         ):
-            if player.get(key) not in (None, "") and sheet.get(key) in (None, "", []):
+            if player.get(key) not in (None, ""):
                 sheet[key] = player[key]
-        sheet["active_quests"] = player.get("active_quests") or player.get("quests") or []
-        sheet["inventory"] = player.get("inventory") or []
+        sheet["snapshot_at"] = self._snapshot_at(wdir / "environment.json") if player else None
+        sheet["active_quests"] = player.get("active_quests", player.get("quests")) or []
+        inventory = player.get("inventory")
+        sheet["inventory"] = [dict(i) for i in inventory if isinstance(i, Mapping)] if isinstance(inventory, list) else []
+        sheet["inventory_reported"] = isinstance(inventory, list)
         sheet["equipment"] = player.get("equipped_gear") or player.get("equipment") or []
         sheet["cell"] = (env or {}).get("active_cell") if isinstance(env, Mapping) else None
         sheet["world_id"] = wid
@@ -1076,7 +1103,7 @@ class ControlPanelBackend:
         character = self.get_character(wid)
         organic = self._read_json_file(self.worlds_dir / wid / "organic_quests.json")
         organic = [q for q in organic if isinstance(q, dict)] if isinstance(organic, list) else []
-        return {"world_id": wid, "journal": character.get("active_quests") or [], "organic": organic}
+        return {"world_id": wid, "snapshot_at": character.get("snapshot_at"), "journal": character.get("active_quests") or [], "organic": organic}
 
     def update_quest_status(self, world_id: str, quest_id: str, status: str) -> dict[str, Any]:
         """Mark a Sentient (organic) quest active / completed / failed / abandoned from the panel."""

@@ -53,6 +53,9 @@ def release_files() -> list[Path]:
             if relative.is_absolute() or ".." in relative.parts:
                 continue
             result.append(relative)
+        # The manifest describes the package rather than itself, but installed launchers need it.
+        if Path("release_manifest.json") not in result:
+            result.append(Path("release_manifest.json"))
         return result
     except (OSError, ValueError, AttributeError):
         return []

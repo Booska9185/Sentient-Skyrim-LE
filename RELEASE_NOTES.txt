@@ -1,16 +1,12 @@
-Sentient Skyrim LE 1.0
+Sentient Skyrim LE 1.1
 TESV.exe 1.9.32.0 + SKSE 1.07.03
 
-INITIAL PUBLIC RELEASE (1.0)
-- Natural NPC-to-NPC and group conversations: nearby NPCs walk over to meet up, face one another, speak one voiced line at a time with native 3D Say and FaceGen lip sync, and return cleanly to their normal routines afterward.
-- Close NPC pairs hold full conversations in place instead of collapsing into single barks, while combat, furniture use, and active vanilla scenes are handled per actor without shutting Sentient down.
-- Tuned for Google Gemma 4 E2B (google/gemma-4-e2b) as the fast local baseline with nearly instant first lines and no video-memory spill.
-- Live 3D World Map and Local Map in the Control Panel with textured buildings, terrain detail, live actor poses, and zero save-load blocking.
-- Full sentient world: every NPC and creature (including wildlife such as skeevers, configurable in the Control Panel) has persistent save-linked memory, distinct cloned voices, organic quests, rumors, parley/tolls, guidance, and lessons.
-- Base-game only (Skyrim.esm); Dawnguard, Hearthfire, Dragonborn, and modded NPCs are supported automatically when installed.
-- Mod Organizer 2 Sentient Startup integration and one-click desktop launch support.
+- Direct dialogue uses exact live actor identities and grounded context.
+- Auto scenes support eligible two-to-five NPC rosters through strict structured response validation, exact speaker/line keys and native playback acknowledgements. Listen and Bark use the same strict keyed protocol; invalid replies are rejected rather than played.
+- Free-only cloud provider handling enforces zero-cost routing and excludes generic reasoning content from spoken lines.
+- Save-linked memory now rejects unsafe parent timelines. Actual native save A, save B, process restart and actual load A restored A's serialized token and excluded B's future canonical events.
+- Existing v1.0 1024x1024 nearby textured terrain fidelity is preserved.
+- Installer preserves its release manifest and existing user state.
 
-CORE FEATURES
-- Hands-free microphone and hotkey speech (F6 talk, F7 microphone toggle, F8 listening in, F10 speak your mind, Y/N accept or decline offers).
-- Required voice cloning and lip sync built locally on your PC from your own Skyrim voice archives via XTTS v2 and Creation Kit xwmaencode.exe (no Bethesda audio or artwork is shipped).
-- Eleven-page Control Panel at http://127.0.0.1:50008 decorated live from your own game archives: live 3D/local maps, character overview, inventory, quests, hold bounties & factions, NPC directory, memories & save timelines, world knowledge, story director, gameplay switches, and health diagnostics.
+Qualification scope: actual native Direct HUD text equality, representative Auto4 (10/10 native playback acknowledgements), Listen2 (4/4), and Bark2 (2/2) with actual zero-cost provider calls; actual backend Auto5/Listen5 structured checks and roster-size 2–5 regressions. Actual save/reload test retained A's prior event IDs and excluded B's future branch. Hidden-console qqq did not complete before timeout; owned private game process teardown was verified, not graceful game exit. These are representative tests, not a promise about every scene, actor, model, mod or load order.
+

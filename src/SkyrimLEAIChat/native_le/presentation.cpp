@@ -64,12 +64,11 @@ double EstimateSeconds(const std::string& text) {
     return words * 0.38 + 0.8;
 }
 
-void ShowSubtitleLine(const std::string& speaker, const std::string& text) {
-    g_activeSpeaker = speaker;
-    g_activeText = text;
-    if (!EngineSetHudSubtitle(speaker, text)) {
-        Log("Subtitle route failed speaker=%s text=%s", speaker.c_str(), text.c_str());
-    }
+bool ShowSubtitleLine(const std::string& speaker, const std::string& text) {
+    g_activeSpeaker = speaker; g_activeText = text;
+    const bool displayed=EngineSetHudSubtitle(speaker, text);
+    if (!displayed) Log("Subtitle route failed speaker=%s text=%s", speaker.c_str(), text.c_str());
+    return displayed;
 }
 
 bool PlayFromSpeakers(const std::string& audio) {
@@ -224,7 +223,7 @@ void BeginLine(const Line& line) {
             }
         }
     }
-    ShowSubtitleLine(s.speaker, s.text);
+    if (ShowSubtitleLine(s.speaker, s.text) && !s.hudBatchId.empty()) OnHudReceiptDisplayed(s);
     if (s.speakerRefId) g_lastSpeaker = s.speakerRefId;
     g_lineStartedAt = NowMs();
     g_lastSubtitleRefreshAt = g_lineStartedAt;
@@ -399,6 +398,25 @@ void PresentationTick() {
         Log("NPC voice: speaker %08X still talking after %llums; starting the next line now",
             static_cast<unsigned>(next.spec.speakerRefId), static_cast<unsigned long long>(now - next.busySince));
     }
+    if (next.spec.speakerRefId && !next.spec.fromPlayer && !next.spec.combatSpeech && !next.spec.lossReaction) {
+        // Fight lines already refuse to start once their speaker is gone. A remark has to do the same,
+        // or a line queued at a door plays its subtitle in the place the player just entered.
+        bool withPlayer = false;
+        TESObjectREFR* player = Player();
+        for (const auto& actor : NearbyActors(30000.0f, 256)) {
+            if (actor.refId == next.spec.speakerRefId && actor.ref && !actor.dead && player &&
+                SamePlace(actor.ref, player)) {
+                withPlayer = true;
+                break;
+            }
+        }
+        if (!withPlayer) {
+            Log("Line dropped: %s is no longer with the player", next.spec.speaker.c_str());
+            g_lines.pop_front();
+            if (g_lines.empty()) EngineSetHudSubtitle("", "");
+            return;
+        }
+    }
     if (next.spec.combatSpeech || next.spec.lossReaction) {
         if (nowTick - next.queuedAt > 30000) {
             g_lines.pop_front();
@@ -415,9 +433,13 @@ void PresentationTick() {
             return;
         }
     }
+    if (!ValidateHudReceiptLine(next.spec)) {
+        const auto batch=next.spec.hudBatchId;
+        g_lines.erase(std::remove_if(g_lines.begin(),g_lines.end(),[&](const Line& item){return item.spec.hudBatchId==batch;}),g_lines.end());
+        Log("HUD batch cancelled: stale world or speaker"); return;
+    }
     Line line = next;
-    g_lines.pop_front();
-    BeginLine(line);
+    g_lines.pop_front(); BeginLine(line);
 }
 
 }  // namespace sentai

@@ -1,0 +1,5 @@
+Sentient Skyrim LE 1.1 source/build attestation
+
+The exact qualified production DLL SHA-256 is 481e9a02ac69acac53a2f40819976e9da3f6e21cd9cf0c6927ba4f0bd54424c2. src/SkyrimLEAIChat maps to the native x86 MSVC C++20 /MT scene-hold build; six baseline translation units were linked with newly compiled controller and presentation units. Original SKSE and TESV remain separately installed.
+Data/Sentient.esp SHA-256 fe60c0ed32cd7011ce5a13bffa59d244f90836b5552181bac73f603624bd15af is byte-identical to public v1.0. The existing tools/build_scene_travel_esp.py stage and stage_hold functions both reproduce the already-staged exact ESP bytes. Data/SEQ/Sentient.seq is likewise unchanged from the qualified package.
+Release source and package contain no private observer, renderer, stock executable, stock extender, personal state or credentials. Representative native modes and native save lineage tested; no universal mod/scene certification.

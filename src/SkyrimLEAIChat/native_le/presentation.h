@@ -18,6 +18,8 @@ struct LineSpec {
     bool combatSpeech = false;
     bool toPlayer = false;
     bool fromPlayer = false;  // the player's own line (O key): speakers, no actor
+    std::string hudBatchId, hudWorldId, hudSpeakerId;
+    int hudIndex = -1;
 };
 
 void HudMessage(const std::string& text, float seconds = 3.0f);
@@ -28,6 +30,8 @@ bool LinesPlaying();
 // Implemented in controller.cpp: re-turns conversation partners when a line
 // actually starts playing (packages may have reset headings while waiting).
 void OnSceneLineStarted(std::uint32_t speakerRefId);
+bool ValidateHudReceiptLine(const LineSpec& line);
+void OnHudReceiptDisplayed(const LineSpec& line);
 double CurrentLineSecondsLeft();
 std::uint32_t LastSpeakerRefId();
 std::size_t QueuedLines();

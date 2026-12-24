@@ -1,26 +1,4 @@
-"""Sentient Map Engine: colour core, shared by all seven games and stamped into each game's package.
-
-The master copy lives in ``C:\\BETHESDA MODDING\\Sentient Map Engine``. Edit it there and run ``stamp.py``.
-Never edit the stamped copies in the games.
-
-What it reproduces, engine by engine:
-
-* TES3 (Morrowind). LAND ``VTEX`` holds 16x16 land-texture tiles, stored as 4x4 blocks of 4x4. A value of 0 is the
-  default texture; any other value ``n`` is the LTEX with ``INTV == n - 1`` in the same plugin. ``VCLR`` holds 65x65
-  RGB vertex colours that the engine multiplies onto the texture.
-* TES4 family (Oblivion, Fallout 3, New Vegas, Skyrim LE/SE, Fallout 4). LAND is split into four quadrants of 17x17
-  vertices: 0 = south-west, 1 = south-east, 2 = north-west, 3 = north-east. ``BTXT`` gives each quadrant its base
-  texture. Each ``ATXT`` (followed by ``VTXT``: vertex index inside the quadrant, then opacity) paints a layer over
-  the base, in layer order. ``VCLR`` (33x33 RGB) multiplies on top. LTEX names its texture through ``ICON``
-  (Oblivion, relative to ``textures\\landscape\\``) or through ``TNAM -> TXST -> TX00`` (Fallout 3 onward,
-  relative to ``textures\\``).
-* Models. A NIF names its textures as plain strings: ``NiSourceTexture`` (Morrowind, Oblivion) and
-  ``BSShaderTextureSet`` (Fallout 3 through Skyrim SE). In Fallout 4 the strings point at ``.bgsm`` materials, and the
-  first texture a material names is its diffuse.
-
-Only the standard library is used. Texture bytes come through a reader callable that each game supplies, so every
-game keeps its own loose-file and archive rules (MO2 folders, BSA v103/104/105, BA2 GNRL/DX10).
-"""
+"""Historical private example omitted from QA package."""
 from __future__ import annotations
 
 import base64

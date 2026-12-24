@@ -624,7 +624,7 @@ function maxOf(v) { if (v && typeof v === 'object') { const m = Number(v.max ?? 
 function stat(label, value) { if (value === undefined || value === null || value === '') return ''; return '<div class="stat"><span>' + esc(label) + '</span><b>' + esc(value) + '</b></div>'; }
 function vital(label, v, cls) {
   const cur = num(v); if (cur === null) return '';
-  const max = maxOf(v); const pct = max ? Math.max(0, Math.min(100, cur / max * 100)) : 100;
+  const max = maxOf(v); const pct = max ? Math.max(0, Math.min(100, cur / max * 100)) : 0;
   return '<div class="vital"><span>' + esc(label) + '</span><div class="vbar ' + cls + '"><i style="width:' + pct.toFixed(1) + '%"></i></div><b>' + esc(Math.round(cur)) + (max ? ' / ' + esc(Math.round(max)) : '') + '</b></div>';
 }
 function holdFor(place) {
@@ -658,30 +658,35 @@ function paintStatus(s) {
 async function refreshStatus() { try { paintStatus(await api('/api/status')); } catch (_) {} }
 
 /* ---------- 1 Overview ---------- */
+function snapshotLabel(c) {
+  const at = Date.parse(c.snapshot_at || '');
+  return Number.isFinite(at) ? 'Snapshot saved ' + new Date(at).toLocaleString() : 'Snapshot time unavailable';
+}
 async function loadOverview() {
   try {
     const [s, c, f] = await Promise.all([api('/api/status'), api('/api/character' + qs()).catch(() => ({})), api('/api/feed' + qs()).catch(() => ({items: []}))]);
     paintStatus(s);
-    const p = s.player || {};
-    const place = s.active_cell && s.active_cell !== 'Unknown' ? s.active_cell : (c.cell || '');
+    const otherSave = c.world_id && c.world_id !== s.active_world_id;
+    const p = otherSave ? c : (s.player || {});
+    const place = otherSave ? (c.cell || '') : s.active_cell && s.active_cell !== 'Unknown' ? s.active_cell : (c.cell || '');
     const hold = holdFor(place);
     $('ov-title').textContent = p.name ? p.name : 'Skyrim';
     $('ov-caption').textContent = s.connected ? ('Level ' + (p.level ?? '?') + ' ' + (p.race || '') + (place ? ' · ' + place : '')) : 'Sentient is ready. Load a save in Skyrim and this page fills in.';
-    $('ov-meta').textContent = [s.game_time ? 'Time ' + s.game_time : '', s.weather ? 'Weather ' + s.weather : ''].filter(Boolean).join(' · ');
+    $('ov-meta').textContent = [snapshotLabel(otherSave ? c : s), !otherSave && s.game_time ? 'Time ' + s.game_time : '', !otherSave && s.weather ? 'Weather ' + s.weather : ''].filter(Boolean).join(' · ');
     $('ov-banner').src = art(hold ? hold.banner : 'banner/greybeards');
     $('ov-banner-cap').textContent = hold ? hold.hold : 'Skyrim';
     $('ov-where').textContent = place || 'Unknown';
-    $('ov-where-sub').textContent = hold ? (hold.id === 'greybeards' ? hold.capital : 'Hold of ' + hold.hold + ' · capital ' + hold.capital) : 'Wilderness of Skyrim';
+    $('ov-where-sub').textContent = hold ? (hold.id === 'greybeards' ? hold.capital : 'Hold of ' + hold.hold + ' · capital ' + hold.capital) : 'Hold unknown';
     const gold = c.gold ?? '';
-    $('ov-player').innerHTML = '<div class="identity"><div><div class="name">' + esc(p.name || 'Unknown') + '</div><div class="line">' + esc([p.race, p.gender].filter(Boolean).join(' · ')) + (p.level ? ' · level ' + esc(p.level) : '') + '</div></div><div style="text-align:right">' + (Number(c.bounty || p.bounty) > 0 ? '<span class="badge bad">Bounty ' + esc(c.bounty || p.bounty) + '</span>' : '<span class="badge good">No bounty</span>') + '</div></div><div class="rule"></div><div class="vitals">' +
+    $('ov-player').innerHTML = '<div class="identity"><div><div class="name">' + esc(p.name || 'Unknown') + '</div><div class="line">' + esc([p.race, p.gender].filter(Boolean).join(' · ')) + (p.level ? ' · level ' + esc(p.level) : '') + '</div></div><div style="text-align:right">' + (num(c.bounty ?? p.bounty) === null ? '<span class="badge">Bounty unknown</span>' : Number(c.bounty ?? p.bounty) > 0 ? '<span class="badge bad">Bounty ' + esc(c.bounty ?? p.bounty) + '</span>' : '<span class="badge good">No bounty</span>') + '</div></div><div class="rule"></div><div class="vitals">' +
       (vital('Health', c.health || p.health, 'hp') || empty('No health reading yet.')) + vital('Magicka', c.magicka || p.magicka, 'mp') + vital('Stamina', c.stamina || p.stamina, 'sp') + '</div><div class="rule"></div>' +
       stat('Gold', gold) + stat('Dragon souls', c.dragon_souls) + stat('Standing stone', c.standing_stone) + stat('Sneaking', p.is_sneaking == null ? '' : (p.is_sneaking ? 'Yes' : 'No'));
-    const near = s.nearby_actors || [];
+    const near = otherSave ? [] : (s.nearby_actors || []);
     $('ov-near-count').textContent = near.length ? near.length + ' close by' : '';
     $('ov-near').innerHTML = near.length ? '<ul class="list">' + near.map(a => '<li class="actor"><img class="mark" src="' + art(a.dead ? 'shadowmark/danger' : (a.type === 'creature' ? 'shadowmark/escape' : 'shadowmark/guild')) + '" alt=""><span class="grow">' + esc(a.name || 'Someone') + (a.dead ? ' <span class="badge bad">dead</span>' : '') + (a.type === 'creature' ? ' <span class="badge">creature</span>' : '') + '</span><span class="dist">' + (a.distance != null ? esc(Math.round(a.distance)) + ' units' : '') + '</span></li>').join('') + '</ul>' : empty(s.connected ? 'Nobody near enough to talk to.' : 'Nobody nearby yet. The list fills in once you are in game.');
     const link = s.game_link || {};
     $('ov-services').innerHTML = stat('Skyrim link', s.connected ? 'Live · ' + ago(link.age_seconds) : 'Not heard ' + (link.age_seconds != null ? 'for ' + ago(link.age_seconds).replace(' ago', '') : 'yet')) +
-      stat('Mind', (s.provider === 'local' ? 'LM Studio · ' : '') + (s.model || 'unknown')) + stat('Microphone', s.mic_enabled ? 'On' : 'Off') + stat('NPC voices', s.voice_enabled ? 'On' : 'Off') + stat('Save timeline', prettyWorld(s.active_world_id).name + (prettyWorld(s.active_world_id).session ? ' · session ' + prettyWorld(s.active_world_id).session : '')) + stat('Known canon people', s.canon_npc_count) +
+      stat('Mind', (s.provider === 'local' ? 'LM Studio · ' : '') + (s.model || 'unknown')) + stat('Microphone at startup', s.mic_enabled ? 'On' : 'Off') + stat('NPC voices', s.voice_enabled ? 'On' : 'Off') + stat('Save timeline', prettyWorld(s.active_world_id).name + (prettyWorld(s.active_world_id).session ? ' · session ' + prettyWorld(s.active_world_id).session : '')) + stat('Known canon people', s.canon_npc_count) +
       '<p class="help">Service reachability is tested under System Health.</p>';
     const items = (f.items || []).slice().reverse();
     $('ov-feed').innerHTML = items.length ? items.map(x => '<div class="feed-item"><span class="badge">' + esc(x.scope || x.kind || 'event') + '</span> ' + esc(x.text || '') + (x.at ? '<time>' + esc(x.at) + '</time>' : '') + '</div>').join('') : empty('Nothing recorded yet. Talk to someone in Skyrim.');
@@ -694,7 +699,7 @@ async function loadCharacter() {
   try {
     const c = await api('/api/character' + qs());
     $('ch-title').textContent = c.name || 'The Dragonborn';
-    $('ch-meta').textContent = [c.race, c.level ? 'Level ' + c.level : '', c.cell].filter(Boolean).join(' · ');
+    $('ch-meta').textContent = [c.race, c.level ? 'Level ' + c.level : '', c.cell, snapshotLabel(c)].filter(Boolean).join(' · ');
     const stoneName = String(c.standing_stone || '');
     const stoneKey = STONES.find(k => stoneName.toLowerCase().includes(k));
     $('ch-stone-img').src = art('stone/' + (stoneKey || 'warrior'));
@@ -754,7 +759,7 @@ function renderInventory() {
   const c = invCache || {}, f = ($('inv-filter').value || '').toLowerCase();
   const inv = (c.inventory || []).filter(i => !f || String(i.name || i.id || '').toLowerCase().includes(f) || String(i.category || '').toLowerCase().includes(f));
   const cw = c.carry_weight;
-  $('inv-meta').textContent = [c.gold != null ? c.gold + ' gold' : '', (c.inventory || []).length + ' items', cw && maxOf(cw) ? 'carrying ' + Math.round(num(cw)) + ' / ' + Math.round(maxOf(cw)) : ''].filter(Boolean).join(' · ');
+  $('inv-meta').textContent = [c.gold != null ? c.gold + ' gold' : '', snapshotLabel(c), (c.inventory || []).length + ' reported stacks', (c.inventory || []).length >= 200 ? 'Possibly partial inventory' : '', cw && maxOf(cw) ? 'carrying ' + Math.round(num(cw)) + ' / ' + Math.round(maxOf(cw)) : ''].filter(Boolean).join(' · ');
   const groups = {}; inv.forEach(i => { const k = INV_SIGNS[i.category] ? i.category : 'Misc'; (groups[k] = groups[k] || []).push(i); });
   const cards = INV_ORDER.filter(k => groups[k]).map(k => {
     const [sign, shop] = INV_SIGNS[k];
@@ -763,7 +768,7 @@ function renderInventory() {
   }).join('');
   const none = (c.inventory || []).length === 0;
   $('inventory-content').innerHTML = cards ? '<div class="grid two">' + cards + '</div>' : (none
-    ? '<div class="parch treasure"><img src="' + art('relic/gauldur_amulet') + '" alt=""><div><h3>Your pack is empty here</h3><p>Sentient has not received your inventory. The plugin currently installed reports health only; the updated SkyrimLEAIChat.dll reports every item you carry.</p></div></div>'
+    ? '<div class="parch treasure"><img src="' + art('relic/gauldur_amulet') + '" alt=""><div><h3>No entries reported</h3><p>Sentient has not received your inventory. The plugin currently installed reports health only; the updated SkyrimLEAIChat.dll reports every item you carry.</p></div></div>'
     : empty('Nothing matches that filter.'));
   hideBrokenArt($('tab-inventory'));
 }
@@ -783,7 +788,7 @@ async function loadQuests() {
       const title = q.title || q.quest_id || 'A task';
       return '<article class="quest">' + dropcap(title) + '<div class="qt">' + esc(title) + '</div><div class="qs"><span class="badge">' + esc(q.status || 'offered') + '</span> ' + esc([q.giver_entity_id || q.giver_npc_id, q.location].filter(Boolean).join(' · ')) + '</div>' + ((q.objectives || []).length ? '<ul>' + q.objectives.map(o => '<li>' + esc(o) + '</li>').join('') + '</ul>' : '') + (q.stakes ? '<p class="small">' + esc(q.stakes) + '</p>' : '') + '<div class="actions">' + ['active', 'completed', 'failed', 'abandoned'].map(st => '<button class="ghost" data-action="quest-status" data-qid="' + esc(q.quest_id) + '" data-status="' + st + '"' + (q.status === st ? ' disabled' : '') + '>' + st + '</button>').join('') + '</div></article>';
     }).join('') : '<p>No one has asked anything of you yet. Talk to people; some will.</p>';
-    $('quests-content').innerHTML = '<div class="parch"><h3>Skyrim journal <span class="count">' + journal.length + ' · read only</span></h3>' + jHtml + '</div><div style="height:18px"></div><div class="parch"><h3>Tasks from the people of Skyrim <span class="count">' + organic.length + '</span></h3>' + oHtml + '</div>';
+    $('quests-content').innerHTML = '<div class="parch"><h3>Reported quest records <span class="count">' + esc(snapshotLabel(d)) + ' · ' + journal.length + ' · read only</span></h3>' + jHtml + '</div><div style="height:18px"></div><div class="parch"><h3>Tasks from the people of Skyrim <span class="count">' + organic.length + '</span></h3>' + oHtml + '</div>';
     hideBrokenArt($('tab-quests'));
   } catch (e) { fail('quests-content', e); }
 }
@@ -796,7 +801,7 @@ async function loadLegend() {
     const here = holdFor(c.cell || (state.status || {}).active_cell);
     const holds = HOLDS.map(h => {
       const r = reported[h.hold.toLowerCase()];
-      const b = r ? Number(r.bounty) || 0 : null;
+      const b = r ? num(r.bounty) : null;
       return '<div class="hold' + (b ? ' wanted' : '') + (here && here.id === h.id ? ' here' : '') + '"><img src="' + art((r && r.banner) || h.banner) + '" alt=""><b>' + esc(h.hold) + '</b><span>' + (b === null ? 'bounty unknown' : (b ? 'Bounty ' + b : 'No bounty')) + '</span></div>';
     }).join('');
     const facs = Array.isArray(c.factions) ? c.factions : [];
@@ -955,7 +960,7 @@ const MAPCFG = {
   cellSize: 4096, unitsPerMeter: 70, unitScale: 1, localSpan: 10500,
   markerIcon: t => skyGlyph(SKY_KIND[t] || 'mark'),
   doorIcon: skyGlyph('door'),
-  font: '"Bahnschrift SemiCondensed", "Bahnschrift", "Arial Narrow", sans-serif', worldRelief: 2.2,
+  font: '"Bahnschrift SemiCondensed", "Bahnschrift", "Arial Narrow", sans-serif', worldRelief: 1.0,
   tint: [214, 222, 228], hi: [246, 241, 230], soft: [169, 207, 226], edge: [214, 191, 134], ink: [6, 8, 11], rock: [138, 146, 152],
   tree: [104, 138, 112], ramp: [[20, 25, 31], [94, 106, 116], [228, 232, 234]], water: [38, 64, 84], void: [10, 12, 16],
   bg: '#0b0e12', dim: '#77726a', neon: '#a9cfe2', bad: '#e57a66', label: '#ece6d8', door: '#d6bf86',
@@ -2612,7 +2617,7 @@ function mapDrawWorld3D(cv, ctx, g, W, H, dpr, pin) {
   const { hdr } = terrain;
   const { z: zoom, c: center, wp, live, toR, fit } = mapWorldCamera(world, terrain, W, H, pin);
   const unit = hdr.cell / hdr.per_cell;
-  const relief = (MAPCFG.worldRelief || 2.3) / unit;
+  const relief = (MAPCFG.worldRelief || 1.0) / unit;
   const seaLevel = Number.isFinite(hdr.default_water) ? hdr.default_water : 0;
 
   if (ctx && (!terrain.gpu || terrain.gpu.ctx !== ctx)) {
@@ -3822,7 +3827,7 @@ function mapDrawAlbedo(ctx, gpu, cam, opts) {
 
 function mapGroundDetail(ctx, local, detail) {
   const n = local.ground_detail_n;
-  if (!Number.isFinite(n) || n < 512 || !local.lands?.length || !local.cell) return null;
+  if (!Number.isFinite(n) || n < 128 || !local.lands?.length || !local.cell) return null;
   const [cx, cy] = local.cell, gl = ctx.gl;
   let queue = local._groundDetailQueue;
   if (!queue) {

@@ -1,48 +1,23 @@
-Sentient Skyrim LE 1.0 - INSTALL (Nexus Mods Edition)
-=====================================================
+Sentient Skyrim LE 1.1 - INSTALL (Nexus-format archive)
+==============================================================
 
-Talk to anyone in Skyrim Legendary Edition with your microphone. NPCs (and creatures across the world, including wildlife such as skeevers — configurable in Gameplay settings) answer aloud in voices cloned from their own voice types with native 3D sound and lip sync, remember what you said across save timelines, walk over to meet up for natural line-by-line group conversations, and go back to their routines afterward.
+Living-world AI dialogue for original 32-bit Skyrim Legendary Edition, with save-linked memory, native group scenes and a Live 3D Map.
 
-REQUIREMENTS (install these first)
-----------------------------------
-1. Skyrim Legendary Edition (original 32-bit Skyrim, TESV.exe 1.9.32.0). No DLC is required; Dawnguard, Hearthfire, Dragonborn, and modded NPCs are supported automatically.
-   (Skyrim Special Edition / Anniversary Edition uses Sentient Skyrim SE instead.)
-2. SKSE 1.07.03 for TESV.exe 1.9.32.0: https://skse.silverlock.org/
-3. Python 3.11, 3.12, or 3.13 from https://www.python.org/downloads/ (tick "Add python.exe to PATH").
-4. A microphone.
-5. An AI model:
-   - Local (recommended, free & private): LM Studio (https://lmstudio.ai) running google/gemma-4-e2b on http://127.0.0.1:1234/v1 for instant first lines and zero VRAM spill.
-   - Cloud option: Google Gemini or OpenRouter API key configured in .env or the Control Panel.
-6. Required voice setup tool: xwmaencode.exe from the free Skyrim Special Edition or Fallout 4 Creation Kit on Steam (Tools\Audio\xwmaencode.exe). Setup uses it locally on your PC to extract reference voice clips from your own game archives.
+REQUIREMENTS
+------------
+1. Original Skyrim Legendary Edition, TESV.exe 1.9.32.0. Skyrim Special/Anniversary Edition is a separate runtime and uses Sentient Skyrim SE.
+2. SKSE 1.07.03 from https://skse.silverlock.org/ installed separately.
+3. Python 3.11, 3.12 or 3.13 from python.org (enable Add python.exe to PATH).
+4. An AI model configured through the Control Panel or .env: compatible local model or configured cloud API credentials. The free-only cloud route has explicit zero-price safeguards. Do not share keys.
+5. Microphone and cloned voices are optional for text/subtitle chat. If using cloned voices, setup uses xwmaencode.exe from your installed Creation Kit to extract reference voices from your own game archives; follow the applicable voice model license.
+
+This release was tested on the original LE engine with Skyrim.esm, Update.esm, Dawnguard.esm, HearthFires.esm, Dragonborn.esm and Sentient.esp. Other load orders and modded actors are not universally certified by these representative tests; avoid assuming another configuration behaves identically.
 
 INSTALL
 -------
-1. Install Sentient Skyrim LE-1.0-Nexus.zip with Mod Organizer 2 or Vortex (the FOMOD installs Data\Sentient.esp, Data\SEQ\Sentient.seq, and Data\SKSE\Plugins\SkyrimLEAIChat.dll), or extract it into your Skyrim folder (next to TESV.exe). Enable Sentient.esp.
-2. Double-click sentient_skyrimle_setup.pyw (in Mod Organizer 2: right-click the mod -> Open in Explorer).
-   Confirm your Skyrim folder and click "Install everything":
-   - Copies Sentient's runtime files into your real Skyrim folder (so memories and voice caches persist cleanly);
-   - Installs whisper.cpp speech recognition + Silero VAD into tools\whisper;
-   - Runs the required NPC voice setup (tools\voice-clone\setup_voice.py), cloning voices locally from YOUR game files after you accept the Coqui XTTS v2 non-commercial license;
-   - Installs the Mod Organizer 2 Sentient Startup plugin when MO2 manages your game.
+1. Install Sentient.Skyrim.LE-1.1-Nexus.zip through Mod Organizer 2 or Vortex, or extract it next to TESV.exe. Enable Sentient.esp. The FOMOD installs Data\Sentient.esp, Data\SEQ\Sentient.seq and Data\SKSE\Plugins\SkyrimLEAIChat.dll.
+2. Run sentient_skyrimle_setup.pyw from the extracted folder (in MO2: right-click the mod and Open in Explorer), confirm your real Skyrim folder and select components you need. Existing saves, state, .env and profile settings should be retained; no optional model or voice installation is needed for cloud/text-only gameplay.
+3. Start your configured AI through sentient_skyrimle_launcher.pyw, then launch original Skyrim via skse_loader.exe or your existing MO2 SKSE entry once the backend is ready. Control Panel: http://127.0.0.1:50008.
+4. F6 direct talk, F7 microphone, F8 Listen, F10 player-led Auto talk; Y/N accepted/declined offers. Hotkeys are customizable.
 
-PLAY
-----
-1. Start LM Studio's local server with google/gemma-4-e2b loaded (skip if using a cloud API key).
-2. Double-click sentient_skyrimle_launcher.pyw and click "Start the AI" (or launch SKSE directly from MO2 once Sentient Startup is enabled). The Control Panel opens at http://127.0.0.1:50008.
-3. Launch Skyrim LE via skse_loader.exe.
-
-HOTKEYS (customizable in the Control Panel)
--------------------------------------------
-F6   Talk to the target under your crosshair (press again to end)
-F7   Toggle hands-free microphone listening on/off
-F8   Toggle listening in to nearby NPC group conversations on/off
-F10  Speak your mind aloud; nearby characters may answer
-Y/N  Accept or decline an offered trade, gift, or truce
-
-CONTROL PANEL & LIVE 3D MAP
----------------------------
-http://127.0.0.1:50008 opens when the AI starts. Includes the live 3D World Map and textured Local Map, character sheet, inventory, quests, people & memories, save timelines, story director, creature-speech & gameplay switches, and health diagnostics. All game icons and textures are read directly from your own BSA archives at runtime; no Bethesda assets are distributed in this archive.
-
-AI DISCLOSURE & CREDITS
------------------------
-Dialogue is generated by your chosen local or cloud LLM (default: Google Gemma 4 E2B) and voiced locally via Coqui XTTS v2 (non-commercial license) using voice references extracted on your machine from your own copy of Skyrim. Speech recognition uses whisper.cpp and Silero VAD (MIT). Parts of this mod's code and documentation were created with AI assistance.
+Map, character, inventory, quests, people, memory and health diagnostics are available through the Control Panel. Game icons and textures are read from your own BSA archives at runtime; no stock executable, extender, renderer, user data, credentials or voice clips are included here.
